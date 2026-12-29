@@ -1,0 +1,14 @@
+output_dir: /data/wangjiayang/docpilot/runs/environment
+datasets:
+  mmlongbench_dir: /home/wangjiayang/新项目/DataMosaic/examples/analyze/MMLongBench-Doc/BESTBUY_2023_10K
+  mmlongbench_documents_dir: /home/wangjiayang/新项目/DataMosaic/examples/analyze/MMLongBench-Doc/BESTBUY_2023_10K
+  mmlongbench_sample_file: /data/wangjiayang/docpilot/data/samples.json
+  include:
+    - dataset: MMLongBench-Doc
+      doc_id: BESTBUY_2023_10K
+mineru:
+  enabled: true
+  backend: pipeline
+  model_source: local
+  executable: /data/wangjiayang/docpilot/mineru-logged
+  max_docs: null

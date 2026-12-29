@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DBMosaic · 从文档到数据库</title>
+  <meta name="description" content="DBMosaic 把非结构化文档做成守得住关系约束的数据库。抽取、校验、修复形成闭环。VLDB 2026。">
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="stylesheet" href="styles.css?v=15">
+</head>
+<body>
+  <a class="skip" href="#about">跳到正文</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand-row">
+        <a class="wordmark" href="#about" aria-label="DBMosaic 首页"><img class="brand-mark" src="logo.svg" width="36" height="36" alt="" aria-hidden="true">DBMosaic<span class="brand-dot">.</span></a>
+      </div>
+      <div class="language-switch" role="group" aria-label="选择语言 / Choose language">
+        <button type="button" data-language="zh" lang="zh-CN" aria-pressed="false" aria-label="切换为中文">中文</button>
+        <button type="button" data-language="en" lang="en" aria-pressed="true" aria-label="Switch to English">EN</button>
+      </div>
+      <button class="menu-toggle" aria-label="打开导航" aria-expanded="false" aria-controls="main-nav" type="button"><span class="menu-label">导航</span><span aria-hidden="true">☰</span></button>
+      <nav class="nav" id="main-nav" aria-label="主导航">
+        <a class="home-key" href="../" aria-label="返回 DataMosaic 主页"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3.1 2.8 11.2h2.1V20c0 .7.6 1.3 1.3 1.3h4.3v-5.6h2.9V21.3h4.4c.7 0 1.3-.6 1.3-1.3v-8.8h2.1L12 3.1Z"/></svg></a>
+        <a href="#system">工作原理</a><a href="#demo">演示</a><a href="../research/">研究论文</a>
+        <a class="nav-cta" href="https://github.com/HKUSTDial/DBMosaic" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <a class="announcement" href="../research/"><span class="status-dot"></span> VLDB 2026 <span class="announcement-divider"></span> 让抽取遇见关系语义 <span aria-hidden="true">↗</span></a>
+          <h1>从文档<br>到<span class="accent">数据库</span></h1>
+          <p class="lede">从非结构化文档到关系数据库。DBMosaic 将抽取、校验与修复连接成闭环，让每一条记录有据可循，让每一段关系经得起检验。</p>
+          <div class="hero-links">
+            <a class="btn btn-primary" href="#demo"><span class="play-icon" aria-hidden="true">▶</span> 观看系统演示 <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#start">快速开始 <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-mark" aria-hidden="true">⌘</span> 开源研究 <span> / </span> 约束驱动 <span> / </span> 模型可插拔</div>
+        </div>
+        <figure class="hero-animation hero-film">
+          <div class="animation-heading"><span class="status-dot" aria-hidden="true"></span> DOCUMENT → DATABASE</div>
+          <video controls playsinline preload="metadata" width="1920" height="1080" aria-label="DBMosaic 产品介绍">
+            <source src="DBMosaic_product.mp4" type="video/mp4">
+          </video>
+          <figcaption class="animation-controls"><span>DBMosaic / Product film</span></figcaption>
+        </figure>
+      </div>
+      <div class="hero-strip wrap"><span>BUILT FOR RELATIONAL INTEGRITY</span><div><b>Schema-aware</b><span>模式感知</span></div><div><b>Constraint-driven</b><span>约束驱动</span></div><div><b>Human-in-the-loop</b><span>交互可控</span></div><a href="#system" aria-label="工作原理">向下探索 <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="block wrap" id="system">
+      <p class="kicker"><span>01 /</span> HOW IT WORKS</p>
+      <h2>五个智能体，<span class="muted-heading">跑完同一条闭环。</span></h2>
+      <p class="section-intro">文档、模式和约束一起进入。编排器调度实体抽取、关系抽取、约束校验和数据修复；违规只回到出错的部分，直到数据库满足约束。</p>
+      <div class="cards agent-cards">
+        <article>
+          <div class="card-top">
+            <p class="idx">01</p>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 3.2v4.4M12 16.4v4.4M3.2 12h4.4M16.4 12h4.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="3.2" r="1.35" fill="currentColor"/><circle cx="12" cy="20.8" r="1.35" fill="currentColor"/><circle cx="3.2" cy="12" r="1.35" fill="currentColor"/><circle cx="20.8" cy="12" r="1.35" fill="currentColor"/></svg></span>
+          </div>
+          <h3>编排器</h3>
+          <p>按信号调度另外四个智能体，留下每一轮快照，直到交出最终数据库。</p>
+        </article>
+        <article>
+          <div class="card-top">
+            <p class="idx">02</p>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h8.2L18.5 8v12.5H6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3.5V8h4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12.2h7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="M8.5 16h4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+          </div>
+          <h3>实体抽取</h3>
+          <p>对照模式，从文档里找出实体和属性，写成能放进表里的记录。</p>
+        </article>
+        <article>
+          <div class="card-top">
+            <p class="idx">03</p>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6.2" cy="12" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.8" cy="12" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.3 12h5.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          </div>
+          <h3>关系抽取</h3>
+          <p>在实体之间补上模式要求的关系，让外键和引用对得上。</p>
+        </article>
+        <article>
+          <div class="card-top">
+            <p class="idx">04</p>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 8.8h8M8 12.4h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8 16.2 9.7 17.9 13.2 14.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <h3>约束校验</h3>
+          <p>用 MCP 插件检查结构、类型、取值、引用和时间，把违规标出来。</p>
+        </article>
+        <article>
+          <div class="card-top">
+            <p class="idx">05</p>
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 8h8.5M4.5 12h6M4.5 16h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16.2 7.2A4.1 4.1 0 1 1 14.6 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16.2 4.6v3.3h3.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <h3>数据修复</h3>
+          <p>只对违规涉及的部分重新抽取，不把整批文档重跑一遍。</p>
+        </article>
+      </div>
+      <ul class="chips" aria-label="校验插件">
+        <li><b>structure</b>结构</li>
+        <li><b>type</b>类型</li>
+        <li><b>value</b>取值</li>
+        <li><b>logic</b>逻辑</li>
+        <li><b>format</b>格式</li>
+        <li><b>temporal</b>时间</li>
+        <li><b>reference</b>引用</li>
+        <li><b>aggregation</b>聚合</li>
+        <li><b>data quality</b>数据质量</li>
+      </ul>
+      <p class="note">支持通过 Web 界面完成工作流，也可作为独立 Python 库集成进现有系统。</p>
+    </section>
+
+    <section class="theater" id="demo">
+      <div class="wrap">
+        <p class="kicker"><span>02 /</span> SEE IT IN ACTION</p>
+        <h2>从文档，<br>到可用的数据库。</h2>
+        <p class="section-intro">下面这段大约一分多钟，对应界面里的一次完整操作：选文档、给模式、看闭环、查结果。</p>
+        <ol class="steps">
+          <li>在文档库里选中这次要处理的文件。</li>
+          <li>用表单、JSON 或自然语言给出模式和指令。</li>
+          <li>选定模型，以及串行、并行或自动的运行方式。</li>
+          <li>开始后，抽取、校验和修复的步骤实时展开。</li>
+          <li>完成后查看快照、违规与修复，并导出数据库。</li>
+        </ol>
+        <figure class="player">
+          <figcaption class="player-chrome"><span><i></i><i></i><i></i></span><span>DBMosaic / Product walkthrough</span><span>DEMO</span></figcaption>
+          <video controls playsinline preload="metadata" width="1986" height="1080">
+            <source src="demo.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block wrap" id="start">
+      <p class="kicker"><span>03 /</span> QUICK START</p>
+      <h2>在本机跑起来</h2>
+      <p class="section-intro">需要 Python 3.8+、Node.js 18+，以及一把大模型密钥：OpenAI 兼容接口、DeepSeek，或通义千问 / DashScope。以下命令在 <code>DataMosaic</code> 目录中执行。</p>
+      <ol class="timeline">
+        <li>
+          <div class="n">01</div>
+          <div>
+            <h3>安装 Python 依赖</h3>
+            <p>虚拟环境建在仓库根目录。</p>
+            <pre>python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt</pre>
+          </div>
+        </li>
+        <li>
+          <div class="n">02</div>
+          <div>
+            <h3>填写密钥</h3>
+            <p>复制示例文件后改成自己的密钥。仓库只带示例，不带 <code>llm/.env</code>。</p>
+            <pre>cp llm/.env.example llm/.env</pre>
+            <pre>API_KEY=sk-...
+API_URL=https://api.openai.com/v1
+DEEPSEEK_KEY=...
+DEEPSEEK_URL=https://api.deepseek.com
+QWEN_KEY=...
+QWEN_URL=https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions</pre>
+          </div>
+        </li>
+        <li>
+          <div class="n">03</div>
+          <div>
+            <h3>启动后端</h3>
+            <p>REST 在 <code>http://localhost:5000</code>，实时信号在 <code>ws://localhost:8765</code>。</p>
+            <pre>./scripts/start_backend.sh
+# or
+cd backend &amp;&amp; python app.py</pre>
+          </div>
+        </li>
+        <li>
+          <div class="n">04</div>
+          <div>
+            <h3>启动前端</h3>
+            <p>另开一个终端。浏览器打开 <a href="http://localhost:3000">http://localhost:3000</a>。</p>
+            <pre>./scripts/start_frontend.sh
+# or
+cd frontend &amp;&amp; npm install &amp;&amp; npm start</pre>
+          </div>
+        </li>
+      </ol>
+      <p class="aside">在 Windows 上激活虚拟环境用 <code>.venv\Scripts\activate</code>。启动脚本是 shell，也可以直接用上面每一段里的手动命令。</p>
+    </section>
+
+    <section class="block wrap" id="eval">
+      <p class="kicker"><span>04 /</span> EVALUATION</p>
+      <h2>四个数据集上的评测</h2>
+      <p class="section-intro">全系统评测和只调用大模型的基线是两条命令。指标是 Precision、Recall、F1，以及 0–100 的 LLM-Score。对照结果写在仓库的 <code>results.md</code>。</p>
+      <ul class="sets">
+        <li><strong>FinanceDB</strong><span>金融</span></li>
+        <li><strong>LegalDB</strong><span>法律</span></li>
+        <li><strong>PaperDB</strong><span>论文</span></li>
+        <li><strong>StudentDB</strong><span>学生</span></li>
+      </ul>
+      <pre>python test_dataset_evaluate.py --dataset FinanceDB --case case1 --model gpt-4o
+python llm_evaluate.py --dataset FinanceDB --case case1 --model gpt-4o</pre>
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>参数</th><th>含义</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>--dataset</code></td><td>FinanceDB、PaperDB、StudentDB 或 LegalDB</td></tr>
+          <tr><td><code>--case</code></td><td>数据集中的案例，例如 case1</td></tr>
+          <tr><td><code>--model</code></td><td>模型名，例如 gpt-4o、claude-3-5-sonnet、qwen2.5-72b-instruct</td></tr>
+          <tr><td><code>--run_name</code></td><td>自定义本次输出的运行标识</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note"><code>update_experiment/</code> 里还有一组模式变更实验，覆盖字段的新增、删除和更新。</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>DBMosaic · VLDB 2026 · <a href="https://github.com/HKUSTDial/DBMosaic">github.com/HKUSTDial/DBMosaic</a></span>
+      <span>From documents to databases. <a class="back-top" href="#about" aria-label="返回顶部">↑</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="locales.js?v=8" defer></script>
+  <script src="script.js?v=5" defer></script>
+</body>
+</html>

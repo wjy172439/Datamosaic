@@ -1,0 +1,18 @@
+﻿q_id,question,ground_truth,predicted_answer,manual_check,evidence_pages,steps_used,runtime_seconds
+1061,"what is the change of  Best Buy's gross margins change from FY2022 to FY2021? Answer in percentage terms, round to 2 decimal places.",1.08%,0.10%,incorrect,[40],9,283.767
+1062,"Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Best Buy in FY2022?",Operations activities,Operating activities,equivalent,[42],8,133.259
+1063,"what is Return on Capital Employed for the fiscal year ending January 28, 2023? round your answer to three decimal places",0.263,0.263,exact,"[25, 39]",11,250.467
+1064,"what is After-tax Return on Average Equity  for the fiscal year ending January 28, 2023? round your answer to three decimal places",0.488,0.488,exact,"[39, 40]",13,339.034
+1065,"What is Interest to Average Total Debt for the fiscal year ending January 28, 2023? Answer in percentage term, round to three decimal places",2.91%,2.911%,near,"[39, 40]",8,158.863
+1066,"what is capitalization ratio for Best Buy for the fiscal year ending January 28, 2023? Answer in percentage term, round to one decimal places.",29.6%,29.6%,exact,[39],10,214.881
+1067,"what is Cash and cash equivalents for Best Buy for the fiscal year ending January 28, 2023? Answer in million",1874,"1,874",equivalent,[44],8,147.287
+1068,how does Best Buy record Merchandise inventories?,the lower of cost or net realizable value,"Best Buy records merchandise inventories at the lower of cost or net realizable value. The cost of inventory is determined using the weighted-average method, which includes costs of in-bound freight to distribution centers and certain vendor allowances. Vendor allowances based on purchases are initially deferred and recorded as a reduction of merchandise inventory, and are recognized as a reduction to cost of sales when the associated inventory is sold. The inventory valuation also reflects adjustments for physical inventory losses (such as theft), which are monitored through full location counts (typically once per year) and regular cycle counts. Additionally, costs associated with storing and transporting merchandise to retail stores are expensed as incurred.",contains_answer,[45],13,502.618
+1069,"what goodwill does Best Buy have for for the fiscal year ending January 28, 2023?",1383,"$1,383 million",equivalent,[39],6,120.18
+1070,"what is Gross Profit to Total Assets ratio for Best Buy for the fiscal year ending January 28, 2023? Round Your answer to three decimal places.",0.627,0.627,exact,"[39, 40]",11,220.448
+1071,"what proportion does Best Buy have female employees in new, salaried field positions  for the fiscal year ending January 28, 2023?",25%,25%,exact,[7],5,83.374
+1072,how many Domestic store does Best Buy have in fiscal 2023?,978,978,exact,[19],7,135.012
+1073,what is total current assets in FY2023 for Bestbuy? Answer in million.,8802,"8,802",equivalent,[39],9,160.795
+1074,what is basic earnings per ordinary share in FY2023 for Bestbuy?,6.31,6.31,exact,[40],8,143.73
+1075,what is interest coverage ratio for AMCOR'FY 2020? round your answer to three decimal?,51.286,,no_answer,[40],32,1030.506
+1076,"What is effective tax ratio of Best Buy for for the fiscal year ending January 28, 2023?Answer in percentage term, round to one decimal places.",20.7%,20.7%,exact,[40],6,95.704
+1077,"what is invested capital  of Best Buy for for the fiscal year ending January 28, 2023? Answer in million.",13929,2097,incorrect,[40],18,586.019

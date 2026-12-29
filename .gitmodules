@@ -1,0 +1,3 @@
+[submodule "module/Ontology-NL2SQL"]
+	path = module/Ontology-NL2SQL
+	url = https://github.com/HKUSTDial/Ontology-NL2SQL.git

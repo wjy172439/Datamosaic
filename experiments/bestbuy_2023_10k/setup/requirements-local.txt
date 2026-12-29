@@ -1,0 +1,11 @@
+# Extra packages needed by MinerU 3.4.5 and the DocPilot agent on this machine
+mineru[pipeline]==3.4.5
+six
+openai<3
+python-dotenv
+requests
+tiktoken
+PyMuPDF<1.27
+pandas
+tree_sitter
+socksio

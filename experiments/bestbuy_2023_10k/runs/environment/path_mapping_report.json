@@ -1,0 +1,110 @@
+{
+  "datasets": {
+    "DUDE": {
+      "kept_samples": 0,
+      "max_samples": null,
+      "missing_pdf": [],
+      "pdf_dir": "data/DocVQA/DUDE/extracted/DUDE_train-val-test_binaries/PDF/train",
+      "root": "data/DocVQA/DUDE",
+      "sample_file": "data/DocVQA/DUDE/data/datasets/DUDE/calculation.json"
+    },
+    "DocBench": {
+      "data_dir": "data/DocVQA/DocBench/data",
+      "kept_samples": 0,
+      "max_samples": null,
+      "missing_pdf": [],
+      "missing_qa": [
+        {
+          "data_dir": "data/DocVQA/DocBench/data",
+          "reason": "directory not found"
+        }
+      ],
+      "root": "data/DocVQA/DocBench"
+    },
+    "FinRAGBench-V": {
+      "documents": 0,
+      "image_dir": "data/DocVQA/FinRAGBench-V/data/corpus/en/img_origin",
+      "image_files": 0,
+      "kept_samples": 0,
+      "max_samples": null,
+      "missing_images": [],
+      "root": "data/DocVQA/FinRAGBench-V",
+      "sample_file": "data/DocVQA/FinRAGBench-V/data/DocVQA/FinRAGBench-V/data/queries/queries_en.json"
+    },
+    "LongDocURL": {
+      "documents": 0,
+      "image_files": 0,
+      "image_root": "data/DocVQA/LongDocURL/data/pdf_pngs",
+      "kept_samples": 0,
+      "max_docs": null,
+      "max_samples": null,
+      "missing_images": [
+        {
+          "image_root": "data/DocVQA/LongDocURL/data/pdf_pngs",
+          "reason": "directory not found"
+        }
+      ],
+      "missing_pdf": [],
+      "root": "data/DocVQA/LongDocURL",
+      "sample_files": {},
+      "sample_jsonl": "data/datasets/LongDocURL/LongDocURL_public_multi_evidence_sources.jsonl",
+      "selected_doc_ids": [],
+      "selection_mode": "image_root",
+      "skipped_files": []
+    },
+    "MADQA": {
+      "kept_samples": 0,
+      "max_samples": null,
+      "missing_pdf": [],
+      "pdf_dir": "data/DocVQA/MADQA/dataset/data/pdfs",
+      "root": "data/DocVQA/MADQA/dataset",
+      "sample_file": "data/DocVQA/MADQA/dataset/data/DocVQA/MADQA/dataset/data/dev.json"
+    },
+    "MMDocRAG": {
+      "kept_samples": 0,
+      "max_samples": null,
+      "missing_pdf": [],
+      "root": "data/DocVQA/MMDocRAG",
+      "sample_files": {
+        "data/DocVQA/MMDocRAG/data/DocVQA/MMDocRAG/dev_15.jsonl": {
+          "kept": 0,
+          "seen": 0
+        },
+        "data/DocVQA/MMDocRAG/data/DocVQA/MMDocRAG/dev_20.jsonl": {
+          "kept": 0,
+          "seen": 0
+        }
+      }
+    },
+    "MMLongBench-Doc": {
+      "documents_dir": "/home/wangjiayang/新项目/DataMosaic/examples/analyze/MMLongBench-Doc/BESTBUY_2023_10K",
+      "kept_samples": 17,
+      "max_samples": null,
+      "missing_pdf": [],
+      "root": "/home/wangjiayang/新项目/DataMosaic/examples/analyze/MMLongBench-Doc/BESTBUY_2023_10K",
+      "sample_files": {
+        "samples.json": {
+          "kept": 17,
+          "seen": 17
+        }
+      }
+    }
+  },
+  "include": [
+    {
+      "dataset": "MMLongBench-Doc",
+      "doc_id": "BESTBUY_2023_10K"
+    },
+    {
+      "dataset": "MMLongBench-Doc",
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    }
+  ],
+  "missing_images": [
+    {
+      "image_root": "data/DocVQA/LongDocURL/data/pdf_pngs",
+      "reason": "directory not found"
+    }
+  ],
+  "missing_pdf": []
+}

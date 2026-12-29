@@ -1,0 +1,24 @@
+DocPilot batch:   0%|          | 0/17 [00:00<?, ?sample/s]                                                          DocPilot batch:   6%|▌         | 1/17 [02:13<35:32, 133.27s/sample]DocPilot batch:  12%|█▏        | 2/17 [02:13<16:39, 66.64s/sample]                                                                   DocPilot batch:  12%|█▏        | 2/17 [02:38<16:39, 66.64s/sample]DocPilot batch:  18%|█▊        | 3/17 [02:38<11:33, 49.54s/sample]                                                                  DocPilot batch:  18%|█▊        | 3/17 [04:10<11:33, 49.54s/sample]DocPilot batch:  24%|██▎       | 4/17 [04:10<14:08, 65.24s/sample]                                                                  DocPilot batch:  24%|██▎       | 4/17 [05:06<14:08, 65.24s/sample]DocPilot batch:  29%|██▉       | 5/17 [05:06<12:22, 61.92s/sample]                                                                  DocPilot batch:  29%|██▉       | 5/17 [05:39<12:22, 61.92s/sample]DocPilot batch:  35%|███▌      | 6/17 [05:39<09:35, 52.28s/sample]                                                                  DocPilot batch:  35%|███▌      | 6/17 [05:48<09:35, 52.28s/sample]DocPilot batch:  41%|████      | 7/17 [05:48<06:23, 38.40s/sample]                                                                  DocPilot batch:  41%|████      | 7/17 [07:06<06:23, 38.40s/sample]DocPilot batch:  47%|████▋     | 8/17 [07:06<07:38, 50.93s/sample]                                                                  DocPilot batch:  47%|████▋     | 8/17 [07:11<07:38, 50.93s/sample]DocPilot batch:  53%|█████▎    | 9/17 [07:11<04:53, 36.73s/sample]                                                                  DocPilot batch:  53%|█████▎    | 9/17 [09:19<04:53, 36.73s/sample]DocPilot batch:  59%|█████▉    | 10/17 [09:19<07:33, 64.75s/sample]                                                                   DocPilot batch:  59%|█████▉    | 10/17 [09:21<07:33, 64.75s/sample]DocPilot batch:  65%|██████▍   | 11/17 [09:21<04:33, 45.58s/sample]                                                                   DocPilot batch:  65%|██████▍   | 11/17 [09:52<04:33, 45.58s/sample]DocPilot batch:  71%|███████   | 12/17 [09:52<03:25, 41.14s/sample]                                                                   DocPilot batch:  71%|███████   | 12/17 [11:28<03:25, 41.14s/sample]DocPilot batch:  76%|███████▋  | 13/17 [11:28<03:50, 57.64s/sample]                                                                   DocPilot batch:  76%|███████▋  | 13/17 [11:43<03:50, 57.64s/sample]DocPilot batch:  82%|████████▏ | 14/17 [11:43<02:14, 44.84s/sample]                                                                   DocPilot batch:  82%|████████▏ | 14/17 [12:33<02:14, 44.84s/sample]DocPilot batch:  88%|████████▊ | 15/17 [12:33<01:32, 46.36s/sample]                                                                   DocPilot batch:  88%|████████▊ | 15/17 [21:14<01:32, 46.36s/sample]DocPilot batch:  94%|█████████▍| 16/17 [21:14<03:09, 189.12s/sample]                                                                    DocPilot batch:  94%|█████████▍| 16/17 [26:31<03:09, 189.12s/sample]DocPilot batch: 100%|██████████| 17/17 [26:31<00:00, 227.80s/sample]DocPilot batch: 100%|██████████| 17/17 [26:31<00:00, 93.64s/sample] 
+running qid=1062 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1065 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1063 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1067 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1064 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1066 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1069 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1071 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1070 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1072 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1073 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1076 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1074 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1068 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1077 doc=BESTBUY_2023_10K.pdf ... done
+running qid=1075 doc=BESTBUY_2023_10K.pdf ... done
+{
+  "question_file": "/home/wangjiayang/新项目/DataMosaic/examples/analyze/MMLongBench-Doc/BESTBUY_2023_10K/qa.jsonl",
+  "run_count": 17,
+  "skipped_count": 1,
+  "runtime_seconds": 1591.893,
+  "merged_output": "/data/wangjiayang/docpilot/runs/outputs/qwen3.7-plus/mmlongbench-doc/20261229T094904Z-qa.json"
+}

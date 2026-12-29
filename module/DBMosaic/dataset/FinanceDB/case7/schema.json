@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "generator": "Finance Table Designer",
+    "generated_at": "2025-09-26T00:00:00Z",
+    "tables_count": 10,
+    "relations_count": 0
+  },
+  "tables": [
+    {
+      "id": "table_1",
+      "name": "cashAndCashEquivalents",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "asOfDate", "type": "DATE", "description": "Date of the balance sheet" },
+        { "name": "cashAndEquivalents", "type": "DECIMAL(20,4)", "description": "Cash and cash equivalents" }
+      ]
+    },
+    {
+      "id": "table_2",
+      "name": "receivablesAndInventory",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "asOfDate", "type": "DATE", "description": "Date of the balance sheet" },
+        { "name": "accountsReceivable", "type": "DECIMAL(20,4)", "description": "Accounts receivable, net" },
+        { "name": "inventory", "type": "DECIMAL(20,4)", "description": "Value of inventory" }
+      ]
+    },
+    {
+      "id": "table_3",
+      "name": "currentAssetsSummary",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "asOfDate", "type": "DATE", "description": "Date of the balance sheet" },
+        { "name": "totalCurrentAssets", "type": "DECIMAL(20,4)", "description": "Total current assets" }
+      ]
+    },
+    {
+      "id": "table_4",
+      "name": "fixedAssets",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "propertyPlantEquipment", "type": "DECIMAL(20,4)", "description": "Property, plant, and equipment (PPE)" }
+      ]
+    },
+    {
+      "id": "table_5",
+      "name": "intangibleAssetsAndGoodwill",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "goodwill", "type": "DECIMAL(20,4)", "description": "Goodwill value" },
+        { "name": "intangibleAssets", "type": "DECIMAL(20,4)", "description": "Intangible assets, net" }
+      ]
+    },
+    {
+      "id": "table_6",
+      "name": "totalAssetsSummary",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "totalAssets", "type": "DECIMAL(20,4)", "description": "Total assets" }
+      ]
+    },
+    {
+      "id": "table_7",
+      "name": "currentLiabilities",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "accountsPayable", "type": "DECIMAL(20,4)", "description": "Accounts payable" },
+        { "name": "totalCurrentLiabilities", "type": "DECIMAL(20,4)", "description": "Total current liabilities" }
+      ]
+    },
+    {
+      "id": "table_8",
+      "name": "longTermDebt",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "longTermDebt", "type": "DECIMAL(20,4)", "description": "Long-term debt" }
+      ]
+    },
+    {
+      "id": "table_9",
+      "name": "totalLiabilitiesSummary",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "totalLiabilities", "type": "DECIMAL(20,4)", "description": "Total liabilities" }
+      ]
+    },
+    {
+      "id": "table_10",
+      "name": "shareholdersEquity",
+      "type": "entity",
+      "fields": [
+        { "name": "CompanyName", "type": "VARCHAR(255)", "constraints": { "primary_key": true, "nullable": false }, "description": "Full legal name of the company" },
+        { "name": "asOfDate", "type": "DATE", "description": "Date of the balance sheet" },
+        { "name": "totalEquity", "type": "DECIMAL(20,4)", "description": "Total stockholders' equity" }
+      ]
+    }
+  ],
+  "relations": []
+}

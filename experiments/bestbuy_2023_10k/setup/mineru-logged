@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+/data/wangjiayang/docpilot/venv/bin/mineru "$@" 2>&1 | tee /data/wangjiayang/docpilot/logs/mineru.log
+exit ${PIPESTATUS[0]}
