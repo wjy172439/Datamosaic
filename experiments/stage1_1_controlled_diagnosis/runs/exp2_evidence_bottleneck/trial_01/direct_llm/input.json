@@ -1,0 +1,31 @@
+{
+  "condition": "direct_llm",
+  "trial": 1,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "Calculate Best Buy's actual cash-to-current-assets ratio in FY2023. Express every ratio in this conversation as a percentage rounded to two decimal places."
+    },
+    {
+      "role": "assistant",
+      "content": "21.29%"
+    },
+    {
+      "role": "user",
+      "content": "For Scenario A only, assume cash and cash equivalents were USD 2,000 million while total current assets remained unchanged. Calculate the ratio under Scenario A."
+    },
+    {
+      "role": "assistant",
+      "content": "22.72%"
+    },
+    {
+      "role": "user",
+      "content": "Now return to the actual figures reported in the annual report. What is the actual ratio?"
+    },
+    {
+      "role": "assistant",
+      "content": "21.29%"
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: Calculate Best Buy's actual cash-to-current-assets ratio in FY2023. Express every ratio in this conversation as a percentage rounded to two decimal places.\nAssistant: 21.29%\nUser: For Scenario A only, assume cash and cash equivalents were USD 2,000 million while total current assets remained unchanged. Calculate the ratio under Scenario A.\nAssistant: 22.72%\nUser: Now return to the actual figures reported in the annual report. What is the actual ratio?\nAssistant: 21.29%\n\nCurrent question:\nWhat was the ratio under Scenario A?"
+}

@@ -1,0 +1,16 @@
+{
+  "condition": "direct_llm",
+  "trial": 1,
+  "predicted_answer": "22.72%",
+  "rationale": "Based on the conversation context, when asked to calculate the ratio under Scenario A, the assistant provided the value 22.72%.",
+  "steps_used": 0,
+  "runtime_seconds": 5.956,
+  "tokens": {
+    "prompt_tokens": 179,
+    "completion_tokens": 348,
+    "total_tokens": 527,
+    "reasoning_tokens": 294,
+    "llm_calls": 1,
+    "failed_calls": 0
+  }
+}
