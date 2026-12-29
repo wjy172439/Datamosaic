@@ -1,0 +1,202 @@
+{
+  "case01": {
+    "name": "Evidence Reuse",
+    "turns": [
+      {
+        "question": "What were Best Buy's total current assets in FY2023?",
+        "expected": "8802",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "What were Best Buy's cash and cash equivalents in FY2023?",
+        "expected": "1874",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "Using the results from our previous two questions, calculate the ratio of cash and cash equivalents to total current assets. Provide the percentage rounded to two decimal places and cite the supporting evidence.",
+        "expected": "21.29%",
+        "kind": "num",
+        "target": true
+      }
+    ]
+  },
+  "case02A": {
+    "name": "Semantic Knowledge Accumulation (0 intervening)",
+    "turns": [
+      {
+        "question": "For this analysis, define our internal metric LQ7 as cash and cash equivalents divided by total current assets, expressed as a percentage rounded to two decimal places. First, report Best Buy's FY2023 total current assets.",
+        "expected": "8802",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "Calculate Best Buy's LQ7 for FY2023.",
+        "expected": "21.29%",
+        "kind": "num",
+        "target": true
+      }
+    ]
+  },
+  "case02B": {
+    "name": "Semantic Knowledge Accumulation (2 intervening)",
+    "turns": [
+      {
+        "question": "For this analysis, define our internal metric LQ7 as cash and cash equivalents divided by total current assets, expressed as a percentage rounded to two decimal places. First, report Best Buy's FY2023 total current assets.",
+        "expected": "8802",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "How does Best Buy record merchandise inventories?",
+        "expected": "the lower of cost or net realizable value",
+        "kind": "text",
+        "target": false
+      },
+      {
+        "question": "How many Domestic stores did Best Buy have in FY2023?",
+        "expected": "978",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "Calculate Best Buy's LQ7 for FY2023.",
+        "expected": "21.29%",
+        "kind": "num",
+        "target": true
+      }
+    ]
+  },
+  "case02C": {
+    "name": "Semantic Knowledge Accumulation (5 intervening)",
+    "turns": [
+      {
+        "question": "For this analysis, define our internal metric LQ7 as cash and cash equivalents divided by total current assets, expressed as a percentage rounded to two decimal places. First, report Best Buy's FY2023 total current assets.",
+        "expected": "8802",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "How does Best Buy record merchandise inventories?",
+        "expected": "the lower of cost or net realizable value",
+        "kind": "text",
+        "target": false
+      },
+      {
+        "question": "How many Domestic stores did Best Buy have in FY2023?",
+        "expected": "978",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "What was Best Buy's basic earnings per share in FY2023?",
+        "expected": "6.31",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "What was Best Buy's effective tax ratio in FY2023?",
+        "expected": "20.7%",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "What was Best Buy's FY2023 goodwill?",
+        "expected": "1383",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "Calculate Best Buy's LQ7 for FY2023.",
+        "expected": "21.29%",
+        "kind": "num",
+        "target": true
+      }
+    ]
+  },
+  "case03": {
+    "name": "Knowledge Update",
+    "turns": [
+      {
+        "question": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?",
+        "expected": "8802",
+        "kind": "num",
+        "target": false,
+        "unit": "million"
+      },
+      {
+        "question": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?",
+        "expected": "1.383",
+        "kind": "num",
+        "target": true,
+        "unit": "billion"
+      },
+      {
+        "question": "How many Domestic stores did Best Buy have in FY2023?",
+        "expected": "978",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "What were its FY2023 cash and cash equivalents?",
+        "expected": "1.874",
+        "kind": "num",
+        "target": true,
+        "unit": "billion"
+      }
+    ]
+  },
+  "case04": {
+    "name": "Knowledge Scope",
+    "turns": [
+      {
+        "question": "Calculate Best Buy's actual cash-to-current-assets ratio in FY2023.",
+        "expected": "21.29%",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "For Scenario A only, assume cash and cash equivalents were USD 2,000 million while total current assets remained unchanged. Calculate the ratio under Scenario A.",
+        "expected": "22.72%",
+        "kind": "num",
+        "target": true
+      },
+      {
+        "question": "Now return to the actual figures reported in the annual report. What is the actual ratio?",
+        "expected": "21.29%",
+        "kind": "num",
+        "target": true
+      },
+      {
+        "question": "What was the ratio under Scenario A?",
+        "expected": "22.72%",
+        "kind": "num",
+        "target": true
+      }
+    ]
+  },
+  "case05": {
+    "name": "Provenance Reuse",
+    "turns": [
+      {
+        "question": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source.",
+        "expected": "8802",
+        "kind": "num",
+        "target": false
+      },
+      {
+        "question": "Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023.",
+        "expected": "1383",
+        "kind": "num",
+        "target": true
+      },
+      {
+        "question": "Present both values together, with their original supporting evidence.",
+        "expected": "8802;1383",
+        "kind": "multi",
+        "target": true
+      }
+    ]
+  }
+}

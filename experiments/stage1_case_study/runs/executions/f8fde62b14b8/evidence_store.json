@@ -1,0 +1,102 @@
+{
+  "BESTBUY_2023_10K.pdf::page::39::block::0::table::1": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::39::block::0::table::1",
+    "node_id": "BESTBUY_2023_10K.pdf::page::39::block::0",
+    "page": 39,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Assets</td><td></td><td></td></tr><tr><td>Current assets</td><td></td><td></td></tr><tr><td>Cash and cash equivalents</td><td>1,874</td><td>$ 2,936</td></tr><tr><td>Receivables, net</td><td>1,141</td><td>1,042</td></tr><tr><td>Merchandise inventories</td><td></td><td></td></tr><tr><td>Other current assets</td><td>5,140</td><td>5,965</td></tr><tr><td></td><td>647</td><td>596</td></tr><tr><td>Total current assets</td><td>8,802</td><td>10,539</td></tr><tr><td>Property and equipment</td><td></td><td></td></tr><tr><td>Land and buildings</td><td>688</td><td>671</td></tr><tr><td>Leasehold improvements Fixtures and equipment</td><td>2,260</td><td>2,160</td></tr><tr><td>Property under finance leases</td><td>3,928</td><td>5,419</td></tr><tr><td>Gross property and equipment</td><td>100</td><td>91</td></tr><tr><td>Less accumulated depreciation</td><td>6,976</td><td>8,341</td></tr><tr><td>Net property and equipment</td><td>4,624</td><td>6,091</td></tr><tr><td>Operating lease assets</td><td>2,352</td><td>2,250</td></tr><tr><td>Goodwill</td><td>2,746</td><td>2,654</td></tr><tr><td>Other assets</td><td>1,383</td><td>1,384</td></tr><tr><td>Total assets</td><td>520 $ 15,803</td><td>677 17,504</td></tr></table>",
+      "caption": "",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table on page 39",
+      "bbox": [
+        24,
+        98,
+        967,
+        333
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto"
+      },
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::39::page_figure::2": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::39::page_figure::2",
+    "node_id": "BESTBUY_2023_10K.pdf::page::39",
+    "page": 39,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page39.png",
+      "kind": "page_screenshot",
+      "page": 39,
+      "doc_id": "BESTBUY_2023_10K.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 38,
+      "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page39.png",
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::42::block::1::table::3": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::42::block::1::table::3",
+    "node_id": "BESTBUY_2023_10K.pdf::page::42::block::1",
+    "page": 42,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Fiscal Years Ended</td><td>January 28, 2023</td><td>January 29, 2022</td><td>January 30, 2021</td></tr><tr><td>Operating activities</td><td></td><td></td><td></td></tr><tr><td>Net earnings</td><td>1,419</td><td>2,454</td><td>1,798</td></tr><tr><td>Adjustments to reconcile net earnings to total cash provided by operating activities:</td><td></td><td></td><td></td></tr><tr><td>Depreciation and amortization</td><td>918</td><td>869</td><td>839</td></tr><tr><td>Restructuring charges</td><td>147</td><td>(34)</td><td>254</td></tr><tr><td>Stock-based compensation</td><td>138</td><td>141</td><td>135</td></tr><tr><td>Deferred income taxes</td><td>51</td><td>14</td><td>(36)</td></tr><tr><td>Other, net</td><td>12</td><td>11</td><td>3</td></tr><tr><td>Changes in operating assets and liabilities, net of acquired assets and liabilities:</td><td></td><td></td><td></td></tr><tr><td>Receivables</td><td>(103)</td><td>17</td><td>73</td></tr><tr><td>Merchandise inventories</td><td>809</td><td>(328)</td><td>(435)</td></tr><tr><td>Other assets</td><td>(21)</td><td>(14)</td><td>(51)</td></tr><tr><td>Accounts payable</td><td>(1,099)</td><td>(201)</td><td>1,676</td></tr><tr><td>Income taxes</td><td>36</td><td>(156)</td><td>173</td></tr><tr><td>Other liabilities</td><td>(483)</td><td>479</td><td>498</td></tr><tr><td>Total cash provided by operating activities</td><td>1,824</td><td>3,252</td><td>4,927</td></tr><tr><td>Investing activities Additions to property and equipment, net of $35, $46 and $32, respectively, of non-cash</td><td></td><td></td><td></td></tr><tr><td>capital expenditures</td><td>(930)</td><td>(737)</td><td>(713)</td></tr><tr><td>Purchases of investments</td><td>(46)</td><td>(233)</td><td>(620)</td></tr><tr><td>Sales of investments</td><td>7</td><td>66</td><td>546</td></tr><tr><td>Acquisitions, net of cash acquired</td><td></td><td>(468)</td><td></td></tr><tr><td>Other, net</td><td>7</td><td></td><td>(1)</td></tr><tr><td>Total cash used in investing activities</td><td>(962)</td><td>(1,372)</td><td>(788)</td></tr><tr><td>Financing activities</td><td></td><td></td><td></td></tr><tr><td>Repurchase of common stock</td><td>(1,014)</td><td>(3,502)</td><td>(312)</td></tr><tr><td>Issuance of common stock</td><td>16</td><td>29</td><td>28</td></tr><tr><td>Dividends paid</td><td>(789)</td><td>(688)</td><td>(568)</td></tr><tr><td>Borrowings of debt</td><td></td><td></td><td>1,892</td></tr><tr><td>Repayments of debt</td><td>(19)</td><td>(133)</td><td>(1,916)</td></tr><tr><td>Other, net</td><td></td><td>(3)</td><td></td></tr><tr><td>Total cash used in financing activities</td><td>(1,806)</td><td>(4,297)</td><td>(876)</td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>Effect of exchange rate changes on cash</td><td>(8)</td><td>(3)</td><td>7</td></tr><tr><td>Increase (decrease) in cash, cash equivalents and restricted cash Cash, cash equivalents and restricted cash at beginning of period</td><td>(952)</td><td>(2,420)</td><td>3,270</td></tr><tr><td></td><td>3,205</td><td>5,625</td><td>2,355</td></tr><tr><td>Cash, cash equivalents and restricted cash at end of period</td><td>2,253</td><td>3,205</td><td>$ 5,625</td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>Supplemental cash flow information Income taxes paid</td><td></td><td>716</td><td></td></tr><tr><td>Interest paid</td><td>283</td><td></td><td>$ 442</td></tr></table>",
+      "caption": "",
+      "footnote": "See Notes to Consolidated Financial Statements."
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Consolidated Statements of Cash Flows $ in millions",
+      "bbox": [
+        24,
+        88,
+        967,
+        602
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto"
+      },
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::42::page_figure::4": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::42::page_figure::4",
+    "node_id": "BESTBUY_2023_10K.pdf::page::42",
+    "page": 42,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page42.png",
+      "kind": "page_screenshot",
+      "page": 42,
+      "doc_id": "BESTBUY_2023_10K.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 41,
+      "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page42.png",
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  }
+}

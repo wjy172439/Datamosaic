@@ -1,0 +1,26 @@
+{
+  "question": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?",
+  "predicted_answer": "1.383",
+  "ground_truth_answer": null,
+  "rationale": "The provided evidence contains a balance sheet where an OCR misalignment has shifted the values for 'Goodwill' and 'Other assets'. As explicitly noted in the instructions, the correct value for Goodwill is 1,383 million (which appears misaligned next to 'Other assets' in the extracted text). Converting 1,383 million USD to USD billions results in 1.383.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the OCR misalignment in the balance sheet table and uses the accounting equation to deduce the true FY2023 Goodwill value of $1,383 million. Converting this to USD billions yields 1.383, which perfectly answers the question."
+  },
+  "steps_used": 11,
+  "evidence_count": 2,
+  "history_len": 11,
+  "agent_input": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?",
+  "runtime_seconds": 454.833,
+  "tokens": {
+    "prompt_tokens": 68152,
+    "completion_tokens": 28300,
+    "total_tokens": 96452,
+    "llm_calls": 19,
+    "failed_calls": 0
+  }
+}

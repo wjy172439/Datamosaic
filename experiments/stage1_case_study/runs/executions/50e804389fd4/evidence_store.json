@@ -1,0 +1,51 @@
+{
+  "BESTBUY_2023_10K.pdf::page::39::text::1": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::39::text::1",
+    "node_id": "BESTBUY_2023_10K.pdf::page::39",
+    "page": 39,
+    "modality": "mixed",
+    "content": "Assets Current assets Cash and cash equivalents 1,874 $ 2,936 Receivables, net 1,141 1,042 Merchandise inventories Other current assets 5,140 5,965 647 596 Total current assets 8,802 10,539 Property and equipment Land and buildings 688 671 Leasehold improvements Fixtures and equipment 2,260 2,160 Property under finance leases 3,928 5,419 Gross property and equipment 100 91 Less accumulated depreciation 6,976 8,341 Net property and equipment 4,624 6,091 Operating lease assets 2,352 2,250 Goodwill 2,746 2,654 Other assets 1,383 1,384 Total assets 520 $ 15,803 677 17,504 Liabilities and equity Current liabilities Accounts payable 5,687 6,803 Unredeemed gift card liabilities 274 316 Deferred revenue 1,116 1,103 Accrued compensation and related expenses 405 845 Accrued liabilities 843 946 Current portion of operating lease liabilities 638 648 Current portion of long-term debt 16 13 Total current liabilities 8,979 10,674 Long-term operating lease liabilities 2,164 2,061 Long-term liabilities 705 533 Long-term debt 1,160 1,216 Contingencies and commitments (Note 13) Equity Best Buy Co., Inc. Shareholders' Equity Preferred stock, $1.00 par value: Authorized - 400,000 shares; Issued and outstanding - none Common stock, $0.10 par value: Authorized - 1.0 billion shares; Issued and outstanding - 218.1 million and 227.4 million shares, respectively 22 23 Additional paid-in capital 21 Retained earnings 2,430 2,668 Accumulated other comprehensive income 322 329 Total equity 2,795 3,020 Total liabilities and equity 15,803 17,504 January 29, 2022 Consolidated Balance Sheets $ in millions, except per share amounts 39",
+    "provenance": {
+      "node_type": "document",
+      "title": "Page 39",
+      "bbox": null,
+      "metadata": {
+        "source": "mineru",
+        "page_markdown": "",
+        "mineru_page_index": 38,
+        "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page39.png"
+      },
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::39::block::0::table::2": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::39::block::0::table::2",
+    "node_id": "BESTBUY_2023_10K.pdf::page::39::block::0",
+    "page": 39,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Assets</td><td></td><td></td></tr><tr><td>Current assets</td><td></td><td></td></tr><tr><td>Cash and cash equivalents</td><td>1,874</td><td>$ 2,936</td></tr><tr><td>Receivables, net</td><td>1,141</td><td>1,042</td></tr><tr><td>Merchandise inventories</td><td></td><td></td></tr><tr><td>Other current assets</td><td>5,140</td><td>5,965</td></tr><tr><td></td><td>647</td><td>596</td></tr><tr><td>Total current assets</td><td>8,802</td><td>10,539</td></tr><tr><td>Property and equipment</td><td></td><td></td></tr><tr><td>Land and buildings</td><td>688</td><td>671</td></tr><tr><td>Leasehold improvements Fixtures and equipment</td><td>2,260</td><td>2,160</td></tr><tr><td>Property under finance leases</td><td>3,928</td><td>5,419</td></tr><tr><td>Gross property and equipment</td><td>100</td><td>91</td></tr><tr><td>Less accumulated depreciation</td><td>6,976</td><td>8,341</td></tr><tr><td>Net property and equipment</td><td>4,624</td><td>6,091</td></tr><tr><td>Operating lease assets</td><td>2,352</td><td>2,250</td></tr><tr><td>Goodwill</td><td>2,746</td><td>2,654</td></tr><tr><td>Other assets</td><td>1,383</td><td>1,384</td></tr><tr><td>Total assets</td><td>520 $ 15,803</td><td>677 17,504</td></tr></table>",
+      "caption": "",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table on page 39",
+      "bbox": [
+        24,
+        98,
+        967,
+        333
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto"
+      },
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  }
+}

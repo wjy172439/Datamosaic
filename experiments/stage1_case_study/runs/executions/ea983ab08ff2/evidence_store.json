@@ -1,0 +1,130 @@
+{
+  "BESTBUY_2023_10K.pdf::page::25::block::3::table::1": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::25::block::3::table::1",
+    "node_id": "BESTBUY_2023_10K.pdf::page::25::block::3",
+    "page": 25,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Consolidated Performance Summary</td><td colspan=\"2\">2023</td><td colspan=\"2\">2022</td><td>2021</td></tr><tr><td>Revenue</td><td>$</td><td>46,298 $</td><td>51,761</td><td>$</td><td>47,262</td></tr><tr><td>Revenue % change</td><td></td><td>(10.6)%</td><td></td><td>9.5 %</td><td>8.3 %</td></tr><tr><td>Comparable sales % change</td><td></td><td>(9.9)%</td><td></td><td>10.4 %</td><td>9.7 %</td></tr><tr><td>Gross profit</td><td>$</td><td>9,912</td><td>$</td><td>11,640 $</td><td>10,573</td></tr><tr><td>Gross profit as a % of revenue(1)</td><td></td><td>21.4 %</td><td></td><td>22.5 %</td><td>22.4 %</td></tr><tr><td>SG&amp;A</td><td>$</td><td>7,970</td><td>$</td><td>8,635 $</td><td>7,928</td></tr><tr><td>SG&amp;A as a % of revenue(1)</td><td></td><td>17.2 %</td><td></td><td>16.7 %</td><td>16.8 %</td></tr><tr><td>Restructuring charges</td><td>$</td><td>147</td><td>$</td><td>(34) $</td><td>254</td></tr><tr><td>Operating income</td><td>$</td><td>1,795</td><td>$</td><td>3,039 $</td><td>2,391</td></tr><tr><td>Operating income as a % of revenue</td><td></td><td>3.9 %</td><td></td><td>5.9 %</td><td>5.1 %</td></tr><tr><td>Net earnings</td><td>$</td><td>1,419</td><td>$</td><td>2,454 $</td><td>1,798</td></tr><tr><td>Diluted earnings per share</td><td>$</td><td>6.29</td><td>$</td><td>9.84 $</td><td>6.84</td></tr></table>",
+      "caption": "",
+      "footnote": "(1) Because retailers vary in how they record costs of operating their supply chain between cost of sales and SG&A, our gross profit rate and SG&A rate may not be comparable to other retailers' corresponding rates. For additional information regarding costs classified in cost of sales and SG&A, refer to Note 1, Summary of Significant Accounting Policies, of the Notes to Consolidated Financia Statements, included in Item 8, Financial Statements and Supplementary Data, of this Annual Report on Form 10-K."
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Consolidated Results",
+      "bbox": [
+        24,
+        109,
+        967,
+        270
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto"
+      },
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::25::block::9::table::2": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::25::block::9::table::2",
+    "node_id": "BESTBUY_2023_10K.pdf::page::25::block::9",
+    "page": 25,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Domestic Segment Performance Summary</td><td>2023</td><td>2022</td><td>2021</td></tr><tr><td>Revenue</td><td>$ 42,794</td><td>$ 47,830</td><td>$ 43,293</td></tr><tr><td>Revenue % change</td><td>(10.5)%</td><td>10.5 %</td><td>7.9 %</td></tr><tr><td>Comparable sales % change(1)</td><td>(10.3)%</td><td>11.0 %</td><td>9.2 %</td></tr><tr><td>Gross profit</td><td>$ 9,106</td><td>$ 10,702</td><td>$ 9,720</td></tr><tr><td>Gross profit as a % of revenue</td><td>21.3 %</td><td>22.4 %</td><td>22.5 %</td></tr><tr><td>SG&amp;A</td><td>$ 7,332</td><td>$ 7,946</td><td>$ 7,239</td></tr><tr><td>SG&amp;A as a % of revenue</td><td>17.1 %</td><td>16.6 %</td><td>16.7 %</td></tr><tr><td>Restructuring charges</td><td>$ 140</td><td>$ (39)</td><td>$ 133</td></tr><tr><td>Operating income</td><td>$ 1,634</td><td>$ 2,795</td><td>$ 2,348</td></tr><tr><td>Operating income as a % of revenue</td><td>3.8 %</td><td>5.8 %</td><td>5.4 %</td></tr><tr><td>Selected Online Revenue Data</td><td></td><td></td><td></td></tr><tr><td>Total online revenue</td><td>$ 14,212</td><td>$ 16,430</td><td>18,674</td></tr><tr><td>Online revenue as a % of total segment revenue</td><td>33.2 %</td><td>34.4 %</td><td>$ 43.1 %</td></tr><tr><td>Comparable online sales% change(1)</td><td>(13.5)%</td><td>(12.0)%</td><td>144.4 %</td></tr></table>",
+      "caption": "",
+      "footnote": "(1) Comparable online sales are included in the comparable sales calculation."
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Domestic Segment",
+      "bbox": [
+        24,
+        476,
+        967,
+        662
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto"
+      },
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::25::page_figure::3": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::25::page_figure::3",
+    "node_id": "BESTBUY_2023_10K.pdf::page::25",
+    "page": 25,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page25.png",
+      "kind": "page_screenshot",
+      "page": 25,
+      "doc_id": "BESTBUY_2023_10K.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 24,
+      "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page25.png",
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::28::block::5::table::4": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::28::block::5::table::4",
+    "node_id": "BESTBUY_2023_10K.pdf::page::28::block::5",
+    "page": 28,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td></td><td>2023</td><td>2022</td><td>2021</td></tr><tr><td>Operating income</td><td>1,795</td><td>3,039</td><td>2,391</td></tr><tr><td>% of revenue</td><td>3.9 %</td><td>5.9 %</td><td>5.1 %</td></tr><tr><td>Restructuring - inventory markdowns(1)</td><td></td><td>(6)</td><td>23</td></tr><tr><td>Price-fixing settlement(2)</td><td></td><td></td><td>(21)</td></tr><tr><td>Intangible asset amortization(3)</td><td>86</td><td>82</td><td>80</td></tr><tr><td>Restructuring charges(4)</td><td>147</td><td>(34)</td><td>254</td></tr><tr><td>Acquisition-related transaction costs(3)</td><td></td><td>11</td><td></td></tr><tr><td>Non-GAAP operating income</td><td>2,028</td><td>3,092</td><td>2,727</td></tr><tr><td>% of revenue</td><td>4.4 %</td><td>6.0 %</td><td>5.8 %</td></tr><tr><td>Effective tax rate</td><td></td><td></td><td></td></tr><tr><td>Price-fixing settlement(2)</td><td>20.7 %</td><td>19.0 %</td><td>24.3 %</td></tr><tr><td></td><td>-%</td><td></td><td>0.2 %</td></tr><tr><td>Intangible asset amortization(3)</td><td>0.1 %</td><td>0.1 %</td><td>(0.6)%</td></tr><tr><td>Restructuring charges(4)</td><td>0.2 % -%</td><td>(0.1)%</td><td>(1.0)%</td></tr><tr><td>Gain on investments, net(5)</td><td>21.0 %</td><td></td><td>0.1 %</td></tr><tr><td>Non-GAAP effective tax rate</td><td></td><td>19.0 %</td><td>23.0 %</td></tr><tr><td>Diluted EPS</td><td></td><td>9.84</td><td></td></tr><tr><td>Restructuring - inventory markdowns(1)</td><td>6.29</td><td>(0.02)</td><td>6.84</td></tr><tr><td>Price-fixing settlement(2)</td><td></td><td></td><td>0.09</td></tr><tr><td>Intangible asset amortization(3)</td><td></td><td></td><td>(0.08)</td></tr><tr><td>Restructuring charges(4)</td><td>0.38 0.65</td><td>0.33</td><td>0.30</td></tr><tr><td>Acquisition-related transaction costs(3)</td><td></td><td>(0.14) 0.04</td><td>0.97</td></tr><tr><td>Gain on investments, net(5)</td><td></td><td></td><td>(0.05)</td></tr><tr><td>Income tax impact of non-GAAP adjustments(6)</td><td>(0.24)</td><td>(0.04)</td><td></td></tr><tr><td>Non-GAAP diluted EPS</td><td>7.08</td><td>10.01</td><td>(0.16) 7.91</td></tr></table>",
+      "caption": "",
+      "footnote": "For additional information regarding the nature of charges discussed below, refer to Note 2, Acquisitions; Note 3, Restructuring; Note 4, Goodwill and Intangible Assets; and Note 11, Income Taxes, of the Notes to Consolidated Financial Statements, included in Item 8, Financial Statements and Supplementary Data, of this Annual Report on Form 10-K. (1) Represents inventory markdowns and subsequent adjustments recorded within cost of sales associated with the exit from operations in Mexico. (2) Represents a price-fixing litigation settlement received in relation to products purchased and sold in prior fiscal years. (3) Represents charges associated with acquisitions, including: (1) the non-cash amortization of definite-lived intangible assets, including customer relationships, tradenames and developed technology; and (2) acquisition-related transaction and due diligence costs, primarily comprised of professional fees. (4) Represents restructuring charges, including: (1) charges in fiscal 2023 associated with an enterprise-wide initiative to better align our spending with critical strategies and operations, as well as to optimize our cost structure; and (2) charges in fiscal 2021 and subsequent adjustments in fiscal 2022 associated with actions taken in the Domestic segment to better align the company’s organizational structure with its strategic focus and the exit from operations in Mexico in the International segment. (5) Represents an increase in the fair value of a minority equity investment in fiscal 2021. (6) The non-GAAP adjustments primarily relate to the U.S., Canada and Mexico. As such, the income tax charge is calculated using the statutory tax rate of 24.5% for the U.S. and 26.4% for Canada applied to the non-GAAP adjustments of each country. There is no income tax charge for Mexico non-GAAP items and a minimal amount of U.S. non-GAAP items, as there was no tax benefit recognized on these expenses in the calculation of GAAP income tax expense."
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Non-GAAP Financial Measures",
+      "bbox": [
+        24,
+        185,
+        967,
+        523
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto"
+      },
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  },
+  "BESTBUY_2023_10K.pdf::page::28::page_figure::5": {
+    "evidence_id": "BESTBUY_2023_10K.pdf::page::28::page_figure::5",
+    "node_id": "BESTBUY_2023_10K.pdf::page::28",
+    "page": 28,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page28.png",
+      "kind": "page_screenshot",
+      "page": 28,
+      "doc_id": "BESTBUY_2023_10K.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 27,
+      "auto_dir": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page28.png",
+      "doc_id": "BESTBUY_2023_10K.pdf"
+    },
+    "confidence": 1.0
+  }
+}

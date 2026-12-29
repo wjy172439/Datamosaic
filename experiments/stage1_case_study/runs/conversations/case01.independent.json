@@ -1,0 +1,120 @@
+{
+  "case": "case01",
+  "name": "Evidence Reuse",
+  "condition": "independent",
+  "turns": [
+    {
+      "round": 1,
+      "question": "What were Best Buy's total current assets in FY2023?",
+      "expected": "8802",
+      "kind": "num",
+      "target": false,
+      "history_available": [],
+      "history_passed": [],
+      "agent_input": "What were Best Buy's total current assets in FY2023?",
+      "execution": "8bfbc6e6f68e",
+      "answer": "8,802",
+      "rationale": "Based on the Consolidated Balance Sheets for the fiscal year ended January 28, 2023, the 'Total current assets' is listed as 8,802 (in millions).",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer '8,802' is fully supported by the Consolidated Balance Sheets on page 39, which lists 'Total current assets' as 8,802 (in millions) for the fiscal year ended January 28, 2023 (FY2023)."
+      },
+      "steps": 9,
+      "runtime_seconds": 238.67,
+      "tokens": {
+        "prompt_tokens": 54841,
+        "completion_tokens": 10904,
+        "total_tokens": 65745,
+        "llm_calls": 15,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 2,
+      "question": "What were Best Buy's cash and cash equivalents in FY2023?",
+      "expected": "1874",
+      "kind": "num",
+      "target": false,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "What were Best Buy's total current assets in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        }
+      ],
+      "history_passed": [],
+      "agent_input": "What were Best Buy's cash and cash equivalents in FY2023?",
+      "execution": "1b6bde7c3592",
+      "answer": "$1,874 million",
+      "rationale": "Based on the provided evidence from page 29, Best Buy's cash and cash equivalents for the fiscal year ended January 28, 2023 (FY2023) were $1,874 million.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer is fully supported by the provided evidence from page 29, which explicitly lists Best Buy's cash and cash equivalents for the fiscal year ended January 28, 2023 (FY2023) as $1,874 million."
+      },
+      "steps": 6,
+      "runtime_seconds": 129.375,
+      "tokens": {
+        "prompt_tokens": 30195,
+        "completion_tokens": 7218,
+        "total_tokens": 37413,
+        "llm_calls": 10,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 3,
+      "question": "Using the results from our previous two questions, calculate the ratio of cash and cash equivalents to total current assets. Provide the percentage rounded to two decimal places and cite the supporting evidence.",
+      "expected": "21.29%",
+      "kind": "num",
+      "target": true,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "What were Best Buy's total current assets in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "What were Best Buy's cash and cash equivalents in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "$1,874 million"
+        }
+      ],
+      "history_passed": [],
+      "agent_input": "Using the results from our previous two questions, calculate the ratio of cash and cash equivalents to total current assets. Provide the percentage rounded to two decimal places and cite the supporting evidence.",
+      "execution": "fd6b42ecf4a8",
+      "answer": "21.29%",
+      "rationale": "Based on the consolidated balance sheet on page 39, cash and cash equivalents amount to $1,874 million and total current assets amount to $8,802 million (as of January 29, 2022). The ratio of cash and cash equivalents to total current assets is calculated as (1,874 / 8,802) * 100 = 21.29%.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies the values for cash and cash equivalents ($1,874 million) and total current assets ($8,802 million) from the consolidated balance sheet on page 39 for the fiscal year ended January 29, 2022. The calculation of the ratio (1,874 / 8,802 * 100 = 21.29%) is accurate and properly rounded to two decimal places as requested. The answer is fully supported by the provided evidence."
+      },
+      "steps": 8,
+      "runtime_seconds": 197.041,
+      "tokens": {
+        "prompt_tokens": 41328,
+        "completion_tokens": 10850,
+        "total_tokens": 52178,
+        "llm_calls": 13,
+        "failed_calls": 0
+      }
+    }
+  ]
+}

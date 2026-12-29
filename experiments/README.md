@@ -1,0 +1,6 @@
+# 实验记录
+
+| 日期 | 实验 | 内容 |
+|---|---|---|
+| 2026-12-29 | [bestbuy_2023_10k](bestbuy_2023_10k/README.md) | DocPilot + qwen3.7-plus 在 BESTBUY_2023_10K 上的 17 题 Baseline 测试与溯源 |
+| 2026-12-29 | [stage1_case_study](stage1_case_study/README.md) | Stage 1 对话知识积累探索性实验：五类 Case × 三个对照条件 |

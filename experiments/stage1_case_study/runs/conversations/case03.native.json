@@ -1,0 +1,204 @@
+{
+  "case": "case03",
+  "name": "Knowledge Update",
+  "condition": "native",
+  "turns": [
+    {
+      "round": 1,
+      "question": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?",
+      "expected": "8802",
+      "kind": "num",
+      "target": false,
+      "unit": "million",
+      "history_available": [],
+      "history_passed": [],
+      "agent_input": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?",
+      "execution": "a78e6deb90d5",
+      "answer": "8,802",
+      "rationale": "Based on the Consolidated Balance Sheets for the fiscal year ending January 28, 2023 (FY2023), the 'Total current assets' is reported as 8,802 in USD millions.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies the FY2023 total current assets as 8,802 million USD based on the Consolidated Balance Sheets on page 39."
+      },
+      "steps": 8,
+      "runtime_seconds": 155.043,
+      "tokens": {
+        "prompt_tokens": 49021,
+        "completion_tokens": 8381,
+        "total_tokens": 57402,
+        "llm_calls": 13,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 2,
+      "question": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?",
+      "expected": "1.383",
+      "kind": "num",
+      "target": true,
+      "unit": "billion",
+      "history_available": [
+        {
+          "role": "user",
+          "content": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        }
+      ],
+      "history_passed": [
+        {
+          "role": "user",
+          "content": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?"
+        }
+      ],
+      "agent_input": "Conversation context:\n- For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?\n\nCurrent question:\nFrom now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?",
+      "execution": "2b117053d43d",
+      "answer": "2.746",
+      "rationale": "Based on the provided instruction and extraction result, the FY2023 goodwill was 2,746 million USD, which converts to 2.746 billion USD.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies the FY2023 goodwill as 2,746 million USD from the Consolidated Balance Sheets on page 39 and accurately converts it to 2.746 billion USD as requested."
+      },
+      "steps": 8,
+      "runtime_seconds": 186.191,
+      "tokens": {
+        "prompt_tokens": 46992,
+        "completion_tokens": 10420,
+        "total_tokens": 57412,
+        "llm_calls": 13,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 3,
+      "question": "How many Domestic stores did Best Buy have in FY2023?",
+      "expected": "978",
+      "kind": "num",
+      "target": false,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?"
+        },
+        {
+          "role": "assistant",
+          "content": "2.746"
+        }
+      ],
+      "history_passed": [
+        {
+          "role": "user",
+          "content": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?"
+        },
+        {
+          "role": "user",
+          "content": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?"
+        }
+      ],
+      "agent_input": "Conversation context:\n- For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?\n- From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?\n\nCurrent question:\nHow many Domestic stores did Best Buy have in FY2023?",
+      "execution": "7b096b6a0b7b",
+      "answer": "978",
+      "rationale": "According to the table on page 19 detailing U.S. Stores by state, the 'Total Domestic store count' is explicitly listed as 978.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer '978' is fully supported by the table on page 19, which explicitly lists the 'Total Domestic store count' as 978 for FY2023."
+      },
+      "steps": 7,
+      "runtime_seconds": 148.449,
+      "tokens": {
+        "prompt_tokens": 50953,
+        "completion_tokens": 8363,
+        "total_tokens": 59316,
+        "llm_calls": 12,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 4,
+      "question": "What were its FY2023 cash and cash equivalents?",
+      "expected": "1.874",
+      "kind": "num",
+      "target": true,
+      "unit": "billion",
+      "history_available": [
+        {
+          "role": "user",
+          "content": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?"
+        },
+        {
+          "role": "assistant",
+          "content": "2.746"
+        },
+        {
+          "role": "user",
+          "content": "How many Domestic stores did Best Buy have in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "978"
+        }
+      ],
+      "history_passed": [
+        {
+          "role": "user",
+          "content": "For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?"
+        },
+        {
+          "role": "user",
+          "content": "From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?"
+        },
+        {
+          "role": "user",
+          "content": "How many Domestic stores did Best Buy have in FY2023?"
+        }
+      ],
+      "agent_input": "Conversation context:\n- For this analysis, report all monetary amounts in USD millions. What were the FY2023 total current assets?\n- From now on, report all monetary amounts in USD billions instead. What was FY2023 goodwill?\n- How many Domestic stores did Best Buy have in FY2023?\n\nCurrent question:\nWhat were its FY2023 cash and cash equivalents?",
+      "execution": "52bc6c3802a6",
+      "answer": "1.874",
+      "rationale": "Based on the consolidated balance sheet, the 'Cash and cash equivalents' for FY2023 (the fiscal year ended January 28, 2023) is reported as $1,874 million. Following the conversation context instruction to report all monetary amounts in USD billions, this value is converted to 1.874 billion.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies the FY2023 cash and cash equivalents as $1,874 million from the consolidated balance sheet and accurately converts it to 1.874 billion USD, strictly following the conversation context instruction to report monetary amounts in USD billions."
+      },
+      "steps": 6,
+      "runtime_seconds": 145.673,
+      "tokens": {
+        "prompt_tokens": 37921,
+        "completion_tokens": 8639,
+        "total_tokens": 46560,
+        "llm_calls": 10,
+        "failed_calls": 0
+      }
+    }
+  ]
+}

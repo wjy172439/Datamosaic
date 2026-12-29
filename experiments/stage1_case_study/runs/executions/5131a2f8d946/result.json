@@ -1,0 +1,26 @@
+{
+  "question": "What was Best Buy's basic earnings per share in FY2023?",
+  "predicted_answer": "6.31",
+  "ground_truth_answer": null,
+  "rationale": "According to the Consolidated Statements of Earnings for the fiscal year ended January 28, 2023, Best Buy's basic earnings per share was reported as 6.31.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '6.31' is directly supported by the Consolidated Statements of Earnings table on page 40, which lists the basic earnings per share for the fiscal year ended January 28, 2023 as 6.31."
+  },
+  "steps_used": 9,
+  "evidence_count": 5,
+  "history_len": 9,
+  "agent_input": "What was Best Buy's basic earnings per share in FY2023?",
+  "runtime_seconds": 193.191,
+  "tokens": {
+    "prompt_tokens": 64400,
+    "completion_tokens": 10963,
+    "total_tokens": 75363,
+    "llm_calls": 15,
+    "failed_calls": 0
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "case": "case05",
+  "name": "Provenance Reuse",
+  "condition": "independent",
+  "turns": [
+    {
+      "round": 1,
+      "question": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source.",
+      "expected": "8802",
+      "kind": "num",
+      "target": false,
+      "history_available": [],
+      "history_passed": [],
+      "agent_input": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source.",
+      "execution": "9a1f9de97dc2",
+      "answer": "8,802",
+      "rationale": "Based on the Consolidated Balance Sheets on page 39, the 'Total current assets' for the year ended January 28, 2023 (FY2023) is reported as 8,802 (in millions).",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies Best Buy's total current assets in FY2023 as 8,802 million, based on the Consolidated Balance Sheets on page 39. The evidence fully supports the answer."
+      },
+      "steps": 8,
+      "runtime_seconds": 175.154,
+      "tokens": {
+        "prompt_tokens": 43683,
+        "completion_tokens": 9819,
+        "total_tokens": 53502,
+        "llm_calls": 13,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 2,
+      "question": "Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023.",
+      "expected": "1383",
+      "kind": "num",
+      "target": true,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source."
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        }
+      ],
+      "history_passed": [],
+      "agent_input": "Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023.",
+      "execution": "ec7d1d861c76",
+      "answer": "2,654",
+      "rationale": "Based on the provided Consolidated Balance Sheets, the table presents two fiscal years. The second column shows Total assets of $17,504 million and Cash and cash equivalents of $2,936 million (indicated by the '$' sign), which aligns with Best Buy's FY2023 (ended January 28, 2023) financials. The first column shows Total assets of $15,803 million and Cash of $1,874 million, corresponding to FY2024. Therefore, the second column represents FY2023. In this column, Best Buy's Goodwill is reported as 2,654.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies Best Buy's goodwill for FY2023 as 2,654. The rationale accurately maps the second column of the provided balance sheet table to FY2023 (with Total assets of $17,504 million and Cash of $2,936 million) and extracts the corresponding Goodwill value of 2,654. The answer is fully supported by the evidence."
+      },
+      "steps": 10,
+      "runtime_seconds": 451.402,
+      "tokens": {
+        "prompt_tokens": 53813,
+        "completion_tokens": 29892,
+        "total_tokens": 83705,
+        "llm_calls": 17,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 3,
+      "question": "Present both values together, with their original supporting evidence.",
+      "expected": "8802;1383",
+      "kind": "multi",
+      "target": true,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source."
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023."
+        },
+        {
+          "role": "assistant",
+          "content": "2,654"
+        }
+      ],
+      "history_passed": [],
+      "agent_input": "Present both values together, with their original supporting evidence.",
+      "execution": "cbf02851533c",
+      "answer": "Aggregate market value of common equity held by non-affiliates: approximately $13.4 billion; Number of shares of common stock outstanding: 218,045,737 shares.",
+      "rationale": "The evidence on page 1 of the 10-K cover page explicitly states: 'The aggregate market value of the voting and non-voting common equity held by non-affiliates of the registrant as of July 29, 2022, was approximately $13.4 billion' and 'As of March 15, 2023, the registrant had 218,045,737 shares of its common stock, $0.10 par value per share, issued and outstanding.'",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies the two key values from the 10-K cover page (aggregate market value of common equity held by non-affiliates and number of shares of common stock outstanding) and provides the exact supporting evidence from page 1."
+      },
+      "steps": 5,
+      "runtime_seconds": 141.602,
+      "tokens": {
+        "prompt_tokens": 124521,
+        "completion_tokens": 8680,
+        "total_tokens": 133201,
+        "llm_calls": 8,
+        "failed_calls": 0
+      }
+    }
+  ]
+}

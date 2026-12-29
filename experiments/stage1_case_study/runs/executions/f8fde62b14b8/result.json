@@ -1,0 +1,26 @@
+{
+  "question": "What were its FY2023 cash and cash equivalents?",
+  "predicted_answer": "1,874",
+  "ground_truth_answer": null,
+  "rationale": "Based on the Consolidated Balance Sheets for the fiscal year ended January 28, 2023, the 'Cash and cash equivalents' is listed as 1,874 (in millions).",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the FY2023 cash and cash equivalents as 1,874 (in millions) based on the Consolidated Balance Sheets on page 39."
+  },
+  "steps_used": 6,
+  "evidence_count": 4,
+  "history_len": 6,
+  "agent_input": "What were its FY2023 cash and cash equivalents?",
+  "runtime_seconds": 113.452,
+  "tokens": {
+    "prompt_tokens": 47189,
+    "completion_tokens": 6580,
+    "total_tokens": 53769,
+    "llm_calls": 10,
+    "failed_calls": 0
+  }
+}

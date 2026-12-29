@@ -1,0 +1,26 @@
+{
+  "question": "Present both values together, with their original supporting evidence.",
+  "predicted_answer": "Aggregate market value of common equity held by non-affiliates: approximately $13.4 billion; Number of shares of common stock outstanding: 218,045,737 shares.",
+  "ground_truth_answer": null,
+  "rationale": "The evidence on page 1 of the 10-K cover page explicitly states: 'The aggregate market value of the voting and non-voting common equity held by non-affiliates of the registrant as of July 29, 2022, was approximately $13.4 billion' and 'As of March 15, 2023, the registrant had 218,045,737 shares of its common stock, $0.10 par value per share, issued and outstanding.'",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the two key values from the 10-K cover page (aggregate market value of common equity held by non-affiliates and number of shares of common stock outstanding) and provides the exact supporting evidence from page 1."
+  },
+  "steps_used": 5,
+  "evidence_count": 3,
+  "history_len": 5,
+  "agent_input": "Present both values together, with their original supporting evidence.",
+  "runtime_seconds": 141.602,
+  "tokens": {
+    "prompt_tokens": 124521,
+    "completion_tokens": 8680,
+    "total_tokens": 133201,
+    "llm_calls": 8,
+    "failed_calls": 0
+  }
+}

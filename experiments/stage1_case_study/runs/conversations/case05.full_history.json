@@ -1,0 +1,146 @@
+{
+  "case": "case05",
+  "name": "Provenance Reuse",
+  "condition": "full_history",
+  "turns": [
+    {
+      "round": 1,
+      "question": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source.",
+      "expected": "8802",
+      "kind": "num",
+      "target": false,
+      "history_available": [],
+      "history_passed": [],
+      "agent_input": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source.",
+      "execution": "9a1f9de97dc2",
+      "answer": "8,802",
+      "rationale": "Based on the Consolidated Balance Sheets on page 39, the 'Total current assets' for the year ended January 28, 2023 (FY2023) is reported as 8,802 (in millions).",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly identifies Best Buy's total current assets in FY2023 as 8,802 million, based on the Consolidated Balance Sheets on page 39. The evidence fully supports the answer."
+      },
+      "steps": 8,
+      "runtime_seconds": 175.154,
+      "tokens": {
+        "prompt_tokens": 43683,
+        "completion_tokens": 9819,
+        "total_tokens": 53502,
+        "llm_calls": 13,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 2,
+      "question": "Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023.",
+      "expected": "1383",
+      "kind": "num",
+      "target": true,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source."
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        }
+      ],
+      "history_passed": [
+        {
+          "role": "user",
+          "content": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source."
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        }
+      ],
+      "agent_input": "Conversation context:\nUser: Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source.\nAssistant: 8,802\n\nCurrent question:\nUsing the same balance sheet you identified previously, report Best Buy's goodwill in FY2023.",
+      "execution": "98baa35cbff9",
+      "answer": "2,746",
+      "rationale": "Based on the consolidated balance sheet on page 39, the 'Goodwill' line item under the column for January 28, 2023 (FY2023) reports a value of 2,746.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer '2,746' is fully supported by the consolidated balance sheet on page 39, which lists 'Goodwill' as 2,746 for the fiscal year ended January 28, 2023."
+      },
+      "steps": 11,
+      "runtime_seconds": 287.222,
+      "tokens": {
+        "prompt_tokens": 65434,
+        "completion_tokens": 17111,
+        "total_tokens": 82545,
+        "llm_calls": 19,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 3,
+      "question": "Present both values together, with their original supporting evidence.",
+      "expected": "8802;1383",
+      "kind": "multi",
+      "target": true,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source."
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023."
+        },
+        {
+          "role": "assistant",
+          "content": "2,746"
+        }
+      ],
+      "history_passed": [
+        {
+          "role": "user",
+          "content": "Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source."
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023."
+        },
+        {
+          "role": "assistant",
+          "content": "2,746"
+        }
+      ],
+      "agent_input": "Conversation context:\nUser: Locate the consolidated balance sheet and report Best Buy's total current assets in FY2023, with the supporting source.\nAssistant: 8,802\nUser: Using the same balance sheet you identified previously, report Best Buy's goodwill in FY2023.\nAssistant: 2,746\n\nCurrent question:\nPresent both values together, with their original supporting evidence.",
+      "execution": "25a4296e4526",
+      "answer": "Total current assets: $8,802 million; Goodwill: $2,746 million. Supporting evidence: Consolidated Balance Sheets on page 39 (column 'January 28, 2023').",
+      "rationale": "From the Consolidated Balance Sheets on page 39, under the 'Assets' section for the period ended January 28, 2023 (FY2023), the 'Total current assets' is listed as 8,802 and 'Goodwill' is listed as 2,746.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly presents both values (Total current assets: $8,802 million; Goodwill: $2,746 million) and accurately cites the supporting evidence from the Consolidated Balance Sheets on page 39 for the period ended January 28, 2023."
+      },
+      "steps": 7,
+      "runtime_seconds": 154.776,
+      "tokens": {
+        "prompt_tokens": 43344,
+        "completion_tokens": 9186,
+        "total_tokens": 52530,
+        "llm_calls": 12,
+        "failed_calls": 0
+      }
+    }
+  ]
+}

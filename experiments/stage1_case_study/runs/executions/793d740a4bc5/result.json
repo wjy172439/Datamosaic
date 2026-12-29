@@ -1,0 +1,26 @@
+{
+  "question": "How many Domestic stores did Best Buy have in FY2023?",
+  "predicted_answer": "978",
+  "ground_truth_answer": null,
+  "rationale": "The evidence on page 19 explicitly states that the 'Total Domestic store count' at the end of fiscal 2023 was 978.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '978' is fully supported by the evidence on page 19, which explicitly lists the 'Total Domestic store count' at the end of fiscal 2023 as 978 in both the text and the table."
+  },
+  "steps_used": 7,
+  "evidence_count": 5,
+  "history_len": 7,
+  "agent_input": "How many Domestic stores did Best Buy have in FY2023?",
+  "runtime_seconds": 134.598,
+  "tokens": {
+    "prompt_tokens": 51261,
+    "completion_tokens": 7598,
+    "total_tokens": 58859,
+    "llm_calls": 12,
+    "failed_calls": 0
+  }
+}

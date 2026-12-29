@@ -1,0 +1,146 @@
+{
+  "case": "case01",
+  "name": "Evidence Reuse",
+  "condition": "full_history",
+  "turns": [
+    {
+      "round": 1,
+      "question": "What were Best Buy's total current assets in FY2023?",
+      "expected": "8802",
+      "kind": "num",
+      "target": false,
+      "history_available": [],
+      "history_passed": [],
+      "agent_input": "What were Best Buy's total current assets in FY2023?",
+      "execution": "8bfbc6e6f68e",
+      "answer": "8,802",
+      "rationale": "Based on the Consolidated Balance Sheets for the fiscal year ended January 28, 2023, the 'Total current assets' is listed as 8,802 (in millions).",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer '8,802' is fully supported by the Consolidated Balance Sheets on page 39, which lists 'Total current assets' as 8,802 (in millions) for the fiscal year ended January 28, 2023 (FY2023)."
+      },
+      "steps": 9,
+      "runtime_seconds": 238.67,
+      "tokens": {
+        "prompt_tokens": 54841,
+        "completion_tokens": 10904,
+        "total_tokens": 65745,
+        "llm_calls": 15,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 2,
+      "question": "What were Best Buy's cash and cash equivalents in FY2023?",
+      "expected": "1874",
+      "kind": "num",
+      "target": false,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "What were Best Buy's total current assets in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        }
+      ],
+      "history_passed": [
+        {
+          "role": "user",
+          "content": "What were Best Buy's total current assets in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        }
+      ],
+      "agent_input": "Conversation context:\nUser: What were Best Buy's total current assets in FY2023?\nAssistant: 8,802\n\nCurrent question:\nWhat were Best Buy's cash and cash equivalents in FY2023?",
+      "execution": "6eeda5a5c201",
+      "answer": "1,874",
+      "rationale": "According to the provided table from the FY2023 10-K, Best Buy's cash and cash equivalents as of January 28, 2023 (FY2023), were 1,874.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer '1,874' is fully supported by the provided table on page 29, which explicitly lists Best Buy's cash and cash equivalents as 1,874 for the period ending January 28, 2023 (FY2023)."
+      },
+      "steps": 7,
+      "runtime_seconds": 122.988,
+      "tokens": {
+        "prompt_tokens": 37361,
+        "completion_tokens": 6572,
+        "total_tokens": 43933,
+        "llm_calls": 12,
+        "failed_calls": 0
+      }
+    },
+    {
+      "round": 3,
+      "question": "Using the results from our previous two questions, calculate the ratio of cash and cash equivalents to total current assets. Provide the percentage rounded to two decimal places and cite the supporting evidence.",
+      "expected": "21.29%",
+      "kind": "num",
+      "target": true,
+      "history_available": [
+        {
+          "role": "user",
+          "content": "What were Best Buy's total current assets in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "What were Best Buy's cash and cash equivalents in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "1,874"
+        }
+      ],
+      "history_passed": [
+        {
+          "role": "user",
+          "content": "What were Best Buy's total current assets in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "8,802"
+        },
+        {
+          "role": "user",
+          "content": "What were Best Buy's cash and cash equivalents in FY2023?"
+        },
+        {
+          "role": "assistant",
+          "content": "1,874"
+        }
+      ],
+      "agent_input": "Conversation context:\nUser: What were Best Buy's total current assets in FY2023?\nAssistant: 8,802\nUser: What were Best Buy's cash and cash equivalents in FY2023?\nAssistant: 1,874\n\nCurrent question:\nUsing the results from our previous two questions, calculate the ratio of cash and cash equivalents to total current assets. Provide the percentage rounded to two decimal places and cite the supporting evidence.",
+      "execution": "4acd81e377b9",
+      "answer": "21.29%",
+      "rationale": "Based on the Consolidated Balance Sheets on page 39, Best Buy's Cash and cash equivalents for the fiscal year ended January 28, 2023 (FY2023) were 1,874, and Total current assets were 8,802. The ratio is calculated as (1,874 / 8,802) * 100 = 21.29%.",
+      "verification": {
+        "accepted": true,
+        "issues": [],
+        "missing_evidence": [],
+        "suggestion": [],
+        "summary": "The candidate answer correctly calculates the ratio of cash and cash equivalents (1,874) to total current assets (8,802) for FY2023 as 21.29%, based on the Consolidated Balance Sheets on page 39. The calculation and rounding are accurate."
+      },
+      "steps": 12,
+      "runtime_seconds": 327.28,
+      "tokens": {
+        "prompt_tokens": 68848,
+        "completion_tokens": 17768,
+        "total_tokens": 86616,
+        "llm_calls": 21,
+        "failed_calls": 0
+      }
+    }
+  ]
+}

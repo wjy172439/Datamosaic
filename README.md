@@ -1,6 +1,6 @@
 > 本仓库是 [HKUSTDial/DataMosaic](https://github.com/HKUSTDial/DataMosaic)（`bdab79f`）的副本，`module/DocPilot`（`b8eb724`）和 `module/DBMosaic`（`d0baa8d`）已直接收录为普通文件。
 >
-> DocPilot 测试结果、日志和溯源报告见 [experiments/bestbuy_2023_10k](experiments/bestbuy_2023_10k/README.md)。
+> 实验结果、日志和溯源报告见 [experiments](experiments/README.md)。
 
 # DataMosaic
 
