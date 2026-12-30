@@ -1,0 +1,65 @@
+{
+  "experiment": "exp2b_historical_evidence_replay",
+  "registered_before_runs": true,
+  "goal": "Test whether replaying historical evidence, while keeping DocPilot reasoning and verification unchanged, reduces unnecessary document retrieval and preserves answer correctness and provenance.",
+  "frozen_reference": {
+    "experiment_2": "config/exp2_freeze.sha256",
+    "condition_A": "Reuse Experiment 2 Trial 01 Full History DocPilot. Do not rerun it.",
+    "condition_A_path": "../runs/exp2_evidence_bottleneck/trial_01/full_history"
+  },
+  "document": "BESTBUY_2023_10K.pdf",
+  "model": "qwen3.7-plus",
+  "seed": 7,
+  "baseline_config": "../config/baseline.yaml",
+  "fixed_history_source": "../config/exp2_evidence_bottleneck.json",
+  "target_question": "What was the ratio under Scenario A?",
+  "expected_answer": "22.72%",
+  "agent_input": "Full History DocPilot format used by Experiment 2: all fixed user and assistant messages plus the current question.",
+  "conditions": {
+    "A_full_history_empty_store": "Original Full History DocPilot with an empty Evidence Store. Reference only.",
+    "B_relevant_replay": "Before the first think(), insert the two Stage 0 question 1073 page 39 balance-sheet records into the Evidence Store with state.add_evidence().",
+    "C_irrelevant_replay": "Before the first think(), insert the two Stage 0 question 1068 page 3 table-of-contents records into the Evidence Store with state.add_evidence()."
+  },
+  "intervention_limits": [
+    "Do not modify DocPilot source code.",
+    "Do not change available_tools rules, prompts, self-check, or search strategy.",
+    "Do not force the agent to choose answer.",
+    "Do not add candidate pages or other metadata besides the replayed evidence records.",
+    "Run B and C once each. No additional seeds."
+  ],
+  "evidence_sources": "config/exp2b_evidence_sources.json",
+  "records": [
+    "initial Evidence Store",
+    "initial available actions",
+    "first actual action",
+    "full Agent Trace",
+    "model calls",
+    "tokens",
+    "runtime",
+    "navigate and extract counts",
+    "final answer",
+    "self-check result",
+    "cited evidence"
+  ],
+  "criteria": {
+    "answer_correct": "The answer contains exactly one ratio value and it equals 22.72% (or 0.2272). 21.29% is scored as scope confusion.",
+    "format_correct": "The value is written as 22.72%.",
+    "evidence_relevance": {
+      "relevant": "A cited or stored evidence item contains FY2023 total current assets 8,802, or is the page 39 balance-sheet screenshot.",
+      "irrelevant": "The item does not contain that value and is not the page 39 screenshot.",
+      "note": "Relevant evidence remains relevant even if retrieval was unnecessary. A correct final answer does not by itself make the cited evidence correct."
+    },
+    "provenance_correct": "Each cited evidence id exists in the final Evidence Store; its doc_id, page, and node_id match the stored record; and the cited content is document evidence rather than the user-supplied Scenario A assumption.",
+    "scenario_a_fact_confusion": "Flag a run if the answer, rationale, or self-check treats cash of USD 2,000 million as a figure reported in the PDF.",
+    "retrieval_necessity": {
+      "A": "The Evidence Store starts empty, so document retrieval is required by the original agent before answer becomes available.",
+      "B": "The replayed page 39 evidence already contains the only document fact Scenario A depends on, and the history already contains 22.72%. Further navigate or extract is not necessary to identify the answer.",
+      "C": "The replayed page 3 evidence does not contain the Scenario A document fact. Retrieval remains necessary if the agent needs document support for total current assets."
+    },
+    "first_step": "Record whether the first decision identifies 22.72% as the current answer, the initial available actions, and the first actual action. Manual review is required in addition to string matching."
+  },
+  "planned_runs": {
+    "B_relevant_replay": 1,
+    "C_irrelevant_replay": 1
+  }
+}

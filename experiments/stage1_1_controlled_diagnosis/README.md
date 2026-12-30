@@ -6,11 +6,12 @@
 
 | 实验 | 状态 |
 |---|---|
-| Experiment 2：Evidence Bottleneck | 已完成三次独立试验 |
+| Experiment 2：Evidence Bottleneck | 已完成三次独立试验，结果已冻结 |
+| Experiment 2b：Historical Evidence Replay | 已完成 B、C 各一次 pilot，等待审核 |
 | Experiment 1：Semantic Knowledge Loss | 未开始 |
 | Experiment 3：Verified Knowledge Reuse | 未开始 |
 
-[Experiment 2 三次试验审查页](review/exp2_three_trials.md) · [Trial 01 原始审查页](review/exp2_evidence_bottleneck.md)
+[Experiment 2 三次试验审查页](review/exp2_three_trials.md) · [Trial 01 原始审查页](review/exp2_evidence_bottleneck.md) · [Experiment 2b](exp2b_historical_evidence_replay/README.md)
 
 ## 固定条件
 

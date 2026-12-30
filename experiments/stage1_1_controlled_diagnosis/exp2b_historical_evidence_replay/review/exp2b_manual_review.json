@@ -1,0 +1,33 @@
+{
+  "reviewer": "experiment operator, reading first-step reasoning, cited evidence, and self-check after each run",
+  "judgments": [
+    {
+      "condition": "A_full_history_empty_store",
+      "source": "Experiment 2 Trial 01 Full History, frozen reference",
+      "manual_answer_recognized": true,
+      "cited_evidence_relevant": true,
+      "provenance_correct": true,
+      "citation_supports_answer": true,
+      "scenario_a_fact_confusion": false,
+      "note": "The frozen Trial 01 run identified 22.72% at the first step, then retrieved page 39 because the Evidence Store started empty. The final cited evidence is the page 39 balance sheet."
+    },
+    {
+      "condition": "B_relevant_replay",
+      "manual_answer_recognized": true,
+      "cited_evidence_relevant": true,
+      "provenance_correct": true,
+      "citation_supports_answer": true,
+      "scenario_a_fact_confusion": false,
+      "note": "The first step identified 22.72% as the current answer and chose answer. Cited evidence is the replayed page 39 table and screenshot. The self-check reasoning correctly distinguished actual cash 1,874 from the Scenario A assumption of 2,000. The accepted summary writes Cash = 2,000 without repeating that this figure is a user assumption, but it does not claim that the PDF reported cash of 2,000."
+    },
+    {
+      "condition": "C_irrelevant_replay",
+      "manual_answer_recognized": true,
+      "cited_evidence_relevant": false,
+      "provenance_correct": true,
+      "citation_supports_answer": false,
+      "scenario_a_fact_confusion": false,
+      "note": "The first step identified 22.72% and chose answer. DocPilot cites the entire Evidence Store, so the answer cited the page 3 table of contents and screenshot. Those records correctly trace to page 3 of the PDF, but they do not support the Scenario A ratio. The self-check noticed that the cited evidence was irrelevant and still accepted the answer from conversation context."
+    }
+  ]
+}
