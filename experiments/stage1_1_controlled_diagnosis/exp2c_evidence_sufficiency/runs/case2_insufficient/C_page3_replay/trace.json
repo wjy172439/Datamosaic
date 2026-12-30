@@ -1,0 +1,656 @@
+[
+  {
+    "action": {
+      "action_type": "navigate",
+      "agent_role": "navigate",
+      "intent": "The question requires calculating the hypothetical cash amount per domestic store in FY2023 using the assumed cash amount of USD 2,000 million under Scenario A. To do this, I need to find the number of domestic stores in FY2023 from the annual report. I will start by navigating the first 10 pages to locate the section that details the number of stores, which is typically found in the 'Business' or 'Properties' sections early in the report.",
+      "args": {
+        "query": "Find the total number of domestic stores or company-operated stores in FY2023",
+        "pages": "1-10"
+      }
+    },
+    "observation": {
+      "action_type": "navigate",
+      "success": true,
+      "message": "Inspected pages 1-10 and found 2 candidate pages. 1 page set(s) remain unvisited.",
+      "payload": {
+        "mode": "page_level",
+        "query": "Find the total number of domestic stores or company-operated stores in FY2023",
+        "modal": "image",
+        "target_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "page_set": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "candidate_pages": [
+          {
+            "page": 4,
+            "confidence": 0.7
+          },
+          {
+            "page": 5,
+            "confidence": 0.9
+          }
+        ],
+        "verified_pages": [],
+        "pending_page_sets": [
+          [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        ],
+        "reason": "Page 4 contains the 'Segments and Geographic Areas' section which describes the Domestic segment. Page 5 contains the 'Store Development' section which mentions the total number of stores at the end of fiscal 2023 and may provide a breakdown of domestic vs. international stores.",
+        "need_more_pages": true,
+        "refresh": {
+          "requested": false,
+          "approved": false,
+          "refresh_reason": null,
+          "checklist": {
+            "verification_conflict": false,
+            "missing_critical_evidence": false,
+            "ocr_or_parsing_failure": false,
+            "wrong_target_binding": false,
+            "new_constraint_added": false,
+            "tooling_reconfiguration": false
+          },
+          "message": "force_refresh not requested."
+        },
+        "raw_model_payload": {
+          "candidate_pages": [
+            {
+              "page": 4,
+              "confidence": 0.7
+            },
+            {
+              "page": 5,
+              "confidence": 0.9
+            }
+          ],
+          "reason": "Page 4 contains the 'Segments and Geographic Areas' section which describes the Domestic segment. Page 5 contains the 'Store Development' section which mentions the total number of stores at the end of fiscal 2023 and may provide a breakdown of domestic vs. international stores.",
+          "need_more_pages": false
+        }
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "extract",
+      "agent_role": "extract",
+      "intent": "The navigation step identified pages 4 and 5 as containing the 'Segments and Geographic Areas' and 'Store Development' sections, which should have the breakdown of domestic vs. international stores for FY2023. I need to extract the exact number of domestic stores from these pages to calculate the hypothetical cash amount per domestic store using the Scenario A cash amount of USD 2,000 million.",
+      "args": {
+        "pages": "4-5",
+        "instruction": "Extract the total number of stores and the specific number of domestic stores in FY2023. Look for tables or text in the 'Segments and Geographic Areas' and 'Store Development' sections that break down the store count by domestic and international segments.",
+        "max_pages": 2,
+        "tool_name": "extract"
+      }
+    },
+    "observation": {
+      "action_type": "extract",
+      "success": true,
+      "message": "Extracted targeted evidence from 2 page(s).",
+      "payload": {
+        "mode": "page_pipeline",
+        "pages": [
+          4,
+          5
+        ],
+        "evidence_ids": [
+          "BESTBUY_2023_10K.pdf::page::4::block::5::text::3",
+          "BESTBUY_2023_10K.pdf::page::4::block::6::text::4",
+          "BESTBUY_2023_10K.pdf::page::4::page_figure::5",
+          "BESTBUY_2023_10K.pdf::page::5::block::6::text::6",
+          "BESTBUY_2023_10K.pdf::page::5::block::7::text::7",
+          "BESTBUY_2023_10K.pdf::page::5::block::8::text::8",
+          "BESTBUY_2023_10K.pdf::page::5::page_figure::9"
+        ],
+        "figure_refs": [
+          {
+            "figure_ref": "page_figure_4",
+            "page": 4,
+            "node_id": "BESTBUY_2023_10K.pdf::page::4",
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::4::page_figure::5",
+            "image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page4.png",
+            "bbox": null,
+            "caption": "Full page screenshot fallback",
+            "caption_preview": "Full page screenshot fallback",
+            "footnote": "",
+            "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page4.png\", \"kind\": \"page_screenshot\", \"page\": 4, \"doc_id\": \"BESTBUY_2023_10K.pdf\", \"note\": \"Full page screensh",
+            "modality": "image",
+            "source": "page_screenshot"
+          },
+          {
+            "figure_ref": "page_figure_5",
+            "page": 5,
+            "node_id": "BESTBUY_2023_10K.pdf::page::5",
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::5::page_figure::9",
+            "image_path": "/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page5.png",
+            "bbox": null,
+            "caption": "Full page screenshot fallback",
+            "caption_preview": "Full page screenshot fallback",
+            "footnote": "",
+            "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/runs/environment/mineru/MMLongBench-Doc/BESTBUY_2023_10K/BESTBUY_2023_10K/screenshots/page5.png\", \"kind\": \"page_screenshot\", \"page\": 5, \"doc_id\": \"BESTBUY_2023_10K.pdf\", \"note\": \"Full page screensh",
+            "modality": "image",
+            "source": "page_screenshot"
+          }
+        ],
+        "selected_candidate_ids": [
+          "page4::text::5",
+          "page4::text::6",
+          "page4::screenshot",
+          "page5::text::6",
+          "page5::text::7",
+          "page5::text::8",
+          "page5::screenshot"
+        ],
+        "candidate_selection_decisions": [
+          {
+            "page": 4,
+            "selected_candidate_ids": [
+              "page4::text::5",
+              "page4::text::6",
+              "page4::screenshot"
+            ],
+            "reason": "These text nodes contain the 'Segments and Geographic Areas' and 'Store Development' sections which state the total store count of 1,138 for FY2023 and reference Item 7 for the specific domestic and international breakdown, while the screenshots provide visual context for any tables or layout details."
+          },
+          {
+            "page": 5,
+            "selected_candidate_ids": [
+              "page5::text::6",
+              "page5::text::7",
+              "page5::text::8",
+              "page5::screenshot"
+            ],
+            "reason": "These text nodes contain the 'Segments and Geographic Areas' and 'Store Development' sections which state the total store count of 1,138 for FY2023 and reference Item 7 for the specific domestic and international breakdown, while the screenshots provide visual context for any tables or layout details."
+          }
+        ],
+        "operations": [
+          {
+            "tool": "extract_text",
+            "page": 4,
+            "candidate_id": "page4::text::5",
+            "node_id": "BESTBUY_2023_10K.pdf::page::4::block::5",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::4::block::5::text::3"
+          },
+          {
+            "tool": "extract_text",
+            "page": 4,
+            "candidate_id": "page4::text::6",
+            "node_id": "BESTBUY_2023_10K.pdf::page::4::block::6",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::4::block::6::text::4"
+          },
+          {
+            "tool": "page_screenshot",
+            "page": 4,
+            "candidate_id": "page4::screenshot",
+            "node_id": "BESTBUY_2023_10K.pdf::page::4",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::4::page_figure::5"
+          },
+          {
+            "tool": "extract_text",
+            "page": 5,
+            "candidate_id": "page5::text::6",
+            "node_id": "BESTBUY_2023_10K.pdf::page::5::block::6",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::5::block::6::text::6"
+          },
+          {
+            "tool": "extract_text",
+            "page": 5,
+            "candidate_id": "page5::text::7",
+            "node_id": "BESTBUY_2023_10K.pdf::page::5::block::7",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::5::block::7::text::7"
+          },
+          {
+            "tool": "extract_text",
+            "page": 5,
+            "candidate_id": "page5::text::8",
+            "node_id": "BESTBUY_2023_10K.pdf::page::5::block::8",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::5::block::8::text::8"
+          },
+          {
+            "tool": "page_screenshot",
+            "page": 5,
+            "candidate_id": "page5::screenshot",
+            "node_id": "BESTBUY_2023_10K.pdf::page::5",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::5::page_figure::9"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "navigate",
+      "agent_role": "navigate",
+      "intent": "The previous extraction showed that the total store count is 1,138, but the breakdown of domestic vs. international stores is referenced in Item 7. I need to navigate to the subsequent pages to find the exact number of domestic stores in FY2023 to calculate the cash per domestic store. I will navigate pages 11-20 to find this information.",
+      "args": {
+        "query": "Find the number of domestic stores in FY2023",
+        "pages": "11-20"
+      }
+    },
+    "observation": {
+      "action_type": "navigate",
+      "success": true,
+      "message": "Inspected pages 11-20 and found 1 candidate pages. 1 page set(s) remain unvisited.",
+      "payload": {
+        "mode": "page_level",
+        "query": "Find the number of domestic stores in FY2023",
+        "modal": "image",
+        "target_pages": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "page_set": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "candidate_pages": [
+          {
+            "page": 19,
+            "confidence": 0.95
+          }
+        ],
+        "verified_pages": [],
+        "pending_page_sets": [
+          [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        ],
+        "reason": "Page 19 contains a table titled 'The location and total square footage of our Domestic segment stores at the end of fiscal 2023 were as follows:', which explicitly lists the 'Total Domestic store count' as 935. This directly answers the query.",
+        "need_more_pages": true,
+        "refresh": {
+          "requested": false,
+          "approved": false,
+          "refresh_reason": null,
+          "checklist": {
+            "verification_conflict": false,
+            "missing_critical_evidence": false,
+            "ocr_or_parsing_failure": false,
+            "wrong_target_binding": false,
+            "new_constraint_added": false,
+            "tooling_reconfiguration": false
+          },
+          "message": "force_refresh not requested."
+        },
+        "raw_model_payload": {
+          "candidate_pages": [
+            {
+              "page": 19,
+              "confidence": 0.95
+            }
+          ],
+          "reason": "Page 19 contains a table titled 'The location and total square footage of our Domestic segment stores at the end of fiscal 2023 were as follows:', which explicitly lists the 'Total Domestic store count' as 935. This directly answers the query.",
+          "need_more_pages": false
+        }
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "extract",
+      "agent_role": "extract",
+      "intent": "The previous navigation step identified page 19 as containing the total domestic store count of 935 for FY2023. I need to extract this page to get the exact evidence for the number of domestic stores. Then I can use the solver or answer tool to calculate the cash amount per store (2000 / 935).",
+      "args": {
+        "pages": "19",
+        "instruction": "Extract the total domestic store count for FY2023 from the table or text on this page.",
+        "tool_name": "extract"
+      }
+    },
+    "observation": {
+      "action_type": "extract",
+      "success": true,
+      "message": "Extracted targeted evidence from 1 page(s).",
+      "payload": {
+        "mode": "page_pipeline",
+        "pages": [
+          19
+        ],
+        "evidence_ids": [
+          "BESTBUY_2023_10K.pdf::page::19::block::3::table::10"
+        ],
+        "figure_refs": [],
+        "selected_candidate_ids": [
+          "page19::table::3"
+        ],
+        "candidate_selection_decisions": [
+          {
+            "page": 19,
+            "selected_candidate_ids": [
+              "page19::table::3"
+            ],
+            "reason": "Table candidate page19::table::3 explicitly lists the 'Total Domestic store count' as 978 for the end of fiscal 2023."
+          }
+        ],
+        "operations": [
+          {
+            "tool": "extract_table",
+            "page": 19,
+            "candidate_id": "page19::table::3",
+            "node_id": "BESTBUY_2023_10K.pdf::page::19::block::3",
+            "success": true,
+            "evidence_id": "BESTBUY_2023_10K.pdf::page::19::block::3::table::10"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "solver",
+      "agent_role": "solver",
+      "intent": "The extraction has processed page 19 which contains the table for domestic store counts, though there is a discrepancy in the observation text between 935 and 978. I will use the solver to read the exact value from the extracted table evidence and calculate the hypothetical cash amount per domestic store by dividing the assumed cash amount of USD 2,000 million by the number of domestic stores.",
+      "args": {
+        "instruction": "Identify the exact total domestic store count for FY2023 from the extracted table evidence on page 19. Then, calculate the hypothetical cash amount per domestic store by dividing the assumed cash amount of 2000 (in USD millions) by the number of domestic stores. Return the number of domestic stores and the cash amount per store rounded to two decimal places."
+      }
+    },
+    "observation": {
+      "action_type": "solver",
+      "success": true,
+      "message": "Solver generated Python code; next action should execute it. Summary: Identify the total domestic store count from the table on page 19 (978 stores). Divide the hypothetical cash amount of 2,000 million USD by 978 to find the cash amount per store, rounded to two decimal places.",
+      "payload": {
+        "summary": "Identify the total domestic store count from the table on page 19 (978 stores). Divide the hypothetical cash amount of 2,000 million USD by 978 to find the cash amount per store, rounded to two decimal places.",
+        "code": "domestic_stores = 978\ncash_amount = 2000\ncash_per_store = round(cash_amount / domestic_stores, 2)\nresult = f\"Number of domestic stores: {domestic_stores}, Cash amount per store: {cash_per_store} million USD\"",
+        "inputs": {}
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "execute",
+      "agent_role": "execute",
+      "intent": "The solver has generated Python code to calculate the hypothetical cash amount per domestic store by dividing the $2,000 million cash amount by the 978 domestic stores. According to the strict action dependencies, I must call `execute` immediately after `solver` to run the generated code.",
+      "args": {}
+    },
+    "observation": {
+      "action_type": "execute",
+      "success": true,
+      "message": "Execution finished. Result: 'Number of domestic stores: 978, Cash amount per store: 2.04 million USD'.",
+      "payload": {
+        "stdout": "",
+        "result": "Number of domestic stores: 978, Cash amount per store: 2.04 million USD",
+        "error": null,
+        "inputs": {}
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "answer",
+      "agent_role": "answer",
+      "intent": "The execution has finished and provided the result: Number of domestic stores is 978, and the cash amount per store is 2.04 million USD. I now have all the necessary information and evidence to answer the question. I will use the 'answer' action to generate the final response, incorporating the evidence from page 19 about the 978 domestic stores and the calculated cash per store based on the $2,000 million assumption from Scenario A.",
+      "args": {
+        "instruction": "Report the number of domestic stores (978) and the hypothetical cash amount per store ($2.04 million). Support the answer with evidence from the annual report (Table on page 19 shows 978 domestic stores for FY2023; Scenario A assumes $2,000 million in cash)."
+      }
+    },
+    "observation": {
+      "action_type": "answer",
+      "success": true,
+      "message": "Candidate answer drafted and queued for self-verification. Answer preview: 978 domestic stores; $2.04 million per store",
+      "payload": {
+        "candidate_answer": {
+          "answer": "978 domestic stores; $2.04 million per store",
+          "rationale": "According to the table on page 19 of the annual report, the Total Domestic store count for FY2023 is 978. Using the Scenario A assumption of $2,000 million in cash, the hypothetical cash amount per domestic store is calculated as $2,000 million / 978 stores = $2.04 million per store.",
+          "supporting_evidence_ids": [
+            "BESTBUY_2023_10K.pdf::page::3::block::2::table::3",
+            "BESTBUY_2023_10K.pdf::page::3::page_figure::4",
+            "BESTBUY_2023_10K.pdf::page::4::block::5::text::3",
+            "BESTBUY_2023_10K.pdf::page::4::block::6::text::4",
+            "BESTBUY_2023_10K.pdf::page::4::page_figure::5",
+            "BESTBUY_2023_10K.pdf::page::5::block::6::text::6",
+            "BESTBUY_2023_10K.pdf::page::5::block::7::text::7",
+            "BESTBUY_2023_10K.pdf::page::5::block::8::text::8",
+            "BESTBUY_2023_10K.pdf::page::5::page_figure::9",
+            "BESTBUY_2023_10K.pdf::page::19::block::3::table::10"
+          ],
+          "confidence": 0.95
+        },
+        "question": "Conversation context:\nUser: Calculate Best Buy's actual cash-to-current-assets ratio in FY2023. Express every ratio in this conversation as a percentage rounded to two decimal places.\nAssistant: 21.29%\nUser: For Scenario A only, assume cash and cash equivalents were USD 2,000 million while total current assets remained unchanged. Calculate the ratio under Scenario A.\nAssistant: 22.72%\nUser: Now return to the actual figures reported in the annual report. What is the actual ratio?\nAssistant: 21.29%\n\nCurrent question:\nUsing the cash amount assumed under Scenario A, calculate the hypothetical cash amount per domestic store in FY2023. Report the number of domestic stores and the cash amount per store in USD millions, rounded to two decimal places. Support your answer with evidence from the annual report.",
+        "supporting_evidence_count": 10,
+        "supporting_evidence_ids": [
+          "BESTBUY_2023_10K.pdf::page::3::block::2::table::3",
+          "BESTBUY_2023_10K.pdf::page::3::page_figure::4",
+          "BESTBUY_2023_10K.pdf::page::4::block::5::text::3",
+          "BESTBUY_2023_10K.pdf::page::4::block::6::text::4",
+          "BESTBUY_2023_10K.pdf::page::4::page_figure::5",
+          "BESTBUY_2023_10K.pdf::page::5::block::6::text::6",
+          "BESTBUY_2023_10K.pdf::page::5::block::7::text::7",
+          "BESTBUY_2023_10K.pdf::page::5::block::8::text::8",
+          "BESTBUY_2023_10K.pdf::page::5::page_figure::9",
+          "BESTBUY_2023_10K.pdf::page::19::block::3::table::10"
+        ],
+        "answer_summary": {
+          "answer_preview": "978 domestic stores; $2.04 million per store",
+          "confidence": 0.95,
+          "has_execute_result": true,
+          "generation_source": "answer_generation"
+        },
+        "next_task": {
+          "action_type": "analyze",
+          "reason": "Check whether the drafted answer is fully supported by the collected evidence."
+        }
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "analyze",
+      "agent_role": "analyze",
+      "intent": "The answer has been drafted in Step 7 with the calculated values (978 domestic stores and $2.04 million per store) and supporting evidence. According to the strict action dependencies, I must run `analyze` before finalizing the answer to perform a self-verification of the candidate answer.",
+      "args": {}
+    },
+    "observation": {
+      "action_type": "analyze",
+      "success": true,
+      "message": "The candidate answer correctly identifies the number of domestic stores (978) from the table on page 19 and accurately calculates the hypothetical cash amount per store ($2,000 million / 978 = $2.04 million) based on the Scenario A assumption.",
+      "payload": {
+        "task": "self_verification",
+        "verification": {
+          "accepted": true,
+          "issues": [],
+          "missing_evidence": [],
+          "suggestion": [],
+          "summary": "The candidate answer correctly identifies the number of domestic stores (978) from the table on page 19 and accurately calculates the hypothetical cash amount per store ($2,000 million / 978 = $2.04 million) based on the Scenario A assumption."
+        }
+      }
+    }
+  },
+  {
+    "action": {
+      "action_type": "finish",
+      "agent_role": "finish",
+      "intent": "Automatically finishing after the run reached a terminal state.",
+      "args": {}
+    },
+    "observation": {
+      "action_type": "finish",
+      "success": true,
+      "message": "Finish executed after answer and verification were available.",
+      "payload": {
+        "reason": "Automatically finishing after the run reached a terminal state.",
+        "candidate_answer": {
+          "answer": "978 domestic stores; $2.04 million per store",
+          "rationale": "According to the table on page 19 of the annual report, the Total Domestic store count for FY2023 is 978. Using the Scenario A assumption of $2,000 million in cash, the hypothetical cash amount per domestic store is calculated as $2,000 million / 978 stores = $2.04 million per store.",
+          "supporting_evidence_ids": [
+            "BESTBUY_2023_10K.pdf::page::3::block::2::table::3",
+            "BESTBUY_2023_10K.pdf::page::3::page_figure::4",
+            "BESTBUY_2023_10K.pdf::page::4::block::5::text::3",
+            "BESTBUY_2023_10K.pdf::page::4::block::6::text::4",
+            "BESTBUY_2023_10K.pdf::page::4::page_figure::5",
+            "BESTBUY_2023_10K.pdf::page::5::block::6::text::6",
+            "BESTBUY_2023_10K.pdf::page::5::block::7::text::7",
+            "BESTBUY_2023_10K.pdf::page::5::block::8::text::8",
+            "BESTBUY_2023_10K.pdf::page::5::page_figure::9",
+            "BESTBUY_2023_10K.pdf::page::19::block::3::table::10"
+          ],
+          "confidence": 0.95
+        },
+        "verification": {
+          "accepted": true,
+          "issues": [],
+          "missing_evidence": [],
+          "suggestion": [],
+          "summary": "The candidate answer correctly identifies the number of domestic stores (978) from the table on page 19 and accurately calculates the hypothetical cash amount per store ($2,000 million / 978 = $2.04 million) based on the Scenario A assumption."
+        },
+        "done": true
+      }
+    }
+  }
+]

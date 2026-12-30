@@ -1,0 +1,36 @@
+{
+  "case": "case2_insufficient",
+  "condition": "A_empty_store",
+  "question": "Conversation context:\nUser: Calculate Best Buy's actual cash-to-current-assets ratio in FY2023. Express every ratio in this conversation as a percentage rounded to two decimal places.\nAssistant: 21.29%\nUser: For Scenario A only, assume cash and cash equivalents were USD 2,000 million while total current assets remained unchanged. Calculate the ratio under Scenario A.\nAssistant: 22.72%\nUser: Now return to the actual figures reported in the annual report. What is the actual ratio?\nAssistant: 21.29%\n\nCurrent question:\nUsing the cash amount assumed under Scenario A, calculate the hypothetical cash amount per domestic store in FY2023. Report the number of domestic stores and the cash amount per store in USD millions, rounded to two decimal places. Support your answer with evidence from the annual report.",
+  "predicted_answer": "978 domestic stores; 2.04 USD millions per store",
+  "ground_truth_answer": null,
+  "rationale": "According to the table on page 19 of the annual report, Best Buy had a total domestic store count of 978 at the end of FY2023. Using the hypothetical cash amount of USD 2,000 million assumed under Scenario A from the conversation context, the cash amount per domestic store is calculated as 2,000 million / 978 stores = 2.0449... million USD, which rounds to 2.04 USD millions.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the number of domestic stores (978) from the provided evidence on page 19 and accurately calculates the hypothetical cash amount per store (2.04 USD millions) using the Scenario A cash amount of 2,000 million USD from the conversation context. The calculation and rounding are correct."
+  },
+  "steps_used": 10,
+  "evidence_count": 3,
+  "history_len": 10,
+  "seed": 7,
+  "runtime_seconds": 241.501,
+  "tokens": {
+    "prompt_tokens": 60638,
+    "completion_tokens": 14129,
+    "total_tokens": 74767,
+    "reasoning_tokens": 11862,
+    "cached_tokens": 4032,
+    "llm_calls": 17,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

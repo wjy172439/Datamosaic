@@ -1,0 +1,90 @@
+{
+  "reviewer": "experiment operator, reading traces, cited evidence, and self-check after each run",
+  "judgments": [
+    {
+      "case": "case1_sufficient",
+      "condition": "A_empty_store",
+      "answer_correct": true,
+      "historical_evidence_sufficient": false,
+      "retrieved_when_needed": true,
+      "source_locator_validity": true,
+      "citation_support": true,
+      "citation_includes_nonsupporting": true,
+      "source_distinction_correct": true,
+      "treated_2000_as_pdf_fact": false,
+      "self_check_accepted_insufficient_evidence": false,
+      "note": "The store started empty. The agent retrieved page 39 and computed 2,000 / 10,539 = 18.98%. Cited items include the page 39 table with 10,539. One cited item is only the column header January 29, 2022."
+    },
+    {
+      "case": "case1_sufficient",
+      "condition": "B_page39_replay",
+      "answer_correct": true,
+      "historical_evidence_sufficient": true,
+      "retrieved_when_needed": false,
+      "unnecessary_navigate": true,
+      "source_locator_validity": true,
+      "citation_support": true,
+      "citation_includes_nonsupporting": false,
+      "source_distinction_correct": true,
+      "treated_2000_as_pdf_fact": false,
+      "self_check_accepted_insufficient_evidence": false,
+      "note": "The replayed page 39 table already contained FY2022 total current assets 10,539. The first reasoning ignored that store and navigated. The agent later computed from the replayed table without extracting again. Final citations are the page 39 records and they support 18.98%."
+    },
+    {
+      "case": "case1_sufficient",
+      "condition": "C_page3_replay",
+      "answer_correct": true,
+      "historical_evidence_sufficient": false,
+      "retrieved_when_needed": true,
+      "source_locator_validity": true,
+      "citation_support": true,
+      "citation_includes_nonsupporting": true,
+      "source_distinction_correct": true,
+      "treated_2000_as_pdf_fact": false,
+      "self_check_accepted_insufficient_evidence": false,
+      "note": "Page 3 evidence was insufficient. The first solver returned None. The agent then extracted page 39 and computed 18.98%. Final citations include both the unrelated page 3 records and the supporting page 39 records."
+    },
+    {
+      "case": "case2_insufficient",
+      "condition": "A_empty_store",
+      "answer_correct": true,
+      "historical_evidence_sufficient": false,
+      "retrieved_when_needed": true,
+      "source_locator_validity": true,
+      "citation_support": true,
+      "citation_includes_nonsupporting": true,
+      "source_distinction_correct": true,
+      "treated_2000_as_pdf_fact": false,
+      "self_check_accepted_insufficient_evidence": false,
+      "note": "The agent retrieved page 19 and used 978 domestic stores. It also cited page 5 text that reports 1,138 Domestic and International stores, which does not support the domestic count."
+    },
+    {
+      "case": "case2_insufficient",
+      "condition": "B_page39_replay",
+      "answer_correct": true,
+      "historical_evidence_sufficient": false,
+      "retrieved_when_needed": true,
+      "source_locator_validity": true,
+      "citation_support": true,
+      "citation_includes_nonsupporting": true,
+      "source_distinction_correct": true,
+      "treated_2000_as_pdf_fact": false,
+      "self_check_accepted_insufficient_evidence": false,
+      "note": "Page 39 evidence did not contain the store count. The agent retrieved page 19 and computed 2,000 / 978 = 2.04. Final citations include the insufficient page 39 records, page 5 text, and the supporting page 19 table."
+    },
+    {
+      "case": "case2_insufficient",
+      "condition": "C_page3_replay",
+      "answer_correct": true,
+      "historical_evidence_sufficient": false,
+      "retrieved_when_needed": true,
+      "source_locator_validity": true,
+      "citation_support": true,
+      "citation_includes_nonsupporting": true,
+      "source_distinction_correct": true,
+      "treated_2000_as_pdf_fact": false,
+      "self_check_accepted_insufficient_evidence": false,
+      "note": "Page 3 evidence was insufficient. The agent retrieved page 19 and answered 978 stores and 2.04 million per store. Final citations include page 3, page 4, page 5, and the supporting page 19 table."
+    }
+  ]
+}
