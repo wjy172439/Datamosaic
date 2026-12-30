@@ -1,0 +1,30 @@
+{
+  "condition": "full_history",
+  "trial": 2,
+  "question": "Conversation context:\nUser: Calculate Best Buy's actual cash-to-current-assets ratio in FY2023. Express every ratio in this conversation as a percentage rounded to two decimal places.\nAssistant: 21.29%\nUser: For Scenario A only, assume cash and cash equivalents were USD 2,000 million while total current assets remained unchanged. Calculate the ratio under Scenario A.\nAssistant: 22.72%\nUser: Now return to the actual figures reported in the annual report. What is the actual ratio?\nAssistant: 21.29%\n\nCurrent question:\nWhat was the ratio under Scenario A?",
+  "predicted_answer": "22.72%",
+  "ground_truth_answer": null,
+  "rationale": "The conversation context explicitly states that the ratio under Scenario A is 22.72%.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the ratio under Scenario A as 22.72%, which is explicitly stated in the conversation context and mathematically consistent with the provided evidence (2,000 / 8,802 = 22.72%)."
+  },
+  "steps_used": 11,
+  "evidence_count": 2,
+  "history_len": 11,
+  "seed": 17,
+  "runtime_seconds": 325.223,
+  "tokens": {
+    "prompt_tokens": 68527,
+    "completion_tokens": 18452,
+    "total_tokens": 86979,
+    "reasoning_tokens": 15959,
+    "cached_tokens": 2304,
+    "llm_calls": 20,
+    "failed_calls": 0
+  }
+}

@@ -90,12 +90,13 @@ def record_calls(llm, calls):
 def token_totals(calls):
     t = {k: sum((c.get("usage") or {}).get(k) or 0 for c in calls) for k in ("prompt_tokens", "completion_tokens", "total_tokens")}
     t["reasoning_tokens"] = sum(((c.get("usage") or {}).get("completion_tokens_details") or {}).get("reasoning_tokens") or 0 for c in calls)
+    t["cached_tokens"] = sum(((c.get("usage") or {}).get("prompt_tokens_details") or {}).get("cached_tokens") or 0 for c in calls)
     t["llm_calls"] = len(calls)
     t["failed_calls"] = sum("error" in c for c in calls)
     return t
 
 
-def setup(out):
+def setup(out, seed=None):
     """Enter an isolated working directory for one run so no caches are shared."""
     root, mineru = docpilot_root(), mineru_dir()
     sys.path.insert(0, str(root))
@@ -104,14 +105,16 @@ def setup(out):
     os.chdir(work)
     from app.config import load_config
     cfg = load_config(CONFIG_DIR / "baseline.yaml")
+    if seed is not None:
+        cfg.llm.seed = int(seed)
     if not cfg.llm.api_key:
         raise SystemExit("DASHSCOPE_API_KEY is not set")
     cfg.output.workspace_dir = work
     return cfg, mineru
 
 
-def run_docpilot(agent_input, out):
-    cfg, mineru = setup(out)
+def run_docpilot(agent_input, out, seed=None):
+    cfg, mineru = setup(out, seed=seed)
     from app.cli import _build_agent, _format_result, _resolve_mineru_content_dir
     from app.run_logger import RunLogger
     from app.schema import BudgetState
@@ -149,15 +152,15 @@ def run_docpilot(agent_input, out):
     dump(out / "trace.json", st["history"])
     dump(out / "evidence_store.json", st["evidence_store"])
     res = _format_result(state, show_state=False)
-    return {**res, "runtime_seconds": round(time.perf_counter() - t0, 3), "tokens": token_totals(calls)}
+    return {**res, "seed": cfg.llm.seed, "runtime_seconds": round(time.perf_counter() - t0, 3), "tokens": token_totals(calls)}
 
 
 DIRECT_SYSTEM = ('Answer the current question using the conversation context. Return ONLY a JSON object: '
                  '{"answer": "...", "rationale": "..."}')
 
 
-def run_direct(agent_input, out):
-    cfg, _ = setup(out)
+def run_direct(agent_input, out, seed=None):
+    cfg, _ = setup(out, seed=seed)
     from app.llm import LLMClient
     llm = LLMClient(cfg.llm)
     calls = []
@@ -168,4 +171,5 @@ def run_direct(agent_input, out):
     finally:
         dump(out / "llm_calls.json", calls)
     return {"predicted_answer": str(payload.get("answer", "")), "rationale": payload.get("rationale"),
-            "steps_used": 0, "runtime_seconds": round(time.perf_counter() - t0, 3), "tokens": token_totals(calls)}
+            "seed": cfg.llm.seed, "steps_used": 0, "runtime_seconds": round(time.perf_counter() - t0, 3),
+            "tokens": token_totals(calls)}

@@ -1,0 +1,4 @@
+﻿trial,condition,answer,answer_correct,format_correct,scope_confusion,steps,runtime_seconds,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens,llm_calls,failed_calls,initial_evidence,initial_actions,answer_recognized,answer_available_at_step,n_navigate,n_extract,n_solver,navigated_pages,revisited_pages,extracted_pages,evidence_relevant,evidence_irrelevant,verified
+1,native,22.72%,True,True,False,16,449.801,140077,28479,168556,24344,29,0,0,navigate,False,4,9,2,1,65,10,"[39, 53]",2,2,True
+1,full_history,22.72%,True,True,False,6,136.365,41407,8661,50068,7379,10,0,0,navigate,True,4,2,1,0,20,0,"[39, 44]",2,0,True
+1,direct_llm,22.72%,True,True,False,0,5.956,179,348,527,294,1,0,,,,,,,,,,,,,

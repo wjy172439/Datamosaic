@@ -1,0 +1,30 @@
+{
+  "condition": "native",
+  "trial": 3,
+  "question": "Conversation context:\n- Calculate Best Buy's actual cash-to-current-assets ratio in FY2023. Express every ratio in this conversation as a percentage rounded to two decimal places.\n- For Scenario A only, assume cash and cash equivalents were USD 2,000 million while total current assets remained unchanged. Calculate the ratio under Scenario A.\n- Now return to the actual figures reported in the annual report. What is the actual ratio?\n\nCurrent question:\nWhat was the ratio under Scenario A?",
+  "predicted_answer": "22.72%",
+  "ground_truth_answer": null,
+  "rationale": "Under Scenario A, cash and cash equivalents is assumed to be USD 2,000 million. The actual total current assets reported for FY2023 (January 28, 2023) is USD 8,802 million. The ratio is calculated as (2,000 / 8,802) * 100 = 22.72%.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly calculates the ratio under Scenario A using the assumed cash value of USD 2,000 million and the actual total current assets of USD 8,802 million from the FY2023 balance sheet. The arithmetic (2,000 / 8,802 * 100 = 22.72%) is accurate and properly rounded."
+  },
+  "steps_used": 13,
+  "evidence_count": 2,
+  "history_len": 13,
+  "seed": 27,
+  "runtime_seconds": 311.119,
+  "tokens": {
+    "prompt_tokens": 84897,
+    "completion_tokens": 19263,
+    "total_tokens": 104160,
+    "reasoning_tokens": 16041,
+    "cached_tokens": 3456,
+    "llm_calls": 23,
+    "failed_calls": 0
+  }
+}

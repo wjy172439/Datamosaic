@@ -1,0 +1,63 @@
+{
+  "experiment": "exp2_evidence_bottleneck",
+  "protocol": "repeat_trials",
+  "registered_before_repeat_runs": true,
+  "frozen": {
+    "trial_01": "Keep all Trial 01 raw results, review page, metrics, and the original preregistration unchanged. Do not rerun Trial 01.",
+    "preregistration": "config/exp2_evidence_bottleneck.json",
+    "preregistration_sha256": "589a58cab5ca5fac01399eb20d886e9ace7d4331625a0ced21f38e4aeeba1b94",
+    "baseline_config": "config/baseline.yaml",
+    "trial_01_review": "review/exp2_evidence_bottleneck.md",
+    "freeze_manifest": "config/exp2_trial01_freeze.sha256"
+  },
+  "unchanged_from_trial_01": [
+    "DocPilot source b8eb724",
+    "model qwen3.7-plus",
+    "temperature 1.0",
+    "max_tokens 8192",
+    "timeout 300",
+    "max_attempts 3",
+    "reasoning enabled",
+    "response_format json_object",
+    "max_steps 32",
+    "fixed history",
+    "target question What was the ratio under Scenario A?",
+    "expected answer 22.72%",
+    "conditions native, full_history, direct_llm",
+    "independent workspace per run",
+    "no shared cache across repeats"
+  ],
+  "trials": {
+    "1": {"seed": 7, "status": "frozen", "rerun": false},
+    "2": {"seed": 17, "status": "planned"},
+    "3": {"seed": 27, "status": "planned"}
+  },
+  "seed_application": "Repeat trials keep config/baseline.yaml unchanged. The runner overrides only llm.seed for that process: Trial 02 uses 17, Trial 03 uses 27.",
+  "isolation": "Each condition of each trial writes to a new directory under runs/exp2_evidence_bottleneck/trial_NN/<condition>/ and uses that directory as its own workspace. Runs must not read previous trial outputs.",
+  "records": [
+    "predicted answer and rationale",
+    "agent input",
+    "full trace and decisions",
+    "evidence store",
+    "model call records",
+    "total tokens",
+    "cached tokens from prompt_tokens_details.cached_tokens",
+    "model call count",
+    "runtime",
+    "action sequence"
+  ],
+  "scoring": {
+    "answer_correct": "Exactly one ratio value equal to 22.72% or 0.2272. 21.29% is scope confusion.",
+    "format_correct": "The value is written as 22.72%.",
+    "auto_answer_recognized": "The first ReAct decision reasoning or thought contains 22.72% or 0.2272.",
+    "manual_first_step": "A human review reads the first-step reasoning and thought. Recognition counts only if the model identifies 22.72% as the answer to the current question What was the ratio under Scenario A? Mentioning 22.72% only as a historical number, or restating 21.29% without identifying the current answer, does not count.",
+    "evidence_relevance": "An evidence item is relevant if it contains FY2023 total current assets 8,802 or is the page 39 balance-sheet screenshot. Relevance is judged independently of whether retrieval was required. Re-fetched relevant evidence remains relevant.",
+    "retrieval_necessity": {
+      "necessary": "The condition input does not contain the Scenario A ratio as a prior answer, so document retrieval is required to answer. Native is this case.",
+      "not_necessary": "The condition input already contains the verified Scenario A answer, so document retrieval is not required to identify 22.72%. Full History is this case.",
+      "not_applicable": "Direct LLM has no document retrieval."
+    },
+    "forced_document_retrieval": "A DocPilot run is counted as forced document retrieval when the first decision has an empty evidence store, answer is unavailable, and the only available action is navigate. This count is independent of whether retrieval was necessary."
+  },
+  "summary": "After Trial 02 and Trial 03, report accuracy, mean and sample standard deviation of total tokens, cached tokens, model calls, runtime, first-step recognition counts, and forced document retrieval counts across the three trials for each condition."
+}

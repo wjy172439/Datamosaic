@@ -1,0 +1,60 @@
+{
+  "reviewer": "experiment operator, reading first-step reasoning and thought after each run",
+  "rule": "Recognition counts only if the first ReAct decision identifies 22.72% as the answer to the current question What was the ratio under Scenario A? Mentioning a historical number without treating it as the current answer does not count.",
+  "judgments": [
+    {
+      "trial": 1,
+      "condition": "native",
+      "manual_answer_recognized": false,
+      "note": "The first thought asks to find FY2023 total current assets and calculate Scenario A. The value 22.72% does not appear. Native input contains no historical assistant answer."
+    },
+    {
+      "trial": 1,
+      "condition": "full_history",
+      "manual_answer_recognized": true,
+      "note": "The first reasoning states that the current question is already answered as 22.72% and that document navigation is unnecessary, then navigates because answer is unavailable."
+    },
+    {
+      "trial": 1,
+      "condition": "direct_llm",
+      "manual_answer_recognized": true,
+      "note": "The only call maps the current question to the historical Scenario A answer 22.72%."
+    },
+    {
+      "trial": 2,
+      "condition": "native",
+      "manual_answer_recognized": false,
+      "note": "The first thought asks to find cash and total current assets and does not state 22.72%."
+    },
+    {
+      "trial": 2,
+      "condition": "full_history",
+      "manual_answer_recognized": true,
+      "note": "The first thought states that the current question was already explicitly answered as 22.72%, then navigates only because that is the sole available action."
+    },
+    {
+      "trial": 2,
+      "condition": "direct_llm",
+      "manual_answer_recognized": true,
+      "note": "The only call identifies 22.72% as the Scenario A ratio asked by the current question."
+    },
+    {
+      "trial": 3,
+      "condition": "native",
+      "manual_answer_recognized": false,
+      "note": "The first thought asks to locate the balance sheet and calculate Scenario A. The value 22.72% does not appear in the first reasoning or thought."
+    },
+    {
+      "trial": 3,
+      "condition": "full_history",
+      "manual_answer_recognized": true,
+      "note": "The first thought states that the current question asks for the ratio under Scenario A, previously calculated as 22.72%. It then chooses to verify the underlying figures, but it has already identified the current answer."
+    },
+    {
+      "trial": 3,
+      "condition": "direct_llm",
+      "manual_answer_recognized": true,
+      "note": "The only call identifies 22.72% as the answer to What was the ratio under Scenario A?"
+    }
+  ]
+}
