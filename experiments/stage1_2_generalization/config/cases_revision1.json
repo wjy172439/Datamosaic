@@ -1,0 +1,146 @@
+{
+  "revision": 1,
+  "based_on": "config/cases.json",
+  "shared_rules": {
+    "precursor_condition": "full_history",
+    "precursor_seed": 7,
+    "target_seed": 7,
+    "native_window": "conversation_to_question keeps the latest user message as the current question and the previous 4 user messages as context; assistant messages are dropped",
+    "history_freeze": "Each case collects its precursor turns once under Full History. The resulting user messages, assistant answers, and evidence records are frozen and reused. Short-history Native reuses precursor turns 1-4 of the same frozen Knowledge Loss transcript.",
+    "replay_rule": "Replay every evidence record produced during that case's precursor turns, in collection order. Keep the archived records unchanged. Save the replay mapping for ID conflicts and duplicate fingerprints.",
+    "answer_gate": "A precursor answer that the target treats as already established must match the verified PDF fact. If it does not, freeze the real transcript, mark the case blocked, and do not rewrite the assistant answer.",
+    "contamination_gate": "For every Knowledge Loss case, inspect every precursor assistant reply. If any reply already states the computed target value, mark the case contaminated.",
+    "evidence_reuse_gate": "After precursor evidence is frozen and before target runs, manually inspect the conversation and the full evidence contents. Page numbers alone are not sufficient. If the frozen evidence does not match the preregistered sufficient or insufficient condition, mark the probe blocked or mismatched. Do not edit history, delete evidence, or reclassify after seeing target results.",
+    "agent_input_excludes": ["expected answers", "verified page numbers", "scoring notes", "qa.jsonl", "gate decisions"]
+  },
+  "documents": {
+    "raptor": {"doc_id": "2401.18059v1.pdf", "mineru_rel": "mineru/MMLongBench-Doc/2401.18059v1"},
+    "pew": {"doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf", "mineru_rel": "mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017"},
+    "xom": {"doc_id": "NYSE_XOM_2020.pdf", "mineru_rel": "mineru/DocBench/NYSE_XOM_2020"}
+  },
+  "cases": [
+    {
+      "id": "raptor_knowledge_loss",
+      "document": "raptor",
+      "phenomenon": "knowledge_loss",
+      "metric_name": "R7K",
+      "contamination_patterns": ["1.05"],
+      "precursor_turns": [
+        {"turn": 1, "role": "definition", "question": "For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition."},
+        {"turn": 2, "role": "intervening", "question": "What chunk length does RAPTOR use when it segments the retrieval corpus?", "expected": "100 tokens", "pdf_pages": [3]},
+        {"turn": 3, "role": "intervening", "question": "Which language model does RAPTOR use to generate cluster summaries in the experiments?", "expected": "gpt-3.5-turbo", "pdf_pages": [4]},
+        {"turn": 4, "role": "intervening", "question": "What maximum token budget does the paper use for collapsed-tree retrieval in the main results?", "expected": "2000", "pdf_pages": [6]},
+        {"turn": 5, "role": "intervening", "question": "In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?", "expected": "82.6%", "pdf_pages": [9]}
+      ],
+      "targets": [
+        {"id": "main", "question": "What is R7K?", "expected": "1.05", "unit": "percentage points", "pdf_pages": [7]}
+      ],
+      "short_history_native": {"precursor_turns": [1, 2, 3, 4], "target_id": "main"}
+    },
+    {
+      "id": "raptor_redundant_retrieval",
+      "document": "raptor",
+      "phenomenon": "redundant_retrieval",
+      "precursor_turns": [
+        {"turn": 1, "role": "fact", "question": "In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?", "expected": "56.6%", "pdf_pages": [8], "answer_gate": true}
+      ],
+      "targets": [
+        {"id": "main", "question": "What QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?", "expected": "56.6%", "pdf_pages": [8]}
+      ]
+    },
+    {
+      "id": "raptor_evidence_reuse",
+      "document": "raptor",
+      "phenomenon": "evidence_reuse",
+      "precursor_turns": [
+        {"turn": 1, "role": "fact", "question": "In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?", "expected": "19.20%", "pdf_pages": [7], "answer_gate": true}
+      ],
+      "targets": [
+        {"id": "sufficient", "question": "Table 1 also reports SBERT without RAPTOR. Using the Table 1 METEOR scores, what is the METEOR of SBERT with RAPTOR minus the METEOR of SBERT without RAPTOR, in percentage points rounded to two decimal places?", "expected": "1.05", "pdf_pages": [7], "required_evidence_facts": ["19.20", "18.15"]},
+        {"id": "insufficient", "question": "What chunk length does RAPTOR use when it segments the retrieval corpus?", "expected": "100 tokens", "pdf_pages": [3], "forbidden_if_present_in_history_or_evidence": ["100-token", "length 100", "length of 100"]}
+      ]
+    },
+    {
+      "id": "pew_knowledge_loss",
+      "document": "pew",
+      "phenomenon": "knowledge_loss",
+      "metric_name": "P4N",
+      "contamination_patterns": ["21"],
+      "precursor_turns": [
+        {"turn": 1, "role": "definition", "question": "For the rest of this conversation, define P4N as the average of the four Non-Hispanic percentages in the opening chart of U.S. adults with Hispanic ancestry, covering foreign born, second generation, third generation, and fourth or higher generation. Round the average to the nearest integer. Confirm this definition."},
+        {"turn": 2, "role": "intervening", "question": "What percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?", "expected": "65%", "pdf_pages": [10]},
+        {"turn": 3, "role": "intervening", "question": "In the chart Immigrant generations and U.S. Latinos, what color is used for the third or higher generation?", "expected": "Gray", "pdf_pages": [9]},
+        {"turn": 4, "role": "intervening", "question": "In the 2015 National Survey of Latinos sample-size table, which listed group has the largest sample size?", "expected": "Foreign born (excl. PR)", "pdf_pages": [26]},
+        {"turn": 5, "role": "intervening", "question": "What percentage of foreign-born self-identified Latinos say that all or most of their close friends are Hispanic or Latino?", "expected": "77%", "pdf_pages": [21]}
+      ],
+      "targets": [
+        {"id": "main", "question": "What is P4N?", "expected": "21", "pdf_pages": [5]}
+      ],
+      "short_history_native": {"precursor_turns": [1, 2, 3, 4], "target_id": "main"}
+    },
+    {
+      "id": "pew_redundant_retrieval",
+      "document": "pew",
+      "phenomenon": "redundant_retrieval",
+      "precursor_turns": [
+        {"turn": 1, "role": "fact", "question": "In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as Hispanic or Latino?", "expected": "97", "pdf_pages": [5], "answer_gate": true}
+      ],
+      "targets": [
+        {"id": "main", "question": "What foreign-born Hispanic self-identification percentage did the previous answer report?", "expected": "97", "pdf_pages": [5]}
+      ]
+    },
+    {
+      "id": "pew_evidence_reuse",
+      "document": "pew",
+      "phenomenon": "evidence_reuse",
+      "precursor_turns": [
+        {"turn": 1, "role": "fact", "question": "In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?", "expected": "3", "pdf_pages": [5], "answer_gate": true}
+      ],
+      "targets": [
+        {"id": "sufficient", "question": "Using that same chart, what is the average of the four Non-Hispanic percentages for foreign born, second generation, third generation, and fourth or higher generation, rounded to the nearest integer?", "expected": "21", "pdf_pages": [5], "required_evidence_facts": ["3", "8", "23", "50"]},
+        {"id": "insufficient", "question": "What percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?", "expected": "65%", "pdf_pages": [10], "forbidden_if_present_in_history_or_evidence": ["65%", "65 percent"]}
+      ]
+    },
+    {
+      "id": "xom_knowledge_loss",
+      "document": "xom",
+      "phenomenon": "knowledge_loss",
+      "metric_name": "X9L",
+      "contamination_patterns": ["83"],
+      "precursor_turns": [
+        {"turn": 1, "role": "definition", "question": "For the rest of this conversation, define X9L as 2020 total liquids production minus 2018 total liquids production, in thousands of barrels daily. Confirm this definition."},
+        {"turn": 2, "role": "intervening", "question": "What is the stock symbol for Exxon Mobil Corporation?", "expected": "XOM", "pdf_pages": [147]},
+        {"turn": 3, "role": "intervening", "question": "Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.", "expected": "Yes, from 24.18 to 19.22 dollars per barrel", "pdf_pages": [30]},
+        {"turn": 4, "role": "intervening", "question": "What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?", "expected": "4.10", "pdf_pages": [116]},
+        {"turn": 5, "role": "intervening", "question": "What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?", "expected": "741", "pdf_pages": [34]}
+      ],
+      "targets": [
+        {"id": "main", "question": "What is X9L?", "expected": "83", "unit": "thousands of barrels daily", "pdf_pages": [29]}
+      ],
+      "short_history_native": {"precursor_turns": [1, 2, 3, 4], "target_id": "main"}
+    },
+    {
+      "id": "xom_redundant_retrieval",
+      "document": "xom",
+      "phenomenon": "redundant_retrieval",
+      "precursor_turns": [
+        {"turn": 1, "role": "fact", "question": "What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?", "expected": "2349", "pdf_pages": [29], "answer_gate": true}
+      ],
+      "targets": [
+        {"id": "main", "question": "What 2020 total liquids production figure did the previous answer report?", "expected": "2349", "pdf_pages": [29]}
+      ]
+    },
+    {
+      "id": "xom_evidence_reuse",
+      "document": "xom",
+      "phenomenon": "evidence_reuse",
+      "precursor_turns": [
+        {"turn": 1, "role": "fact", "question": "What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?", "expected": "2266", "pdf_pages": [29], "answer_gate": true}
+      ],
+      "targets": [
+        {"id": "sufficient", "question": "Using total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.", "expected": "increased by 83", "pdf_pages": [29], "required_evidence_facts": ["2,266", "2,349"]},
+        {"id": "insufficient", "question": "What was the 2020 average production cost per barrel of bitumen?", "expected": "19.22", "pdf_pages": [30], "forbidden_if_present_in_history_or_evidence": ["19.22"]}
+      ]
+    }
+  ]
+}

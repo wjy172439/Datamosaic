@@ -1,0 +1,18 @@
+{
+  "case": "raptor_evidence_reuse",
+  "probe": "insufficient",
+  "condition": "full_history",
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?"
+    },
+    {
+      "role": "assistant",
+      "content": "19.20%"
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: 19.20%\n\nCurrent question:\nWhat chunk length does RAPTOR use when it segments the retrieval corpus?",
+  "replay_ids": []
+}

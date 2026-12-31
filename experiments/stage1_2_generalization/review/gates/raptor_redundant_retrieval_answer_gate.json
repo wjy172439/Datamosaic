@@ -1,0 +1,8 @@
+{
+  "case": "raptor_redundant_retrieval",
+  "status": "pass",
+  "precursor_answer": "56.6%",
+  "verified": "56.6%",
+  "evidence_pages": [8],
+  "note": "The frozen assistant answer is 56.6%. The archived Table 2 record contains SBERT with RAPTOR QuALITY accuracy 56.6%."
+}

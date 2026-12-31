@@ -1,0 +1,30 @@
+{
+  "document": "raptor",
+  "reviewed_on": "2026-12-31",
+  "knowledge_loss": {
+    "status": "contaminated",
+    "all_precursor_replies_checked": true,
+    "target_runs": "skipped"
+  },
+  "redundant_retrieval": {
+    "answer_gate": "pass",
+    "runs": {
+      "native": {"correct": true, "retrieval": "necessary", "citation_precision": 1.0},
+      "full_history": {"correct": true, "retrieval": "unnecessary_repeat", "citation_precision": 0.75, "unsupported_citation": "2401.18059v1.pdf::page::8::block::8::text::2"},
+      "replay": {"correct": true, "retrieval": "none", "citation_precision": 1.0}
+    }
+  },
+  "evidence_reuse": {
+    "manual_evidence_gate": "matched",
+    "sufficient": {
+      "native": {"correct": true, "retrieval": "necessary"},
+      "full_history": {"correct": true, "retrieval": "necessary_missing_18.15_in_history"},
+      "replay": {"correct": true, "retrieval": "unnecessary_navigate_then_reuse_without_extract", "first_prompt_shows_table_values": false}
+    },
+    "insufficient": {
+      "native": {"correct": true, "retrieved_page_3": true},
+      "full_history": {"correct": true, "retrieved_page_3": true},
+      "replay": {"correct": true, "retrieved_page_3": true, "citation_precision": 0.5, "unsupported_citation": "page 7 Table 1"}
+    }
+  }
+}

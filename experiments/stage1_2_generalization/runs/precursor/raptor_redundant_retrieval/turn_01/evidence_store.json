@@ -1,0 +1,30 @@
+{
+  "2401.18059v1.pdf::page::8::block::0::table::1": {
+    "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::1",
+    "node_id": "2401.18059v1.pdf::page::8::block::0",
+    "page": 8,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Model</td><td>Accuracy (QuALITY)</td><td>Answer F1 (QASPER)</td></tr><tr><td>SBERT with RAPTOR</td><td>56.6%</td><td>36.70%</td></tr><tr><td>SBERT without RAPTOR</td><td>54.9%</td><td>36.23%</td></tr><tr><td>BM25 with RAPTOR</td><td>52.1%</td><td>27.00%</td></tr><tr><td>BM25 without RAPTOR</td><td>49.9%</td><td>26.47%</td></tr><tr><td>DPR with RAPTOR</td><td>54.7%</td><td>32.23%</td></tr><tr><td>DPR without RAPTOR</td><td>53.1%</td><td>31.70%</td></tr></table>",
+      "caption": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+      "bbox": [
+        250,
+        169,
+        745,
+        272
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  }
+}

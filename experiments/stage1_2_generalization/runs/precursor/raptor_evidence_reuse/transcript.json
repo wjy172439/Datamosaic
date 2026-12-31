@@ -1,0 +1,12 @@
+[
+  {
+    "turn": 1,
+    "role": "user",
+    "content": "In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?"
+  },
+  {
+    "turn": 1,
+    "role": "assistant",
+    "content": "19.20%"
+  }
+]

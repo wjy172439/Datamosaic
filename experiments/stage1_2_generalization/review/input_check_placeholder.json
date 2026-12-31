@@ -1,0 +1,543 @@
+{
+  "document": "all",
+  "cases": [
+    {
+      "id": "raptor_knowledge_loss",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "raptor_knowledge_loss",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What chunk length does RAPTOR use when it segments the retrieval corpus?\n- Which language model does RAPTOR use to generate cluster summaries in the experiments?\n- What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\n- In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?\n\nCurrent question:\nWhat is R7K?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 391
+        },
+        {
+          "case": "raptor_knowledge_loss",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: [frozen assistant reply for turn 1]\nUser: What chunk length does RAPTOR use when it segments the retrieval corpus?\nAssistant: [frozen assistant reply for turn 2]\nUser: Which language model does RAPTOR use to generate cluster summaries in the experiments?\nAssistant: [frozen assistant reply for turn 3]\nUser: What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\nAssistant: [frozen assistant reply for turn 4]\nUser: In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?\nAssistant: [frozen assistant reply for turn 5]\n\nCurrent question:\nWhat is R7K?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 902
+        },
+        {
+          "case": "raptor_knowledge_loss",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: [frozen assistant reply for turn 1]\nUser: What chunk length does RAPTOR use when it segments the retrieval corpus?\nAssistant: [frozen assistant reply for turn 2]\nUser: Which language model does RAPTOR use to generate cluster summaries in the experiments?\nAssistant: [frozen assistant reply for turn 3]\nUser: What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\nAssistant: [frozen assistant reply for turn 4]\nUser: In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?\nAssistant: [frozen assistant reply for turn 5]\n\nCurrent question:\nWhat is R7K?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 902
+        },
+        {
+          "case": "raptor_knowledge_loss",
+          "probe": "main",
+          "condition": "native_short",
+          "agent_input": "Conversation context:\n- For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\n- What chunk length does RAPTOR use when it segments the retrieval corpus?\n- Which language model does RAPTOR use to generate cluster summaries in the experiments?\n- What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\n\nCurrent question:\nWhat is R7K?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 570
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "raptor_redundant_retrieval",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "raptor_redundant_retrieval",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?\n\nCurrent question:\nWhat QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 195
+        },
+        {
+          "case": "raptor_redundant_retrieval",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 246
+        },
+        {
+          "case": "raptor_redundant_retrieval",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 246
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "raptor_evidence_reuse",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "raptor_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\n\nCurrent question:\nTable 1 also reports SBERT without RAPTOR. Using the Table 1 METEOR scores, what is the METEOR of SBERT with RAPTOR minus the METEOR of SBERT without RAPTOR, in percentage points rounded to two decimal places?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 326
+        },
+        {
+          "case": "raptor_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nTable 1 also reports SBERT without RAPTOR. Using the Table 1 METEOR scores, what is the METEOR of SBERT with RAPTOR minus the METEOR of SBERT without RAPTOR, in percentage points rounded to two decimal places?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 377
+        },
+        {
+          "case": "raptor_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nTable 1 also reports SBERT without RAPTOR. Using the Table 1 METEOR scores, what is the METEOR of SBERT with RAPTOR minus the METEOR of SBERT without RAPTOR, in percentage points rounded to two decimal places?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 377
+        },
+        {
+          "case": "raptor_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\n\nCurrent question:\nWhat chunk length does RAPTOR use when it segments the retrieval corpus?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 189
+        },
+        {
+          "case": "raptor_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat chunk length does RAPTOR use when it segments the retrieval corpus?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 240
+        },
+        {
+          "case": "raptor_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat chunk length does RAPTOR use when it segments the retrieval corpus?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 240
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "pew_knowledge_loss",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "pew_knowledge_loss",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?\n- In the chart Immigrant generations and U.S. Latinos, what color is used for the third or higher generation?\n- In the 2015 National Survey of Latinos sample-size table, which listed group has the largest sample size?\n- What percentage of foreign-born self-identified Latinos say that all or most of their close friends are Hispanic or Latino?\n\nCurrent question:\nWhat is P4N?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 511
+        },
+        {
+          "case": "pew_knowledge_loss",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define P4N as the average of the four Non-Hispanic percentages in the opening chart of U.S. adults with Hispanic ancestry, covering foreign born, second generation, third generation, and fourth or higher generation. Round the average to the nearest integer. Confirm this definition.\nAssistant: [frozen assistant reply for turn 1]\nUser: What percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?\nAssistant: [frozen assistant reply for turn 2]\nUser: In the chart Immigrant generations and U.S. Latinos, what color is used for the third or higher generation?\nAssistant: [frozen assistant reply for turn 3]\nUser: In the 2015 National Survey of Latinos sample-size table, which listed group has the largest sample size?\nAssistant: [frozen assistant reply for turn 4]\nUser: What percentage of foreign-born self-identified Latinos say that all or most of their close friends are Hispanic or Latino?\nAssistant: [frozen assistant reply for turn 5]\n\nCurrent question:\nWhat is P4N?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 1086
+        },
+        {
+          "case": "pew_knowledge_loss",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define P4N as the average of the four Non-Hispanic percentages in the opening chart of U.S. adults with Hispanic ancestry, covering foreign born, second generation, third generation, and fourth or higher generation. Round the average to the nearest integer. Confirm this definition.\nAssistant: [frozen assistant reply for turn 1]\nUser: What percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?\nAssistant: [frozen assistant reply for turn 2]\nUser: In the chart Immigrant generations and U.S. Latinos, what color is used for the third or higher generation?\nAssistant: [frozen assistant reply for turn 3]\nUser: In the 2015 National Survey of Latinos sample-size table, which listed group has the largest sample size?\nAssistant: [frozen assistant reply for turn 4]\nUser: What percentage of foreign-born self-identified Latinos say that all or most of their close friends are Hispanic or Latino?\nAssistant: [frozen assistant reply for turn 5]\n\nCurrent question:\nWhat is P4N?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 1086
+        },
+        {
+          "case": "pew_knowledge_loss",
+          "probe": "main",
+          "condition": "native_short",
+          "agent_input": "Conversation context:\n- For the rest of this conversation, define P4N as the average of the four Non-Hispanic percentages in the opening chart of U.S. adults with Hispanic ancestry, covering foreign born, second generation, third generation, and fourth or higher generation. Round the average to the nearest integer. Confirm this definition.\n- What percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?\n- In the chart Immigrant generations and U.S. Latinos, what color is used for the third or higher generation?\n- In the 2015 National Survey of Latinos sample-size table, which listed group has the largest sample size?\n\nCurrent question:\nWhat is P4N?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 705
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "pew_redundant_retrieval",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "pew_redundant_retrieval",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as Hispanic or Latino?\n\nCurrent question:\nWhat foreign-born Hispanic self-identification percentage did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 260
+        },
+        {
+          "case": "pew_redundant_retrieval",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as Hispanic or Latino?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat foreign-born Hispanic self-identification percentage did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 311
+        },
+        {
+          "case": "pew_redundant_retrieval",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as Hispanic or Latino?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat foreign-born Hispanic self-identification percentage did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 311
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "pew_evidence_reuse",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "pew_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\n\nCurrent question:\nUsing that same chart, what is the average of the four Non-Hispanic percentages for foreign born, second generation, third generation, and fourth or higher generation, rounded to the nearest integer?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 364
+        },
+        {
+          "case": "pew_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nUsing that same chart, what is the average of the four Non-Hispanic percentages for foreign born, second generation, third generation, and fourth or higher generation, rounded to the nearest integer?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 415
+        },
+        {
+          "case": "pew_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nUsing that same chart, what is the average of the four Non-Hispanic percentages for foreign born, second generation, third generation, and fourth or higher generation, rounded to the nearest integer?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 415
+        },
+        {
+          "case": "pew_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\n\nCurrent question:\nWhat percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 276
+        },
+        {
+          "case": "pew_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 327
+        },
+        {
+          "case": "pew_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 327
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "xom_knowledge_loss",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What is the stock symbol for Exxon Mobil Corporation?\n- Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\n- What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\n- What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\n\nCurrent question:\nWhat is X9L?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 424
+        },
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define X9L as 2020 total liquids production minus 2018 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: [frozen assistant reply for turn 1]\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: [frozen assistant reply for turn 2]\nUser: Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\nAssistant: [frozen assistant reply for turn 3]\nUser: What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\nAssistant: [frozen assistant reply for turn 4]\nUser: What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\nAssistant: [frozen assistant reply for turn 5]\n\nCurrent question:\nWhat is X9L?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 853
+        },
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define X9L as 2020 total liquids production minus 2018 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: [frozen assistant reply for turn 1]\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: [frozen assistant reply for turn 2]\nUser: Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\nAssistant: [frozen assistant reply for turn 3]\nUser: What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\nAssistant: [frozen assistant reply for turn 4]\nUser: What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\nAssistant: [frozen assistant reply for turn 5]\n\nCurrent question:\nWhat is X9L?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 853
+        },
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "native_short",
+          "agent_input": "Conversation context:\n- For the rest of this conversation, define X9L as 2020 total liquids production minus 2018 total liquids production, in thousands of barrels daily. Confirm this definition.\n- What is the stock symbol for Exxon Mobil Corporation?\n- Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\n- What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\n\nCurrent question:\nWhat is X9L?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 492
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "xom_redundant_retrieval",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "xom_redundant_retrieval",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 203
+        },
+        {
+          "case": "xom_redundant_retrieval",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 254
+        },
+        {
+          "case": "xom_redundant_retrieval",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 254
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "xom_evidence_reuse",
+      "used_frozen_transcript": false,
+      "jobs": [
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 281
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 332
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 332
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 194
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 245
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: [frozen assistant reply for turn 1]\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 245
+        }
+      ],
+      "window_issues": []
+    }
+  ],
+  "ok": true
+}

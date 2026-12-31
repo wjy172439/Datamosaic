@@ -1,0 +1,20 @@
+{
+  "case": "raptor_evidence_reuse",
+  "probe": "sufficient",
+  "condition": "replay",
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?"
+    },
+    {
+      "role": "assistant",
+      "content": "19.20%"
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: 19.20%\n\nCurrent question:\nTable 1 also reports SBERT without RAPTOR. Using the Table 1 METEOR scores, what is the METEOR of SBERT with RAPTOR minus the METEOR of SBERT without RAPTOR, in percentage points rounded to two decimal places?",
+  "replay_ids": [
+    "2401.18059v1.pdf::page::7::block::3::table::1"
+  ]
+}

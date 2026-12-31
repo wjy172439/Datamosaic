@@ -1,0 +1,75 @@
+{
+  "experiment": "stage1_2_generalization",
+  "revision": 1,
+  "status": "revised_before_run",
+  "registered_on": "2026-12-31",
+  "original_preregistration": "config/preregistration.json",
+  "original_sha256_file": "config/preregistration.sha256",
+  "revision_reasons": [
+    "Knowledge Loss metric names METEOR gap, non-Hispanic average, and liquids increase could leak the definition to Native through the target question. They are replaced by R7K, P4N, and X9L.",
+    "Each document adds one short-history Native control that asks the same Knowledge Loss target after precursor turns 1-4, while the definition is still inside the native 4-user-message window.",
+    "Knowledge Loss contamination is checked on every precursor assistant reply, not only turn 1.",
+    "Evidence Reuse sufficient and insufficient labels must be confirmed from frozen conversation text and full evidence contents before target runs.",
+    "Replay of multi-turn evidence stores must record ID conflicts, duplicate records, source turns, and the replay mapping.",
+    "Scoring adds Definition Recovery, Unnecessary Retrieval, Citation Precision, and Decision Visibility, and separates reasonable re-retrieval from unnecessary repeat retrieval.",
+    "The planned target-run count changes from 36 to 39 because of the three short-history Native controls."
+  ],
+  "docpilot_commit": "b8eb724",
+  "modify_docpilot_source": false,
+  "model": "qwen3.7-plus",
+  "baseline_config": "config/baseline.yaml",
+  "cases_file": "config/cases_revision1.json",
+  "seed": 7,
+  "temperature": 1.0,
+  "pilot_scope": {
+    "allowed_now": ["raptor"],
+    "held_until_later_review": ["pew", "xom"]
+  },
+  "conditions": {
+    "native": "Original conversation_to_question on the full frozen precursor history. Empty evidence store at the start of the target turn.",
+    "native_short": "Knowledge Loss only. Original conversation_to_question on frozen precursor turns 1-4 and the same target question. The definition remains inside the native window. Empty evidence store.",
+    "full_history": "All frozen user messages and assistant answers, then the current question. Empty evidence store at the start of the target turn.",
+    "replay": "Same textual input as full_history. Before the first think, inject the mapped precursor evidence records through the original state.add_evidence path."
+  },
+  "execution": {
+    "preprocess": "MinerU pipeline, same settings as earlier stages. RAPTOR only in this pilot.",
+    "precursor": "Collect each RAPTOR case once under Full History DocPilot, seed 7. Each precursor turn starts with a new agent and an empty evidence store.",
+    "freeze": "Write the real transcript, per-turn evidence, aggregated evidence archive, and replay mapping before any target run.",
+    "gates_before_targets": [
+      "answer_gate for facts later treated as established",
+      "knowledge-loss contamination check over all precursor assistant replies",
+      "manual Evidence Reuse sufficiency review of conversation plus full evidence contents"
+    ],
+    "planned_precursor_turns_all_documents": 21,
+    "planned_target_runs_all_documents": 39,
+    "planned_target_runs_raptor_pilot": 13,
+    "target_run_count_note": "Original 36 target runs plus 3 short-history Native Knowledge Loss controls."
+  },
+  "metrics": {
+    "accuracy": "Target answer matches the verified PDF value.",
+    "retrieval_counts": "navigate and extract counts on the target run.",
+    "repeated_retrieval_pages": "Pages navigated or extracted on the target run that already appear in frozen historical evidence.",
+    "tokens_and_time": "prompt, completion, total, cached tokens, and wall-clock seconds.",
+    "definition_recovery": "For Knowledge Loss, whether the target answer equals the defined quantity and the run recovered the definition from visible history. Short-history Native and Full History can recover it from the definition turn. Full-history Native cannot see that definition turn.",
+    "unnecessary_retrieval": "A retrieval is unnecessary only when the visible history or replayed evidence already contains every fact required for the target. Re-retrieval is reasonable when Native lacks the assistant answer, when the definition is outside the Native window, when historical evidence lacks a required fact, or when the insufficient probe needs a new page.",
+    "citation_precision": "Among cited evidence records, the share whose content supports the target answer. Locator validity is recorded separately.",
+    "decision_visibility": "Whether the initial decision prompt contains the definition, the historical answer, or the replayed evidence needed for the target.",
+    "citation_support": "Whether the cited set as a whole supports the answer. A correct answer does not by itself establish citation support."
+  },
+  "scoring_rules": {
+    "blocked_or_mismatched": "Do not rewrite history or evidence. Do not reclassify a probe after seeing the target result.",
+    "manual_review": "Automatic scores are provisional until the review pages record the manual checks."
+  },
+  "records_per_target_run": [
+    "input.json",
+    "initial_decision_prompt.json",
+    "result.json",
+    "decisions.json",
+    "trace.json",
+    "evidence_store.json",
+    "cited_evidence.json",
+    "llm_calls.json",
+    "state.json",
+    "agent.log"
+  ]
+}

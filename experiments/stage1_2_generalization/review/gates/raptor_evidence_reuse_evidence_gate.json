@@ -1,0 +1,28 @@
+{
+  "case": "raptor_evidence_reuse",
+  "status": "matched",
+  "manual_review": true,
+  "conversation": [
+    {"role": "user", "content": "In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?"},
+    {"role": "assistant", "content": "19.20%"}
+  ],
+  "evidence_records": [
+    {
+      "evidence_id": "2401.18059v1.pdf::page::7::block::3::table::1",
+      "page": 7,
+      "modality": "table",
+      "contains_19_20": true,
+      "contains_18_15": true,
+      "contains_chunk_length_100": false
+    }
+  ],
+  "sufficient_probe": {
+    "status": "matched",
+    "reason": "The frozen conversation states only 19.20%. The full Table 1 evidence content contains both SBERT with RAPTOR METEOR 19.20% and SBERT without RAPTOR METEOR 18.15%. Replay therefore has the two values needed for the difference. Full History and Native still have an empty evidence store at the start of the target turn."
+  },
+  "insufficient_probe": {
+    "status": "matched",
+    "reason": "The frozen conversation and the full Table 1 evidence content do not contain the chunk length 100. The insufficient probe still requires new retrieval."
+  },
+  "history_or_evidence_modified": false
+}

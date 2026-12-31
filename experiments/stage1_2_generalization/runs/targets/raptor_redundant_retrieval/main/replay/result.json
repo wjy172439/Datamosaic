@@ -1,0 +1,41 @@
+{
+  "case": "raptor_redundant_retrieval",
+  "probe": "main",
+  "condition": "replay",
+  "question": "Conversation context:\nUser: In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?\nAssistant: 56.6%\n\nCurrent question:\nWhat QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?",
+  "predicted_answer": "56.6%",
+  "ground_truth_answer": null,
+  "rationale": "The previous assistant's answer in the conversation context explicitly reported '56.6%' as the QuALITY accuracy for SBERT with RAPTOR in Table 2. This is also corroborated by the provided evidence from Table 2, which lists the Accuracy (QuALITY) for 'SBERT with RAPTOR' as 56.6%.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the value reported in the previous assistant's response ('56.6%') and is fully supported by the provided evidence from Table 2, which confirms the QuALITY accuracy for SBERT with RAPTOR is indeed 56.6%."
+  },
+  "steps_used": 3,
+  "evidence_count": 1,
+  "history_len": 3,
+  "seed": 7,
+  "runtime_seconds": 29.679,
+  "tokens": {
+    "prompt_tokens": 7796,
+    "completion_tokens": 1578,
+    "total_tokens": 9374,
+    "reasoning_tokens": 1160,
+    "cached_tokens": 0,
+    "llm_calls": 4,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [
+    "2401.18059v1.pdf::page::8::block::0::table::1"
+  ],
+  "initial_evidence_state": "pending",
+  "first_action": "answer",
+  "initial_available_actions": [
+    "navigate",
+    "solver",
+    "answer"
+  ]
+}

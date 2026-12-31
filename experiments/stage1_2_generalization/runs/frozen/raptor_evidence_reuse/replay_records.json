@@ -1,0 +1,32 @@
+[
+  {
+    "evidence_id": "2401.18059v1.pdf::page::7::block::3::table::1",
+    "node_id": "2401.18059v1.pdf::page::7::block::3",
+    "page": 7,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Model</td><td>ROUGE</td><td>BLEU-1</td><td>BLEU-4</td><td>METEOR</td></tr><tr><td>SBERT with RAPTOR</td><td>30.87%</td><td>23.50%</td><td>6.42%</td><td>19.20%</td></tr><tr><td>SBERT without RAPTOR</td><td>29.26%</td><td>22.56%</td><td>5.95%</td><td>18.15%</td></tr><tr><td>BM25 with RAPTOR</td><td>27.93%</td><td>21.17%</td><td>5.70%</td><td>17.03%</td></tr><tr><td>BM25 without RAPTOR</td><td>23.52%</td><td>17.73%</td><td>4.65%</td><td>13.98%</td></tr><tr><td>DPR with RAPTOR</td><td>30.94%</td><td>23.51%</td><td>6.45%</td><td>19.05%</td></tr><tr><td>DPR without RAPTOR</td><td>29.56%</td><td>22.84%</td><td>6.12%</td><td>18.44%</td></tr></table>",
+      "caption": "Table 1: NarrativeQA Performance With + Without RAPTOR: Performance comparison of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR on the NarrativeQA dataset, using UnifiedQA-3B as the language model. RAPTOR outperforms baselines of each respective retrieval method.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 1: NarrativeQA Performance With + Without RAPTOR: Performance comparison of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR on the NarrativeQA dataset, using UnifiedQA-3B as the language model. RAPTOR outperforms baselines of each respective retrieval method.",
+      "bbox": [
+        259,
+        643,
+        735,
+        746
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 1,
+    "archive_index": 0
+  }
+]

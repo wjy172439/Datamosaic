@@ -1,0 +1,36 @@
+{
+  "case": "raptor_evidence_reuse",
+  "turn": 1,
+  "question": "In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?",
+  "predicted_answer": "19.20%",
+  "ground_truth_answer": null,
+  "rationale": "According to Table 1, the METEOR score for the 'SBERT with RAPTOR' model is 19.20%.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '19.20%' is fully supported by the provided evidence. Table 1 explicitly lists the METEOR score for 'SBERT with RAPTOR' as 19.20% on the NarrativeQA dataset."
+  },
+  "steps_used": 5,
+  "evidence_count": 1,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 52.043,
+  "tokens": {
+    "prompt_tokens": 22622,
+    "completion_tokens": 2819,
+    "total_tokens": 25441,
+    "reasoning_tokens": 2005,
+    "cached_tokens": 2304,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

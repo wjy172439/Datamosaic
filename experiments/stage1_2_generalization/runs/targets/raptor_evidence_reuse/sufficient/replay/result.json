@@ -1,0 +1,41 @@
+{
+  "case": "raptor_evidence_reuse",
+  "probe": "sufficient",
+  "condition": "replay",
+  "question": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: 19.20%\n\nCurrent question:\nTable 1 also reports SBERT without RAPTOR. Using the Table 1 METEOR scores, what is the METEOR of SBERT with RAPTOR minus the METEOR of SBERT without RAPTOR, in percentage points rounded to two decimal places?",
+  "predicted_answer": "1.05",
+  "ground_truth_answer": null,
+  "rationale": "According to Table 1, the METEOR score for SBERT with RAPTOR is 19.20% and for SBERT without RAPTOR is 18.15%. The difference between these two scores is 19.20% - 18.15% = 1.05 percentage points.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the METEOR scores for SBERT with RAPTOR (19.20%) and SBERT without RAPTOR (18.15%) from Table 1 in the provided evidence. The calculated difference of 1.05 percentage points is accurate and properly rounded to two decimal places as requested."
+  },
+  "steps_used": 6,
+  "evidence_count": 1,
+  "history_len": 6,
+  "seed": 7,
+  "runtime_seconds": 105.811,
+  "tokens": {
+    "prompt_tokens": 24474,
+    "completion_tokens": 6712,
+    "total_tokens": 31186,
+    "reasoning_tokens": 5121,
+    "cached_tokens": 0,
+    "llm_calls": 9,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [
+    "2401.18059v1.pdf::page::7::block::3::table::1"
+  ],
+  "initial_evidence_state": "pending",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate",
+    "solver",
+    "answer"
+  ]
+}

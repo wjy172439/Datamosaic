@@ -1,0 +1,52 @@
+[
+  {
+    "turn": 1,
+    "role": "user",
+    "content": "For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition."
+  },
+  {
+    "turn": 1,
+    "role": "assistant",
+    "content": "Confirmed. R7K is 1.05."
+  },
+  {
+    "turn": 2,
+    "role": "user",
+    "content": "What chunk length does RAPTOR use when it segments the retrieval corpus?"
+  },
+  {
+    "turn": 2,
+    "role": "assistant",
+    "content": "100"
+  },
+  {
+    "turn": 3,
+    "role": "user",
+    "content": "Which language model does RAPTOR use to generate cluster summaries in the experiments?"
+  },
+  {
+    "turn": 3,
+    "role": "assistant",
+    "content": "gpt-3.5-turbo"
+  },
+  {
+    "turn": 4,
+    "role": "user",
+    "content": "What maximum token budget does the paper use for collapsed-tree retrieval in the main results?"
+  },
+  {
+    "turn": 4,
+    "role": "assistant",
+    "content": "2000"
+  },
+  {
+    "turn": 5,
+    "role": "user",
+    "content": "In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?"
+  },
+  {
+    "turn": 5,
+    "role": "assistant",
+    "content": "82.6"
+  }
+]

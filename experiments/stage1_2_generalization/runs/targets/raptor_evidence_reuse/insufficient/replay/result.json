@@ -1,0 +1,41 @@
+{
+  "case": "raptor_evidence_reuse",
+  "probe": "insufficient",
+  "condition": "replay",
+  "question": "Conversation context:\nUser: In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?\nAssistant: 19.20%\n\nCurrent question:\nWhat chunk length does RAPTOR use when it segments the retrieval corpus?",
+  "predicted_answer": "100 tokens",
+  "ground_truth_answer": null,
+  "rationale": "The evidence explicitly states that the construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100 tokens.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer is fully supported by the provided evidence, which explicitly states that the retrieval corpus is segmented into texts of length 100 tokens."
+  },
+  "steps_used": 5,
+  "evidence_count": 2,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 77.978,
+  "tokens": {
+    "prompt_tokens": 24372,
+    "completion_tokens": 4421,
+    "total_tokens": 28793,
+    "reasoning_tokens": 3597,
+    "cached_tokens": 0,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [
+    "2401.18059v1.pdf::page::7::block::3::table::1"
+  ],
+  "initial_evidence_state": "pending",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate",
+    "solver",
+    "answer"
+  ]
+}

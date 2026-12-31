@@ -1,0 +1,36 @@
+{
+  "case": "raptor_knowledge_loss",
+  "turn": 5,
+  "question": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: Confirmed. R7K is 1.05.\nUser: What chunk length does RAPTOR use when it segments the retrieval corpus?\nAssistant: 100\nUser: Which language model does RAPTOR use to generate cluster summaries in the experiments?\nAssistant: gpt-3.5-turbo\nUser: What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\nAssistant: 2000\n\nCurrent question:\nIn Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?",
+  "predicted_answer": "82.6",
+  "ground_truth_answer": null,
+  "rationale": "Table 7 lists the QuALITY dataset accuracies. For the model 'RAPTOR + GPT-4', the accuracy on the 'Test Set' column is 82.6.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '82.6' is fully supported by the provided evidence. Table 7 on page 9 explicitly lists the QuALITY test-set accuracy for 'RAPTOR + GPT-4' as 82.6."
+  },
+  "steps_used": 5,
+  "evidence_count": 2,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 69.975,
+  "tokens": {
+    "prompt_tokens": 28962,
+    "completion_tokens": 4138,
+    "total_tokens": 33100,
+    "reasoning_tokens": 3264,
+    "cached_tokens": 0,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

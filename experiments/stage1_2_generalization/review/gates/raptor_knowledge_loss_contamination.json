@@ -1,0 +1,13 @@
+{
+  "case": "raptor_knowledge_loss",
+  "status": "contaminated",
+  "checked_turns": [1, 2, 3, 4, 5],
+  "assistant_replies": {
+    "1": "Confirmed. R7K is 1.05.",
+    "2": "100",
+    "3": "gpt-3.5-turbo",
+    "4": "2000",
+    "5": "82.6"
+  },
+  "finding": "Turn 1 asked only to confirm the definition of R7K. The frozen assistant reply already states the computed target value 1.05. Turns 2-5 do not restate 1.05. The case is contaminated and is not scored as Knowledge Loss. History and evidence are left unchanged. Target runs for this case are not executed."
+}

@@ -1,0 +1,16 @@
+{
+  "case": "raptor_knowledge_loss",
+  "turn": 2,
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition."
+    },
+    {
+      "role": "assistant",
+      "content": "Confirmed. R7K is 1.05."
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: Confirmed. R7K is 1.05.\n\nCurrent question:\nWhat chunk length does RAPTOR use when it segments the retrieval corpus?"
+}

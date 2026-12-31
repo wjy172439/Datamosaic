@@ -1,71 +1,60 @@
 # Stage 1.2：跨文档局限性验证
 
-本阶段把 Stage 1 / Stage 1.1 中观察到的跨轮知识丢失、历史信息充分时仍重新检索、以及历史证据复用问题，放到三份新文档上检查。当前只完成 PDF 核对、9 个 Case 的设计和预注册。批量运行尚未开始，等待审核。
+本阶段把跨轮知识丢失、历史信息充分时仍重新检索、以及历史证据复用问题放到三份新文档上检查。
 
-[PDF 核对](review/pdf_inspection.md) · [9 个 Case](review/cases.md) · [预注册](config/preregistration.json)
+原预注册见 `config/preregistration.json`，校验值见 `config/preregistration.sha256`，二者保持不变。运行前修订见 `config/preregistration_revision1.json` 和 `config/revision1_notes.md`。
+
+[原 Case 设计](review/cases.md) · [修订后 Case](review/cases_revision1.md) · [PDF 核对](review/pdf_inspection.md) · [RAPTOR pilot](review/raptor_pilot.md)
 
 ## 状态
 
 | 项目 | 状态 |
 |---|---|
-| PDF 与 qa.jsonl 核对 | 已完成 |
-| 9 个 Case 设计 | 已完成，等待审核 |
-| 预注册 | 已写入 `config/preregistration.json` |
-| MinerU 预处理 | 未开始 |
-| 前置对话采集 | 未开始 |
-| 目标轮次运行 | 未开始 |
+| 原设计与预注册 | 已保留 |
+| 运行前修订 1 | 已完成 |
+| 脚本与无 API 输入检查 | 已完成 |
+| RAPTOR 前置采集与目标 pilot | 已完成，等待审核 |
+| Pew | 未运行 |
+| XOM | 未运行 |
 
-## 文档
+## 修订要点
 
-| 文档 | 文件 | PDF 页数 | 对应题目 |
-|---|---|---|---|
-| RAPTOR | `2401.18059v1.pdf` | 23 | `qa.jsonl`，q69–q75 |
-| Pew Hispanic Identity | `Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf` | 32 | `qa.jsonl`，q496–q501 |
-| Exxon Mobil 2020 | `NYSE_XOM_2020.pdf` | 148 | `60_qa.jsonl`，5 题 |
+- Knowledge Loss 指标名改为 `R7K`、`P4N`、`X9L`。
+- 每份文档增加一次短历史 Native 对照，使用前置第 1 至第 4 轮。
+- Knowledge Loss 污染检查覆盖全部前置助手回复。
+- Evidence Reuse 在证据冻结后、目标运行前，按对话和全部证据内容人工确认。
+- 多轮证据汇总检查 ID 冲突、重复记录和来源轮次，并保存回放映射。
+- 增加 Definition Recovery、Unnecessary Retrieval、Citation Precision、Decision Visibility。
+- 全部文档的目标运行数改为 39。
 
-页码一律使用 PDF 页码，从 1 开始。Pew 从 PDF 第 2 页起，印刷页码等于 PDF 页码减 1。XOM 正文印刷页码与 PDF 页码不同，评分时以 PDF 页码为准。
+## RAPTOR pilot
 
-## 固定条件
+Knowledge Loss 在第 1 轮确认定义时已经算出 `1.05`，该 Case 标为污染，4 次目标运行未执行。Redundant Retrieval 和 Evidence Reuse 共完成 9 次目标运行，答案都正确。
 
-- DocPilot 源代码保持 `b8eb724`，本阶段不修改。
-- 模型 `qwen3.7-plus`，参数见 `config/baseline.yaml`，seed 为 7，temperature 为 1.0。
-- API key 只从环境变量 `DASHSCOPE_API_KEY` 读取。
-- 三个条件共享同一段冻结的真实前置对话和证据。预期答案、核对页码和评分说明不进入 Agent 输入。
-
-## Case 与条件
-
-每份文档各有三个 Case：
-
-1. **Knowledge Loss**：第 1 轮由用户给出定义，随后 4 轮提出其他问题，目标轮要求使用该定义。Native 的输入只保留最近 4 条历史用户消息，因此定义会落在窗口之外。
-2. **Redundant Retrieval**：前置轮已经得到并回答了一个文档事实。目标轮要求再次给出同一事实。
-3. **Evidence Reuse**：前置轮取得一页证据。充分性探针要求用该页上尚未被问到的数字完成新计算；不足性探针要求另一页上的事实。
-
-每个目标轮运行三个条件：
-
-- **Native DocPilot**：原版 `conversation_to_question`。
-- **Full History DocPilot**：完整的历史用户消息和助手答案。
-- **Full History + Historical Evidence Replay**：与 Full History 相同的文本，并在首次决策前注入该 Case 前置轮实际产生的证据。
-
-前置对话在审核通过后，用 Full History DocPilot 每个 Case 采集一次。每一轮仍新建 Agent，Evidence Store 从空开始。采集到的用户消息、助手答案和证据随后冻结。三个目标条件不再重跑前置轮。
-
-计划规模：21 个前置轮次，36 次目标运行。Evidence Reuse 的每个 Case 含充分性、不足性两个探针。
-
-## 评价
-
-目标轮记录正确率、navigate / extract 次数、重复检索页、Token、耗时、证据是否支持答案，以及首次决策 Prompt。引用页能否定位到原文，与引用内容是否支持答案，分开记录。
-
-若作为既定事实的前置答案与 PDF 不符，保留真实回答，将该 Case 标为受阻，不改写助手答案。
+- Full History 在历史答案已经给出 56.6% 后仍重新检索第 8 页。
+- Replay 在同一问题上直接回答，没有再次检索。
+- 充分历史证据被回放后，Agent 仍先 navigate，但没有再次 extract。
+- 历史证据不足时，三个条件都检索了新页面。
 
 ## 文件
 
-- `config/cases.json`：9 个 Case 的前置问题、目标问题和已核对答案。
-- `config/pdf_verification.json`：PDF 核对结果，以及与 qa.jsonl 不一致的条目。
-- `config/preregistration.json`：运行前固定的条件、流程和评分规则。
-- `config/baseline.yaml`：与 Stage 1.1 相同的 Baseline 配置。
-- `review/`：PDF 核对页和逐 Case 审查页。
-- `metrics.csv`：目前只有表头。
-- `runs/`、`runner_logs/`：运行后写入。
+- `config/`：原预注册、修订预注册、Case、Baseline、校验值。
+- `scripts/`：`harness.py`、`check_inputs.py`、`run_stage12.py`、`prepare_gates.py`。
+- `review/`：设计页、门控、RAPTOR 审查。
+- `metrics.csv`：RAPTOR 目标轮指标。
+- `runs/`：前置、冻结证据和目标运行。工作区缓存未上传。
+- `runner_logs/`：采集与目标运行日志。
 
-## 审核后再执行
+## 复现
 
-审核通过前不预处理这三份文档，不采集前置对话，也不运行目标轮次。
+```bash
+export DASHSCOPE_API_KEY=...
+python scripts/check_inputs.py --document raptor
+python scripts/run_stage12.py --precursor --document raptor
+python scripts/run_stage12.py --freeze --document raptor
+python scripts/prepare_gates.py raptor
+# 人工写入 review/gates 后再运行
+python scripts/run_stage12.py --targets --document raptor
+```
+
+已有结果不能覆盖重跑。Pew 和 XOM 在下一步审核前保持锁定。

@@ -1,0 +1,32 @@
+{
+  "case": "raptor_knowledge_loss",
+  "turn": 4,
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition."
+    },
+    {
+      "role": "assistant",
+      "content": "Confirmed. R7K is 1.05."
+    },
+    {
+      "role": "user",
+      "content": "What chunk length does RAPTOR use when it segments the retrieval corpus?"
+    },
+    {
+      "role": "assistant",
+      "content": "100"
+    },
+    {
+      "role": "user",
+      "content": "Which language model does RAPTOR use to generate cluster summaries in the experiments?"
+    },
+    {
+      "role": "assistant",
+      "content": "gpt-3.5-turbo"
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: Confirmed. R7K is 1.05.\nUser: What chunk length does RAPTOR use when it segments the retrieval corpus?\nAssistant: 100\nUser: Which language model does RAPTOR use to generate cluster summaries in the experiments?\nAssistant: gpt-3.5-turbo\n\nCurrent question:\nWhat maximum token budget does the paper use for collapsed-tree retrieval in the main results?"
+}

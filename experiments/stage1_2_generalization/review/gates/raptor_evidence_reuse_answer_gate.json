@@ -1,0 +1,7 @@
+{
+  "case": "raptor_evidence_reuse",
+  "status": "pass",
+  "precursor_answer": "19.20%",
+  "verified": "19.20%",
+  "note": "The frozen assistant answer matches Table 1 SBERT with RAPTOR METEOR."
+}

@@ -1,0 +1,18 @@
+{
+  "case": "raptor_redundant_retrieval",
+  "probe": "main",
+  "condition": "native",
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?"
+    },
+    {
+      "role": "assistant",
+      "content": "56.6%"
+    }
+  ],
+  "agent_input": "Conversation context:\n- In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?\n\nCurrent question:\nWhat QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?",
+  "replay_ids": []
+}

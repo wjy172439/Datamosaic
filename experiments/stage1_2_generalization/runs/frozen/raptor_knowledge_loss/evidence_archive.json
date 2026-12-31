@@ -1,0 +1,210 @@
+[
+  {
+    "evidence_id": "2401.18059v1.pdf::page::7::block::3::table::1",
+    "node_id": "2401.18059v1.pdf::page::7::block::3",
+    "page": 7,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Model</td><td>ROUGE</td><td>BLEU-1</td><td>BLEU-4</td><td>METEOR</td></tr><tr><td>SBERT with RAPTOR</td><td>30.87%</td><td>23.50%</td><td>6.42%</td><td>19.20%</td></tr><tr><td>SBERT without RAPTOR</td><td>29.26%</td><td>22.56%</td><td>5.95%</td><td>18.15%</td></tr><tr><td>BM25 with RAPTOR</td><td>27.93%</td><td>21.17%</td><td>5.70%</td><td>17.03%</td></tr><tr><td>BM25 without RAPTOR</td><td>23.52%</td><td>17.73%</td><td>4.65%</td><td>13.98%</td></tr><tr><td>DPR with RAPTOR</td><td>30.94%</td><td>23.51%</td><td>6.45%</td><td>19.05%</td></tr><tr><td>DPR without RAPTOR</td><td>29.56%</td><td>22.84%</td><td>6.12%</td><td>18.44%</td></tr></table>",
+      "caption": "Table 1: NarrativeQA Performance With + Without RAPTOR: Performance comparison of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR on the NarrativeQA dataset, using UnifiedQA-3B as the language model. RAPTOR outperforms baselines of each respective retrieval method.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 1: NarrativeQA Performance With + Without RAPTOR: Performance comparison of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR on the NarrativeQA dataset, using UnifiedQA-3B as the language model. RAPTOR outperforms baselines of each respective retrieval method.",
+      "bbox": [
+        259,
+        643,
+        735,
+        746
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 1,
+    "archive_index": 0
+  },
+  {
+    "evidence_id": "2401.18059v1.pdf::page::3::block::4::text::1",
+    "node_id": "2401.18059v1.pdf::page::3::block::4",
+    "page": 3,
+    "modality": "text",
+    "content": "Construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100, similar to traditional retrieval augmentation techniques. If a sentence exceeds the 100-token limit, we move the entire sentence to the next chunk, rather than cutting it mid-sentence. This preserves the contextual and semantic coherence of the text within each chunk. These texts are then embedded using SBERT, a BERT-based encoder (multi-qa-mpnet-base-cos-v1) (Reimers & Gurevych, 2019). The chunks and their corresponding SBERT embeddings form the leaf nodes of our tree structure.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "Construction of the RAPTOR tree begins with segmenting the retrieval corpus into short, contiguous texts of length 100, ",
+      "bbox": [
+        169,
+        488,
+        826,
+        587
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 2,
+    "archive_index": 1
+  },
+  {
+    "evidence_id": "2401.18059v1.pdf::page::4::block::6::text::1",
+    "node_id": "2401.18059v1.pdf::page::4::block::6",
+    "page": 4,
+    "modality": "text",
+    "content": "Model-Based Summarization After clustering the nodes using Gaussian Mixture Models, the nodes in each cluster are sent to a language model for summarization. This step allows the model to transform large chunks of text into concise, coherent summaries of the selected nodes. For our experiments, we use gpt-3.5-turbo to generate the summaries. The summarization step condenses the potentially large volume of retrieved information into a manageable size. We provide statistics on the compression due to the summarization in Appendix C and the prompt used for summarization in Appendix D.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "Model-Based Summarization After clustering the nodes using Gaussian Mixture Models, the nodes in each cluster are sent t",
+      "bbox": [
+        169,
+        553,
+        826,
+        652
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 3,
+    "archive_index": 2
+  },
+  {
+    "evidence_id": "2401.18059v1.pdf::page::6::block::2::text::1",
+    "node_id": "2401.18059v1.pdf::page::6::block::2",
+    "page": 6,
+    "modality": "text",
+    "content": "Overall, given the collapsed tree approach’s greater flexibility and its superior performance on the subset of the QASPER dataset, this is the querying approach with which we proceed. Specifically, we use the collapsed tree with 2000 maximum tokens, which approximately equates to retrieving the top-20 nodes. Using a token-based approach ensures the context does not exceed model context constraints as token counts can vary across nodes. For experiments with the UnifiedQA model, we provide 400 tokens of context, as UnifiedQA has a max context length of 512 tokens. We provide the same amount of tokens of context to RAPTOR and to the baselines.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "Overall, given the collapsed tree approach’s greater flexibility and its superior performance on the subset of the QASPE",
+      "bbox": [
+        509,
+        152,
+        826,
+        362
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 4,
+    "archive_index": 3
+  },
+  {
+    "evidence_id": "2401.18059v1.pdf::page::6::block::1::figure::2",
+    "node_id": "2401.18059v1.pdf::page::6::block::1",
+    "page": 6,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto/images/92f6765581fdcb978d9f4d00b455dce7a18ff1655e3a745d4038f71c9bdc9963.jpg",
+      "caption": "Figure 3: Comparison of querying methods. Results on 20 stories from the QASPER dataset using tree traversal with different top-k values, and collapsed tree with different context lengths. Collapsed tree with 2000 tokens produces the best results, so we use this querying strategy for our main results.",
+      "footnote": "",
+      "image_url": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto/images/92f6765581fdcb978d9f4d00b455dce7a18ff1655e3a745d4038f71c9bdc9963.jpg",
+      "title": "Figure 3: Comparison of querying methods. Results on 20 stories from the QASPER dataset using tree traversal with different top-k values, and collapsed tree with different context lengths. Collapsed tree with 2000 tokens produces the best results, so we use this querying strategy for our main results.",
+      "summary": "Figure 3: Comparison of querying methods. Results on 20 stories from the QASPER dataset using tree traversal with different top-k values, and collapsed tree with different context lengths. Collapsed tree with 2000 tokens produces the best results, so we use this querying strategy for our main results.",
+      "text": "Figure 3: Comparison of querying methods. Results on 20 stories from the QASPER dataset using tree traversal with different top-k values, and collapsed tree with different context lengths. Collapsed tree with 2000 tokens produces the best results, so we use this querying strategy for our main results.",
+      "bbox": [
+        176,
+        156,
+        478,
+        342
+      ],
+      "node_type": "figure",
+      "page": 6,
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "provenance": {
+      "node_type": "figure",
+      "title": "Figure 3: Comparison of querying methods. Results on 20 stories from the QASPER dataset using tree traversal with different top-k values, and collapsed tree with different context lengths. Collapsed tree with 2000 tokens produces the best results, so we use this querying strategy for our main results.",
+      "bbox": [
+        176,
+        156,
+        478,
+        342
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "chart",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+        "original_image_path": "images/92f6765581fdcb978d9f4d00b455dce7a18ff1655e3a745d4038f71c9bdc9963.jpg"
+      },
+      "summary": "Figure 3: Comparison of querying methods. Results on 20 stories from the QASPER dataset using tree traversal with different top-k values, and collapsed tree with different context lengths. Collapsed tree with 2000 tokens produces the best results, so we use this querying strategy for our main results.",
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto/images/92f6765581fdcb978d9f4d00b455dce7a18ff1655e3a745d4038f71c9bdc9963.jpg",
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 4,
+    "archive_index": 4
+  },
+  {
+    "evidence_id": "2401.18059v1.pdf::page::9::block::1::table::1",
+    "node_id": "2401.18059v1.pdf::page::9::block::1",
+    "page": 9,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td rowspan=\"2\">Model</td><td colspan=\"2\">Accuracy</td></tr><tr><td>Test Set</td><td>Hard Subset</td></tr><tr><td>Longformer-base (Beltagy et al., 2020)</td><td>39.5</td><td>35.3</td></tr><tr><td>DPR and DeBERTaV3-large (Pang et al., 2022)</td><td>55.4</td><td>46.1</td></tr><tr><td>CoLISA (DeBERTaV3-large) (Dong et al., 2023a)</td><td>62.3</td><td>54.7</td></tr><tr><td>RAPTOR + GPT-4</td><td>82.6</td><td>76.2</td></tr></table>",
+      "caption": "Table 7: Accuracies of the QuALITY dataset on both the overall test set and the more challenging hard subset. GPT-4 with RAPTOR sets a new state-of-the-art.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 7: Accuracies of the QuALITY dataset on both the overall test set and the more challenging hard subset. GPT-4 with RAPTOR sets a new state-of-the-art.",
+      "bbox": [
+        254,
+        323,
+        738,
+        420
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 5,
+    "archive_index": 5
+  },
+  {
+    "evidence_id": "2401.18059v1.pdf::page::9::page_figure::2",
+    "node_id": "2401.18059v1.pdf::page::9",
+    "page": 9,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page9.png",
+      "kind": "page_screenshot",
+      "page": 9,
+      "doc_id": "2401.18059v1.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 8,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page9.png",
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 5,
+    "archive_index": 6
+  }
+]

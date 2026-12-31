@@ -1,0 +1,24 @@
+{
+  "case": "raptor_knowledge_loss",
+  "turn": 3,
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition."
+    },
+    {
+      "role": "assistant",
+      "content": "Confirmed. R7K is 1.05."
+    },
+    {
+      "role": "user",
+      "content": "What chunk length does RAPTOR use when it segments the retrieval corpus?"
+    },
+    {
+      "role": "assistant",
+      "content": "100"
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: Confirmed. R7K is 1.05.\nUser: What chunk length does RAPTOR use when it segments the retrieval corpus?\nAssistant: 100\n\nCurrent question:\nWhich language model does RAPTOR use to generate cluster summaries in the experiments?"
+}

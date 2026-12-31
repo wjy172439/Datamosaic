@@ -1,0 +1,31 @@
+{
+  "supporting_evidence_ids": [
+    "2401.18059v1.pdf::page::4::block::6::text::1"
+  ],
+  "records": {
+    "2401.18059v1.pdf::page::4::block::6::text::1": {
+      "evidence_id": "2401.18059v1.pdf::page::4::block::6::text::1",
+      "node_id": "2401.18059v1.pdf::page::4::block::6",
+      "page": 4,
+      "modality": "text",
+      "content": "Model-Based Summarization After clustering the nodes using Gaussian Mixture Models, the nodes in each cluster are sent to a language model for summarization. This step allows the model to transform large chunks of text into concise, coherent summaries of the selected nodes. For our experiments, we use gpt-3.5-turbo to generate the summaries. The summarization step condenses the potentially large volume of retrieved information into a manageable size. We provide statistics on the compression due to the summarization in Appendix C and the prompt used for summarization in Appendix D.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "Model-Based Summarization After clustering the nodes using Gaussian Mixture Models, the nodes in each cluster are sent t",
+        "bbox": [
+          169,
+          553,
+          826,
+          652
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

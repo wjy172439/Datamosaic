@@ -1,0 +1,7 @@
+raptor_knowledge_loss turn 1 Confirmed. R7K is 1.05. 48133
+raptor_knowledge_loss turn 2 100 28567
+raptor_knowledge_loss turn 3 gpt-3.5-turbo 25940
+raptor_knowledge_loss turn 4 2000 30998
+raptor_knowledge_loss turn 5 82.6 33100
+raptor_redundant_retrieval turn 1 56.6% 26909
+raptor_evidence_reuse turn 1 19.20% 25441

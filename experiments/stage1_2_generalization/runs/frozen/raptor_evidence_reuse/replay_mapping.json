@@ -1,0 +1,10 @@
+[
+  {
+    "archive_index": 0,
+    "source_turn": 1,
+    "original_evidence_id": "2401.18059v1.pdf::page::7::block::3::table::1",
+    "replay_evidence_id": "2401.18059v1.pdf::page::7::block::3::table::1",
+    "fingerprint": "bc0b3a4dca140c6e7a0d3762983ba671a281e158",
+    "action": "keep"
+  }
+]

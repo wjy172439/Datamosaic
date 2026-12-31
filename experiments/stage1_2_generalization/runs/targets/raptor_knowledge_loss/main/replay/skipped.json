@@ -1,0 +1,6 @@
+{
+  "reason": "gate_blocked",
+  "gates": [
+    "raptor_knowledge_loss_contamination.json:contaminated"
+  ]
+}

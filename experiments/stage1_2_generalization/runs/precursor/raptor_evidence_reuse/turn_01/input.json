@@ -1,0 +1,7 @@
+{
+  "case": "raptor_evidence_reuse",
+  "turn": 1,
+  "seed": 7,
+  "history_passed": [],
+  "agent_input": "In Table 1, what NarrativeQA METEOR score does SBERT with RAPTOR achieve?"
+}

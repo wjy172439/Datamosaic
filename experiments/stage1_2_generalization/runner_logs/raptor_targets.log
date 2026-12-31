@@ -1,0 +1,13 @@
+blocked raptor_knowledge_loss main native ['raptor_knowledge_loss_contamination.json:contaminated']
+blocked raptor_knowledge_loss main full_history ['raptor_knowledge_loss_contamination.json:contaminated']
+blocked raptor_knowledge_loss main replay ['raptor_knowledge_loss_contamination.json:contaminated']
+blocked raptor_knowledge_loss main native_short ['raptor_knowledge_loss_contamination.json:contaminated']
+raptor_redundant_retrieval main native 56.6% 27826
+raptor_redundant_retrieval main full_history 56.6% 37063
+raptor_redundant_retrieval main replay 56.6% 9374
+raptor_evidence_reuse sufficient native 1.05 38310
+raptor_evidence_reuse sufficient full_history 1.05 38638
+raptor_evidence_reuse sufficient replay 1.05 31186
+raptor_evidence_reuse insufficient native 100 tokens 25192
+raptor_evidence_reuse insufficient full_history 100 tokens 26442
+raptor_evidence_reuse insufficient replay 100 tokens 28793

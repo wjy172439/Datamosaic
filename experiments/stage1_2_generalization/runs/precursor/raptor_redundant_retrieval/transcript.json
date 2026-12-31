@@ -1,0 +1,12 @@
+[
+  {
+    "turn": 1,
+    "role": "user",
+    "content": "In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?"
+  },
+  {
+    "turn": 1,
+    "role": "assistant",
+    "content": "56.6%"
+  }
+]

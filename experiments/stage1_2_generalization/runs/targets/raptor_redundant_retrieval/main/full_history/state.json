@@ -1,0 +1,649 @@
+{
+  "question": "Conversation context:\nUser: In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?\nAssistant: 56.6%\n\nCurrent question:\nWhat QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?",
+  "document_ids": [
+    "2401.18059v1.pdf"
+  ],
+  "current_plan": [],
+  "history": [
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The current question asks for the QuALITY accuracy reported in the previous answer for SBERT with RAPTOR in Table 2. The previous answer already stated 56.6%. However, since the available actions only include 'navigate', I need to locate Table 2 in the document to gather the underlying evidence as required by the system's evidence gathering process. I will navigate the first 10 pages to find Table 2.",
+        "args": {
+          "query": "Table 2 QuALITY accuracy SBERT RAPTOR",
+          "pages": "1-10"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 1-10 and found 1 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "Table 2 QuALITY accuracy SBERT RAPTOR",
+          "modal": "image",
+          "target_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "page_set": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "candidate_pages": [
+            {
+              "page": 8,
+              "confidence": 1.0
+            }
+          ],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          ],
+          "reason": "Page 8 contains Table 2, which lists the QuALITY accuracy for SBERT with RAPTOR as 56.6%, directly answering the query.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [
+              {
+                "page": 8,
+                "confidence": 1.0
+              }
+            ],
+            "reason": "Page 8 contains Table 2, which lists the QuALITY accuracy for SBERT with RAPTOR as 56.6%, directly answering the query.",
+            "need_more_pages": false
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "extract",
+        "agent_role": "extract",
+        "intent": "The candidate page 8 was identified as containing Table 2. I will extract the content from page 8 to get the exact evidence for the QuALITY accuracy of SBERT with RAPTOR.",
+        "args": {
+          "candidate_pages": [
+            {
+              "page": 8
+            }
+          ],
+          "instruction": "Extract Table 2 and any text mentioning the QuALITY accuracy for SBERT with RAPTOR.",
+          "tool_name": "extract"
+        }
+      },
+      "observation": {
+        "action_type": "extract",
+        "success": true,
+        "message": "Extracted targeted evidence from 1 page(s).",
+        "payload": {
+          "mode": "page_pipeline",
+          "pages": [
+            8
+          ],
+          "evidence_ids": [
+            "2401.18059v1.pdf::page::8::text::1",
+            "2401.18059v1.pdf::page::8::block::8::text::2",
+            "2401.18059v1.pdf::page::8::block::0::table::3",
+            "2401.18059v1.pdf::page::8::page_figure::4"
+          ],
+          "figure_refs": [
+            {
+              "figure_ref": "page_figure_8",
+              "page": 8,
+              "node_id": "2401.18059v1.pdf::page::8",
+              "evidence_id": "2401.18059v1.pdf::page::8::page_figure::4",
+              "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png",
+              "bbox": null,
+              "caption": "Full page screenshot fallback",
+              "caption_preview": "Full page screenshot fallback",
+              "footnote": "",
+              "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png\", \"kind\": \"page_screenshot\", \"page\": 8, \"doc_id\": \"2401.18059v1.pdf\", \"note\": \"Full page s",
+              "modality": "image",
+              "source": "page_screenshot"
+            }
+          ],
+          "selected_candidate_ids": [
+            "page8::text::8",
+            "page8::text::8",
+            "page8::table::0",
+            "page8::screenshot"
+          ],
+          "candidate_selection_decisions": [
+            {
+              "page": 8,
+              "selected_candidate_ids": [
+                "page8::text::8",
+                "page8::text::8",
+                "page8::table::0",
+                "page8::screenshot"
+              ],
+              "reason": "Candidate 11 is Table 2 which contains the requested data, and Candidate 1 is the text node explicitly mentioning the QuALITY accuracy for SBERT with RAPTOR (56.6%). The screenshot is included for visual context."
+            }
+          ],
+          "operations": [
+            {
+              "tool": "extract_text",
+              "page": 8,
+              "candidate_id": "page8::text::8",
+              "node_id": "2401.18059v1.pdf::page::8",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::text::1"
+            },
+            {
+              "tool": "extract_text",
+              "page": 8,
+              "candidate_id": "page8::text::8",
+              "node_id": "2401.18059v1.pdf::page::8::block::8",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::block::8::text::2"
+            },
+            {
+              "tool": "extract_table",
+              "page": 8,
+              "candidate_id": "page8::table::0",
+              "node_id": "2401.18059v1.pdf::page::8::block::0",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::3"
+            },
+            {
+              "tool": "page_screenshot",
+              "page": 8,
+              "candidate_id": "page8::screenshot",
+              "node_id": "2401.18059v1.pdf::page::8",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::page_figure::4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "answer",
+        "agent_role": "answer",
+        "intent": "The current question simply asks what value the previous answer reported. The conversation context clearly shows the previous answer was '56.6%'. I have all the necessary information from the context and previous steps to answer this directly without further navigation or extraction.",
+        "args": {
+          "instruction": "The question asks what QuALITY accuracy the previous answer reported for SBERT with RAPTOR in Table 2. Based on the conversation context, the previous answer reported 56.6%. Provide this exact value as the final answer."
+        }
+      },
+      "observation": {
+        "action_type": "answer",
+        "success": true,
+        "message": "Candidate answer drafted and queued for self-verification. Answer preview: 56.6%",
+        "payload": {
+          "candidate_answer": {
+            "answer": "56.6%",
+            "rationale": "Based on the conversation context, the previous answer reported a QuALITY accuracy of 56.6% for SBERT with RAPTOR in Table 2. This is also confirmed by the evidence from Table 2, which lists 'SBERT with RAPTOR' with an 'Accuracy (QuALITY)' of 56.6%.",
+            "supporting_evidence_ids": [
+              "2401.18059v1.pdf::page::8::text::1",
+              "2401.18059v1.pdf::page::8::block::8::text::2",
+              "2401.18059v1.pdf::page::8::block::0::table::3",
+              "2401.18059v1.pdf::page::8::page_figure::4"
+            ],
+            "confidence": 1.0
+          },
+          "question": "Conversation context:\nUser: In Table 2, what QuALITY accuracy does SBERT with RAPTOR achieve?\nAssistant: 56.6%\n\nCurrent question:\nWhat QuALITY accuracy did the previous answer report for SBERT with RAPTOR in Table 2?",
+          "supporting_evidence_count": 4,
+          "supporting_evidence_ids": [
+            "2401.18059v1.pdf::page::8::text::1",
+            "2401.18059v1.pdf::page::8::block::8::text::2",
+            "2401.18059v1.pdf::page::8::block::0::table::3",
+            "2401.18059v1.pdf::page::8::page_figure::4"
+          ],
+          "answer_summary": {
+            "answer_preview": "56.6%",
+            "confidence": 1.0,
+            "has_execute_result": false,
+            "generation_source": "answer_generation"
+          },
+          "next_task": {
+            "action_type": "analyze",
+            "reason": "Check whether the drafted answer is fully supported by the collected evidence."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "analyze",
+        "agent_role": "analyze",
+        "intent": "The previous steps have successfully navigated to the relevant page (page 8), extracted the necessary evidence (Table 2 showing SBERT with RAPTOR accuracy as 56.6%), and drafted the answer. According to the strict action dependencies, I must run `analyze` to verify the candidate answer before it can be finalized.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "analyze",
+        "success": true,
+        "message": "The candidate answer '56.6%' is fully supported by the provided evidence from Table 2, which explicitly lists the QuALITY accuracy for 'SBERT with RAPTOR' as 56.6%. The answer perfectly aligns with the question and the conversation context.",
+        "payload": {
+          "task": "self_verification",
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The candidate answer '56.6%' is fully supported by the provided evidence from Table 2, which explicitly lists the QuALITY accuracy for 'SBERT with RAPTOR' as 56.6%. The answer perfectly aligns with the question and the conversation context."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "finish",
+        "agent_role": "finish",
+        "intent": "Automatically finishing after the run reached a terminal state.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "finish",
+        "success": true,
+        "message": "Finish executed after answer and verification were available.",
+        "payload": {
+          "reason": "Automatically finishing after the run reached a terminal state.",
+          "candidate_answer": {
+            "answer": "56.6%",
+            "rationale": "Based on the conversation context, the previous answer reported a QuALITY accuracy of 56.6% for SBERT with RAPTOR in Table 2. This is also confirmed by the evidence from Table 2, which lists 'SBERT with RAPTOR' with an 'Accuracy (QuALITY)' of 56.6%.",
+            "supporting_evidence_ids": [
+              "2401.18059v1.pdf::page::8::text::1",
+              "2401.18059v1.pdf::page::8::block::8::text::2",
+              "2401.18059v1.pdf::page::8::block::0::table::3",
+              "2401.18059v1.pdf::page::8::page_figure::4"
+            ],
+            "confidence": 1.0
+          },
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The candidate answer '56.6%' is fully supported by the provided evidence from Table 2, which explicitly lists the QuALITY accuracy for 'SBERT with RAPTOR' as 56.6%. The answer perfectly aligns with the question and the conversation context."
+          },
+          "done": true
+        }
+      }
+    }
+  ],
+  "evidence_store": {
+    "2401.18059v1.pdf::page::8::text::1": {
+      "evidence_id": "2401.18059v1.pdf::page::8::text::1",
+      "node_id": "2401.18059v1.pdf::page::8",
+      "page": 8,
+      "modality": "mixed",
+      "content": "Model Accuracy (QuALITY) Answer F1 (QASPER) SBERT with RAPTOR 56.6% 36.70% SBERT without RAPTOR 54.9% 36.23% BM25 with RAPTOR 52.1% 27.00% BM25 without RAPTOR 49.9% 26.47% DPR with RAPTOR 54.7% 32.23% DPR without RAPTOR 53.1% 31.70% Retriever GPT-3 F-1 Match GPT-4 F-1 Match UnifiedQA F-1 Match Title + Abstract 25.2 22.2 17.5 BM25 46.6 50.2 26.4 DPR 51.3 53.0 32.1 RAPTOR 53.1 55.7 36.6 Comparison to State-of-the-art Systems Building upon our controlled comparisons, we examine RAPTOR’s performance relative to other state-of-the-art models. As shown in Table 5, RAPTOR with GPT-4 sets a new benchmark on QASPER, with a 55.7% F-1 score, surpassing the CoLT5 XL’s score of 53.9%. In the QuALITY dataset, as shown in Table 7, RAPTOR paired with GPT-4 sets a new stateof-the-art with an accuracy of 82.6%, surpassing the previous best result of 62.3%. In particular, it outperforms CoLISA by 21.5% on QuALITY-HARD, which represents questions that humans took unusually long to correctly answer, requiring rereading parts of the text, difficult reasoning, or both. For the NarrativeQA dataset, as represented in Table 6, RAPTOR paired with UnifiedQA sets Table 4: Comparison of accuracies on the QuAL-ITY dev dataset for two different language models (GPT-3, UnifiedQA 3B) using various retrieval methods. RAPTOR outperforms the baselines of BM25 and DPR by at least 2.0% in accuracy. Model GPT-3 Acc. UnifiedQA Acc. BM25 57.3 49.9 DPR 60.4 53.9 RAPTOR 62.4 56.6 Model F-1 Match LongT5 XL (Guo et al., 2022) 53.1 CoLT5 XL (Ainslie et al., 2023) 53.9 $\\mathbf { R A P T O R } + \\mathbf { G P T } \\mathbf { - } 4$ 55.7 a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UnifiedQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance. 4.1 CONTRIBUTION OF THE TREE STRUCTURE We examine the contribution of each layer of nodes to RAPTOR’s retrieval capabilities. We hypothesized that upper nodes play a crucial role in handling thematic or multi-hop queries requiring a broader understanding of the text. Published as a conference paper at ICLR 2024 8",
+      "provenance": {
+        "node_type": "document",
+        "title": "Page 8",
+        "bbox": null,
+        "metadata": {
+          "source": "mineru",
+          "page_markdown": "",
+          "mineru_page_index": 7,
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+          "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::block::8::text::2": {
+      "evidence_id": "2401.18059v1.pdf::page::8::block::8::text::2",
+      "node_id": "2401.18059v1.pdf::page::8::block::8",
+      "page": 8,
+      "modality": "text",
+      "content": "a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UnifiedQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also ",
+        "bbox": [
+          169,
+          767,
+          826,
+          839
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::block::0::table::3": {
+      "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::3",
+      "node_id": "2401.18059v1.pdf::page::8::block::0",
+      "page": 8,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td>Model</td><td>Accuracy (QuALITY)</td><td>Answer F1 (QASPER)</td></tr><tr><td>SBERT with RAPTOR</td><td>56.6%</td><td>36.70%</td></tr><tr><td>SBERT without RAPTOR</td><td>54.9%</td><td>36.23%</td></tr><tr><td>BM25 with RAPTOR</td><td>52.1%</td><td>27.00%</td></tr><tr><td>BM25 without RAPTOR</td><td>49.9%</td><td>26.47%</td></tr><tr><td>DPR with RAPTOR</td><td>54.7%</td><td>32.23%</td></tr><tr><td>DPR without RAPTOR</td><td>53.1%</td><td>31.70%</td></tr></table>",
+        "caption": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+        "bbox": [
+          250,
+          169,
+          745,
+          272
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::page_figure::4": {
+      "evidence_id": "2401.18059v1.pdf::page::8::page_figure::4",
+      "node_id": "2401.18059v1.pdf::page::8",
+      "page": 8,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png",
+        "kind": "page_screenshot",
+        "page": 8,
+        "doc_id": "2401.18059v1.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 7,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png",
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    }
+  },
+  "evidence_state": "finish",
+  "candidate_answer": {
+    "answer": "56.6%",
+    "rationale": "Based on the conversation context, the previous answer reported a QuALITY accuracy of 56.6% for SBERT with RAPTOR in Table 2. This is also confirmed by the evidence from Table 2, which lists 'SBERT with RAPTOR' with an 'Accuracy (QuALITY)' of 56.6%.",
+    "supporting_evidence_ids": [
+      "2401.18059v1.pdf::page::8::text::1",
+      "2401.18059v1.pdf::page::8::block::8::text::2",
+      "2401.18059v1.pdf::page::8::block::0::table::3",
+      "2401.18059v1.pdf::page::8::page_figure::4"
+    ],
+    "confidence": 1.0
+  },
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '56.6%' is fully supported by the provided evidence from Table 2, which explicitly lists the QuALITY accuracy for 'SBERT with RAPTOR' as 56.6%. The answer perfectly aligns with the question and the conversation context."
+  },
+  "budget": {
+    "max_steps": 32,
+    "step_used": 5,
+    "max_search_calls": null,
+    "search_used": 1,
+    "max_extract_calls": null,
+    "extract_used": 1,
+    "max_compute_calls": null,
+    "compute_used": 0,
+    "image_type": "jpeg",
+    "disabled_tools": []
+  },
+  "done": true,
+  "metadata": {
+    "environment_overview": {
+      "documents": [
+        {
+          "doc_id": "2401.18059v1.pdf",
+          "node_count": 237,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "node_types": [
+            "document",
+            "figure",
+            "paragraph",
+            "section",
+            "table"
+          ]
+        }
+      ]
+    },
+    "navigation": {
+      "query": "Table 2 QuALITY accuracy SBERT RAPTOR",
+      "candidate_pages": [
+        {
+          "page": 8,
+          "confidence": 1.0,
+          "doc_id": "2401.18059v1.pdf"
+        }
+      ],
+      "verified_pages": [
+        {
+          "doc_id": "2401.18059v1.pdf",
+          "page": 8,
+          "evidence_id": "2401.18059v1.pdf::page::8::text::1",
+          "reason": "Supporting evidence accepted by self-verification."
+        }
+      ],
+      "pending_page_sets": [
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      ],
+      "visited_page_sets": [
+        "1-10"
+      ],
+      "page_visit_counts": {
+        "2401.18059v1.pdf::1": 1,
+        "2401.18059v1.pdf::2": 1,
+        "2401.18059v1.pdf::3": 1,
+        "2401.18059v1.pdf::4": 1,
+        "2401.18059v1.pdf::5": 1,
+        "2401.18059v1.pdf::6": 1,
+        "2401.18059v1.pdf::7": 1,
+        "2401.18059v1.pdf::8": 1,
+        "2401.18059v1.pdf::9": 1,
+        "2401.18059v1.pdf::10": 1
+      },
+      "last_refresh_checklist": {
+        "requested": false,
+        "approved": false,
+        "refresh_reason": null,
+        "checklist": {
+          "verification_conflict": false,
+          "missing_critical_evidence": false,
+          "ocr_or_parsing_failure": false,
+          "wrong_target_binding": false,
+          "new_constraint_added": false,
+          "tooling_reconfiguration": false
+        },
+        "message": "force_refresh not requested."
+      },
+      "last_reason": "Page 8 contains Table 2, which lists the QuALITY accuracy for SBERT with RAPTOR as 56.6%, directly answering the query.",
+      "last_page_set": "1-10",
+      "need_more_pages": true
+    },
+    "candidate_pages": [
+      {
+        "page": 8,
+        "confidence": 1.0,
+        "doc_id": "2401.18059v1.pdf"
+      }
+    ],
+    "extracted_page_keys": [
+      "2401.18059v1.pdf::8"
+    ],
+    "understood_evidence_ids": [],
+    "last_extract_observation": {
+      "mode": "page_pipeline",
+      "pages": [
+        8
+      ],
+      "evidence_ids": [
+        "2401.18059v1.pdf::page::8::text::1",
+        "2401.18059v1.pdf::page::8::block::8::text::2",
+        "2401.18059v1.pdf::page::8::block::0::table::3",
+        "2401.18059v1.pdf::page::8::page_figure::4"
+      ],
+      "figure_refs": [
+        {
+          "figure_ref": "page_figure_8",
+          "page": 8,
+          "node_id": "2401.18059v1.pdf::page::8",
+          "evidence_id": "2401.18059v1.pdf::page::8::page_figure::4",
+          "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png",
+          "bbox": null,
+          "caption": "Full page screenshot fallback",
+          "caption_preview": "Full page screenshot fallback",
+          "footnote": "",
+          "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png\", \"kind\": \"page_screenshot\", \"page\": 8, \"doc_id\": \"2401.18059v1.pdf\", \"note\": \"Full page s",
+          "modality": "image",
+          "source": "page_screenshot"
+        }
+      ],
+      "selected_candidate_ids": [
+        "page8::text::8",
+        "page8::text::8",
+        "page8::table::0",
+        "page8::screenshot"
+      ],
+      "candidate_selection_decisions": [
+        {
+          "page": 8,
+          "selected_candidate_ids": [
+            "page8::text::8",
+            "page8::text::8",
+            "page8::table::0",
+            "page8::screenshot"
+          ],
+          "reason": "Candidate 11 is Table 2 which contains the requested data, and Candidate 1 is the text node explicitly mentioning the QuALITY accuracy for SBERT with RAPTOR (56.6%). The screenshot is included for visual context."
+        }
+      ],
+      "operations": [
+        {
+          "tool": "extract_text",
+          "page": 8,
+          "candidate_id": "page8::text::8",
+          "node_id": "2401.18059v1.pdf::page::8",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::text::1"
+        },
+        {
+          "tool": "extract_text",
+          "page": 8,
+          "candidate_id": "page8::text::8",
+          "node_id": "2401.18059v1.pdf::page::8::block::8",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::block::8::text::2"
+        },
+        {
+          "tool": "extract_table",
+          "page": 8,
+          "candidate_id": "page8::table::0",
+          "node_id": "2401.18059v1.pdf::page::8::block::0",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::3"
+        },
+        {
+          "tool": "page_screenshot",
+          "page": 8,
+          "candidate_id": "page8::screenshot",
+          "node_id": "2401.18059v1.pdf::page::8",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::page_figure::4"
+        }
+      ]
+    },
+    "latest_candidate_answer": {
+      "answer": "56.6%",
+      "rationale": "Based on the conversation context, the previous answer reported a QuALITY accuracy of 56.6% for SBERT with RAPTOR in Table 2. This is also confirmed by the evidence from Table 2, which lists 'SBERT with RAPTOR' with an 'Accuracy (QuALITY)' of 56.6%.",
+      "supporting_evidence_ids": [
+        "2401.18059v1.pdf::page::8::text::1",
+        "2401.18059v1.pdf::page::8::block::8::text::2",
+        "2401.18059v1.pdf::page::8::block::0::table::3",
+        "2401.18059v1.pdf::page::8::page_figure::4"
+      ],
+      "confidence": 1.0
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "case": "raptor_knowledge_loss",
+  "turn": 4,
+  "question": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: Confirmed. R7K is 1.05.\nUser: What chunk length does RAPTOR use when it segments the retrieval corpus?\nAssistant: 100\nUser: Which language model does RAPTOR use to generate cluster summaries in the experiments?\nAssistant: gpt-3.5-turbo\n\nCurrent question:\nWhat maximum token budget does the paper use for collapsed-tree retrieval in the main results?",
+  "predicted_answer": "2000",
+  "ground_truth_answer": null,
+  "rationale": "The evidence states that the collapsed tree with 2000 maximum tokens produces the best results, so this querying strategy (2000 maximum tokens) is used for the main results.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '2000' is fully supported by the provided evidence on page 6, which explicitly states that the collapsed tree with 2000 maximum tokens is used for the main results."
+  },
+  "steps_used": 5,
+  "evidence_count": 2,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 68.773,
+  "tokens": {
+    "prompt_tokens": 26601,
+    "completion_tokens": 4397,
+    "total_tokens": 30998,
+    "reasoning_tokens": 3551,
+    "cached_tokens": 576,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

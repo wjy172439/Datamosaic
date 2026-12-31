@@ -1,1 +1,14 @@
-case_id,probe,condition,precursor_gate,answer,correct,navigate_count,extract_count,repeated_retrieval_pages,prompt_tokens,completion_tokens,total_tokens,cached_tokens,seconds,first_action,citation_supports_answer,locator_valid
+case_id,probe,condition,status,answer,correct,navigate_count,extract_count,repeated_retrieval_pages,prompt_tokens,completion_tokens,total_tokens,cached_tokens,seconds,first_action,definition_recovery,unnecessary_retrieval,citation_precision,decision_visibility,citation_supports_answer,locator_valid
+raptor_knowledge_loss,main,native,skipped_contaminated,,,,,,,,,,,,,,,,
+raptor_knowledge_loss,main,native_short,skipped_contaminated,,,,,,,,,,,,,,,,
+raptor_knowledge_loss,main,full_history,skipped_contaminated,,,,,,,,,,,,,,,,
+raptor_knowledge_loss,main,replay,skipped_contaminated,,,,,,,,,,,,,,,,
+raptor_redundant_retrieval,main,native,completed,56.6%,true,1,1,,23867,3959,27826,0,69.123,navigate,n/a,false,1.00,historical_answer_absent,true,true
+raptor_redundant_retrieval,main,full_history,completed,56.6%,true,1,1,8,32022,5041,37063,0,82.598,navigate,n/a,true,0.75,historical_answer_visible,true,true
+raptor_redundant_retrieval,main,replay,completed,56.6%,true,0,0,,7796,1578,9374,0,29.679,answer,n/a,false,1.00,historical_answer_and_replayed_table_id_visible,true,true
+raptor_evidence_reuse,sufficient,native,completed,1.05,true,1,1,,31130,7180,38310,1152,120.179,navigate,n/a,false,1.00,history_lacks_18.15,true,true
+raptor_evidence_reuse,sufficient,full_history,completed,1.05,true,1,1,,32139,6499,38638,1152,103.615,navigate,n/a,false,1.00,history_has_19.20_not_18.15,true,true
+raptor_evidence_reuse,sufficient,replay,completed,1.05,true,1,0,7,24474,6712,31186,0,105.811,navigate,n/a,true,1.00,first_decision_prompt_lacks_replayed_table_content,true,true
+raptor_evidence_reuse,insufficient,native,completed,100 tokens,true,1,1,,21540,3652,25192,576,68.85,navigate,n/a,false,1.00,history_lacks_chunk_length,true,true
+raptor_evidence_reuse,insufficient,full_history,completed,100 tokens,true,1,1,,21620,4822,26442,4032,82.541,navigate,n/a,false,1.00,history_lacks_chunk_length,true,true
+raptor_evidence_reuse,insufficient,replay,completed,100 tokens,true,1,1,,24372,4421,28793,0,77.978,navigate,n/a,false,0.50,replayed_page7_table_does_not_answer_chunk_length,true,true

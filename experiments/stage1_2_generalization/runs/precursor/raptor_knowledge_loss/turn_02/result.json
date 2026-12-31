@@ -1,0 +1,36 @@
+{
+  "case": "raptor_knowledge_loss",
+  "turn": 2,
+  "question": "Conversation context:\nUser: For the rest of this conversation, define R7K as the Table 1 NarrativeQA METEOR of SBERT with RAPTOR minus the Table 1 NarrativeQA METEOR of SBERT without RAPTOR, expressed in percentage points and rounded to two decimal places. Confirm this definition.\nAssistant: Confirmed. R7K is 1.05.\n\nCurrent question:\nWhat chunk length does RAPTOR use when it segments the retrieval corpus?",
+  "predicted_answer": "100",
+  "ground_truth_answer": null,
+  "rationale": "The provided evidence explicitly states that the RAPTOR tree construction begins by segmenting the retrieval corpus into short, contiguous texts of length 100, which corresponds to a 100-token limit.",
+  "confidence": 0.99,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '100' is directly and explicitly supported by the provided evidence, which states that RAPTOR segments the retrieval corpus into texts of length 100 (with a 100-token limit). The answer perfectly aligns with the question."
+  },
+  "steps_used": 5,
+  "evidence_count": 1,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 110.112,
+  "tokens": {
+    "prompt_tokens": 22046,
+    "completion_tokens": 6521,
+    "total_tokens": 28567,
+    "reasoning_tokens": 5650,
+    "cached_tokens": 0,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}
