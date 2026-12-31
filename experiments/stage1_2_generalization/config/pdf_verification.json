@@ -1,0 +1,59 @@
+{
+  "verified_on": "2026-12-31",
+  "page_index": "1-indexed PDF page numbers, matching the page numbers used by DocPilot navigation",
+  "documents": {
+    "raptor": {
+      "file": "DataMosaic/examples/analyze/MMLongBench-Doc/2401.18059v1/2401.18059v1.pdf",
+      "qa_file": "DataMosaic/examples/analyze/MMLongBench-Doc/2401.18059v1/qa.jsonl",
+      "pdf_pages": 23,
+      "printed_page_equals_pdf_page": true,
+      "facts": [
+        {"id": "raptor_fig1_multi_cluster_colors", "pdf_pages": [2], "verified": ["green", "yellow"], "note": "Figure 1 clustering panel: node 3 (green) appears in the left and right clusters; node 5 (yellow) appears in the left and middle clusters. Pink, purple, and blue each appear in one cluster."},
+        {"id": "raptor_fig1_all_clusters", "pdf_pages": [2], "verified": [], "note": "No color appears in all three clusters."},
+        {"id": "raptor_chunk_length", "pdf_pages": [3], "verified": "100 tokens"},
+        {"id": "raptor_embedding_model", "pdf_pages": [3], "verified": "SBERT multi-qa-mpnet-base-cos-v1"},
+        {"id": "raptor_clustering", "pdf_pages": [3, 4], "verified": ["Gaussian Mixture Models", "high dimensionality of vector embeddings"]},
+        {"id": "raptor_summarizer", "pdf_pages": [4], "verified": "gpt-3.5-turbo"},
+        {"id": "raptor_hallucination_rate", "pdf_pages": [4], "verified": "about 4%"},
+        {"id": "raptor_traversal_step5", "pdf_pages": [5, 18], "verified": "Slayer ← sorted(top k)[:k].nodes", "note": "Page 5 step 5 says continue recursively for d layers. The matching appendix line is on page 18."},
+        {"id": "raptor_fig3_axes", "pdf_pages": [6], "verified": ["Context Length", "F1"]},
+        {"id": "raptor_collapsed_budget", "pdf_pages": [6], "verified": "2000 maximum tokens, approximately top-20 nodes"},
+        {"id": "raptor_fig4_both_questions", "pdf_pages": [7], "verified": [11, 16, 19, 25], "qa_jsonl": [16, 19, 25], "note": "Orange border means RAPTOR retrieved the node for Question 1; pink border means Question 2. Nodes 11, 16, 19, and 25 have both borders. qa.jsonl omits node 11."},
+        {"id": "raptor_table1_sbert_meteor", "pdf_pages": [7], "verified": {"with_raptor": "19.20%", "without_raptor": "18.15%", "difference_pp": "1.05"}},
+        {"id": "raptor_table2_sbert_quality", "pdf_pages": [8], "verified": "56.6%"},
+        {"id": "raptor_table7_gpt4_quality", "pdf_pages": [9], "verified": "82.6%"},
+        {"id": "raptor_algorithm_lines", "pdf_pages": [18, 19], "verified": "Collapsed Tree Algorithm", "note": "Algorithm 1 has 13 lines including function and end function. Algorithm 2 has 17 lines including function, the flatten comment line, and end function."}
+      ]
+    },
+    "pew": {
+      "file": "DataMosaic/examples/analyze/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "qa_file": "DataMosaic/examples/analyze/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/qa.jsonl",
+      "pdf_pages": 32,
+      "printed_page_note": "PDF page 1 is the cover. Printed page number = PDF page - 1 from PDF page 2 onward. qa.jsonl evidence_pages match PDF pages.",
+      "facts": [
+        {"id": "pew_ancestry_chart", "pdf_pages": [5], "printed_page": 4, "verified": {"hispanic": {"foreign_born": 97, "second": 92, "third": 77, "fourth_or_higher": 50}, "non_hispanic": {"foreign_born": 3, "second": 8, "third": 23, "fourth_or_higher": 50}, "smallest_bar": 3, "non_hispanic_average": 21}, "note": "qa.jsonl calls the Non-Hispanic bars orange. The chart legend labels them Non-Hispanic; the bars are gold/yellow."},
+        {"id": "pew_generation_mix", "pdf_pages": [9], "printed_page": 8, "verified": {"foreign_born": 38, "second": 34, "third_or_higher": 28}, "note": "Third or higher generation bars are gray."},
+        {"id": "pew_foreign_born_origin_label", "pdf_pages": [10], "printed_page": 9, "verified": "65%"},
+        {"id": "pew_friends", "pdf_pages": [21], "printed_page": 20, "verified": {"foreign_born_all_or_most": 77, "second": 55, "third_or_higher": 37, "average_percent": "56.33"}, "qa_jsonl": "56.34%", "note": "Published chart values are 77, 55, and 37. Their mean is 56.333...%, which rounds to 56.33% at two decimals. qa.jsonl lists 56.34%."},
+        {"id": "pew_sample_sizes", "pdf_pages": [26], "printed_page": 25, "verified": {"total": 1500, "us_born_incl_pr": 705, "foreign_born_excl_pr": 795, "second": 369, "third_or_higher": 247, "largest_group": "Foreign born (excl. PR)"}}
+      ]
+    },
+    "xom": {
+      "file": "DataMosaic/examples/analyze/DocBench/60/NYSE_XOM_2020.pdf",
+      "qa_file": "DataMosaic/examples/analyze/DocBench/60/60_qa.jsonl",
+      "pdf_pages": 148,
+      "facts": [
+        {"id": "xom_liquids", "pdf_pages": [29], "printed_page": 9, "verified": {"2018": 2266, "2019": 2386, "2020": 2349, "unit": "thousands of barrels daily", "increase_2018_to_2020": 83}},
+        {"id": "xom_bitumen_cost", "pdf_pages": [30], "printed_page": 10, "verified": {"2019": 24.18, "2020": 19.22, "unit": "dollars per barrel", "changed": true}},
+        {"id": "xom_wells_drilling", "pdf_pages": [34], "printed_page": 14, "verified": {"year_end_2020_us_consolidated_net": 741, "year_end_2019_us_consolidated_net": 704}, "note": "741 is Year-End 2020 Net Wells Drilling for United States consolidated subsidiaries. It is not the 2020 net productive development wells drilled figure, which is 412 on PDF page 33."},
+        {"id": "xom_nusus_pension_return", "pdf_pages": [116], "printed_page": 96, "verified": {"non_us_pension_2020": 4.10, "non_us_pension_2019": 4.10, "other_postretirement_2020": 4.60, "other_postretirement_2019": 4.60}, "qa_jsonl_evidence": "4.60 (2019) and 4.60 (2020)", "note": "The yes/no answer in qa.jsonl, that the non-U.S. pension rate did not rise, is still true because 4.10 equals 4.10. The evidence sentence attaches the Other Postretirement Benefits rate 4.60 to non-U.S. Pension Benefits."},
+        {"id": "xom_stock_symbol", "pdf_pages": [147], "verified": "XOM"}
+      ]
+    }
+  },
+  "qa_items_checked": {
+    "raptor": ["q69 discrepant: verified both-question nodes are [11, 16, 19, 25]", "q70 confirmed", "q71 confirmed", "q72 confirmed", "q73 confirmed", "q74 confirmed", "q75 confirmed"],
+    "pew": ["q496 confirmed, smallest bar 3", "q497 confirmed, average 21; bars are Non-Hispanic gold/yellow", "q498 confirmed", "q499 confirmed 65%", "q500 confirmed Gray", "q501 discrepant: published integers average to 56.33%, qa.jsonl says 56.34%"],
+    "xom": ["pension question: answer No is true, cited 4.60 is the other-postretirement rate; non-U.S. pension rate is 4.10", "bitumen confirmed 24.18 to 19.22", "stock symbol confirmed XOM", "liquids increase confirmed 83", "741 confirmed as year-end net wells drilling, with the qa wording 'wells drilled' noted"]
+  }
+}

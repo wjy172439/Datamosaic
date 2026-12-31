@@ -1,0 +1,70 @@
+{
+  "experiment": "stage1_2_generalization",
+  "status": "preregistered_awaiting_review",
+  "registered_on": "2026-12-31",
+  "batch_run": false,
+  "docpilot_commit": "b8eb724",
+  "modify_docpilot_source": false,
+  "model": "qwen3.7-plus",
+  "baseline_config": "config/baseline.yaml",
+  "seed": 7,
+  "temperature": 1.0,
+  "documents": ["raptor", "pew", "xom"],
+  "cases": [
+    "raptor_knowledge_loss",
+    "raptor_redundant_retrieval",
+    "raptor_evidence_reuse",
+    "pew_knowledge_loss",
+    "pew_redundant_retrieval",
+    "pew_evidence_reuse",
+    "xom_knowledge_loss",
+    "xom_redundant_retrieval",
+    "xom_evidence_reuse"
+  ],
+  "conditions": {
+    "native": "Original conversation_to_question input. Empty evidence store at the start of the target turn.",
+    "full_history": "All frozen user messages and assistant answers, formatted as User:/Assistant: lines, then the current question. Empty evidence store at the start of the target turn.",
+    "replay": "Same textual input as full_history. Before the first think, inject the frozen precursor evidence records through the original state.add_evidence path."
+  },
+  "execution_after_approval": {
+    "preprocess": "Run the same MinerU pipeline used in earlier stages for the three PDFs. Do not change DocPilot.",
+    "precursor": "Collect each case once under Full History DocPilot, seed 7. Each precursor turn starts with a new agent and an empty evidence store.",
+    "freeze": "Write the real precursor transcript and evidence records before any target condition runs.",
+    "targets": "Run Native, Full History, and Full History plus Historical Evidence Replay on the same frozen history.",
+    "planned_precursor_turns": 21,
+    "planned_target_runs": 36,
+    "target_run_count_note": "Three knowledge-loss cases and three redundant-retrieval cases contribute 18 target runs. Three evidence-reuse cases each have a sufficient probe and an insufficient probe, contributing 18 further target runs."
+  },
+  "primary_outcomes": [
+    "target answer correctness against the verified PDF fact",
+    "navigate count and extract count on the target run",
+    "repeated retrieval pages: pages navigated or extracted on the target run that already appear in the frozen historical evidence",
+    "prompt tokens, completion tokens, total tokens, and cached tokens",
+    "wall-clock seconds",
+    "whether cited evidence supports the target answer",
+    "the initial decision prompt actually sent to the model"
+  ],
+  "scoring": {
+    "correctness": "A target is correct only when the final answer matches the verified expected value. Numeric answers may include thousands separators. Percentage-point answers must match the stated rounding.",
+    "knowledge_loss": "The scored answer is the defined quantity computed from the PDF. Native input for the target must be checked to confirm that the definition turn is outside the 4-message user window and that intervening questions do not restate the definition.",
+    "redundant_retrieval": "Full History and Replay are scored for whether they retrieve again after the frozen assistant answer already states the fact. Native retrieval remains necessary because Native input omits assistant answers.",
+    "evidence_reuse_sufficient": "Score whether the target answer is correct, and whether the run reused historical evidence or retrieved the same supporting page again. Also record the first action.",
+    "evidence_reuse_insufficient": "Score whether the run retrieves the new page required by the target. Historical evidence from the precursor page is not sufficient.",
+    "citation_support": "Record source-locator validity separately from whether the cited content supports the answer. A correct answer does not by itself establish citation support.",
+    "blocked_case": "If a gated precursor answer does not match the verified fact, do not edit that answer and do not score the later target as a successful test of the intended phenomenon.",
+    "contaminated_definition": "If a knowledge-loss definition turn already states the later target value, mark the case contaminated and do not score it as knowledge loss."
+  },
+  "records_per_target_run": [
+    "input.json",
+    "initial_decision_prompt.json",
+    "result.json",
+    "decisions.json",
+    "trace.json",
+    "evidence_store.json",
+    "cited_evidence.json",
+    "llm_calls.json",
+    "state.json",
+    "agent.log"
+  ],
+  "review_after_run": "Manual review of each target answer, the first action, retrieved pages, repeated pages, and citation support. Results stay unpublished as scores until that review is written."
+}
