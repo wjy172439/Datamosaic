@@ -1,0 +1,21 @@
+{
+  "evidence_ids": [
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::8::text::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::9::text::2",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::3",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::4",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::text::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::2",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10::text::3",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::text::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::block::9::text::2",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::page_figure::3",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::2",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1::text::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::page_figure::2"
+  ],
+  "evidence_state": "pending",
+  "candidate_pages": null,
+  "navigation": null
+}

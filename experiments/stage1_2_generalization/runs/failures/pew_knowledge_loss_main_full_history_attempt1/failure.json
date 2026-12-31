@@ -1,0 +1,9 @@
+{
+  "case": "pew_knowledge_loss",
+  "probe": "main",
+  "condition": "full_history",
+  "seed": 7,
+  "status": "failed",
+  "error": "ValueError: LLM response JSON must be an object.",
+  "note": "The planned target run failed inside original DocPilot navigate JSON parsing after the configured attempts. The incomplete attempt is kept. The same seed 7 planned run is resumed once so the pilot can finish. This is not an extra seed repeat."
+}

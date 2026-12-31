@@ -1,0 +1,14 @@
+case_id,probe,condition,status,historical_evidence_pages,browse_pages,extract_pages,repeated_browse_pages,repeated_extract_pages,historical_answer_visible,replay_evidence_id_visible,evidence_content_visible
+raptor_knowledge_loss,main,full_history,skipped_contaminated,"[3, 4, 6, 7, 9]",[],[],[],[],,,
+raptor_knowledge_loss,main,native,skipped_contaminated,"[3, 4, 6, 7, 9]",[],[],[],[],,,
+raptor_knowledge_loss,main,native_short,skipped_contaminated,"[3, 4, 6, 7, 9]",[],[],[],[],,,
+raptor_knowledge_loss,main,replay,skipped_contaminated,"[3, 4, 6, 7, 9]",[],[],[],[],,,
+raptor_redundant_retrieval,main,full_history,completed,[8],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[8],[8],[8],yes,no,no
+raptor_redundant_retrieval,main,native,completed,[8],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[8],[8],[8],no,no,no
+raptor_redundant_retrieval,main,replay,completed,[8],[],[],[],[],yes,no,no
+raptor_evidence_reuse,insufficient,full_history,completed,[7],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[3],[7],[],yes,no,no
+raptor_evidence_reuse,insufficient,native,completed,[7],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[3],[7],[],no,no,no
+raptor_evidence_reuse,insufficient,replay,completed,[7],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[3],[7],[],yes,no,no
+raptor_evidence_reuse,sufficient,full_history,completed,[7],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[7],[7],[7],yes,no,no
+raptor_evidence_reuse,sufficient,native,completed,[7],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[7],[7],[7],no,no,no
+raptor_evidence_reuse,sufficient,replay,completed,[7],"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",[],[7],[],yes,no,no

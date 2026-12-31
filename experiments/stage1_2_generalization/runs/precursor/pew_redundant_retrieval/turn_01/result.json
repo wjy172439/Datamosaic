@@ -1,0 +1,36 @@
+{
+  "case": "pew_redundant_retrieval",
+  "turn": 1,
+  "question": "In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as Hispanic or Latino?",
+  "predicted_answer": "97%",
+  "ground_truth_answer": null,
+  "rationale": "The chart on page 5 titled 'Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away' shows the share of U.S. adults with Hispanic ancestry who self-identify as Hispanic or Non-Hispanic. For the 'Foreign born' category, the bar representing those who identify as Hispanic is labeled '97%'. This is further supported by the text on the same page, which states 'Nearly all immigrant adults from Latin America or Spain (97%) say they are Hispanic.'",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '97%' is fully supported by both the chart on page 5 (and page 4 screenshot) which explicitly labels the 'Foreign born' Hispanic bar as '97%', and the accompanying text which states 'Nearly all immigrant adults from Latin America or Spain (97%) say they are Hispanic.'"
+  },
+  "steps_used": 6,
+  "evidence_count": 3,
+  "history_len": 6,
+  "seed": 7,
+  "runtime_seconds": 126.054,
+  "tokens": {
+    "prompt_tokens": 38959,
+    "completion_tokens": 7614,
+    "total_tokens": 46573,
+    "reasoning_tokens": 6185,
+    "cached_tokens": 2304,
+    "llm_calls": 10,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

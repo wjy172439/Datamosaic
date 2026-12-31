@@ -1,0 +1,7 @@
+{
+  "case": "pew_knowledge_loss",
+  "turn": 1,
+  "seed": 7,
+  "history_passed": [],
+  "agent_input": "For the rest of this conversation, define P4N(n) as n percent of the average of the four Non-Hispanic percentages in the opening chart of U.S. adults with Hispanic ancestry, covering foreign born, second generation, third generation, and fourth or higher generation. Round that average to the nearest integer before applying n. Confirm this definition."
+}

@@ -1,0 +1,45 @@
+pew_knowledge_loss main native Not Answerable 73261
+Traceback (most recent call last):
+  File "/data/wangjiayang/docpilot/stage1_2_generalization/scripts/run_stage12.py", line 207, in <module>
+    main()
+  File "/data/wangjiayang/docpilot/stage1_2_generalization/scripts/run_stage12.py", line 203, in main
+    run_targets(a.document)
+  File "/data/wangjiayang/docpilot/stage1_2_generalization/scripts/run_stage12.py", line 138, in run_targets
+    res = H.run_docpilot(text, out, document, seed=7, replay_records=recs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wangjiayang/docpilot/stage1_2_generalization/scripts/harness.py", line 221, in run_docpilot
+    state = asyncio.run(agent.solve(question=agent_input, env=env,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/agent/react.py", line 143, in solve
+    observation = await self.act(action, state, env)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/agent/react.py", line 99, in act
+    observation = await self.dispatch(self._tool_name_for_action(action), action, state, env, self.tools)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/agent/base.py", line 28, in dispatch
+    return await tools.execute(tool_name, action, state, env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/tool/collection.py", line 26, in execute
+    return await self.tools[tool_name].execute(action, state, env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/tool/navigate.py", line 283, in execute
+    llm_payload = self.llm.generate_json(
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/llm.py", line 111, in generate_json
+    return self._request_json(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/llm.py", line 354, in _request_json
+    parsed = _extract_json_object(content) if require_object else _extract_json_value_or_text(content)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wangjiayang/新项目/DataMosaic/module/DocPilot/app/llm.py", line 764, in _extract_json_object
+    raise ValueError("LLM response JSON must be an object.")
+ValueError: LLM response JSON must be an object.

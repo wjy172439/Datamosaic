@@ -1,0 +1,114 @@
+[
+  {
+    "archive_index": 0,
+    "source_turn": 1,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::64::block::13::text::1",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::64::block::13::text::1",
+    "fingerprint": "4fc4bf296afcb6c26bf2c62ec06023f96facc295",
+    "action": "keep"
+  },
+  {
+    "archive_index": 1,
+    "source_turn": 1,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::64::block::24::text::2",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::64::block::24::text::2",
+    "fingerprint": "bf041f3e898f11a8bb31ea989f586ff85a98ec05",
+    "action": "keep"
+  },
+  {
+    "archive_index": 2,
+    "source_turn": 1,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::64::block::23::text::3",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::64::block::23::text::3",
+    "fingerprint": "0d5928f9471a96b30ffa83a625ef65ad6e1144df",
+    "action": "keep"
+  },
+  {
+    "archive_index": 3,
+    "source_turn": 2,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::1::block::0::figure::1",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::1::block::0::figure::1",
+    "fingerprint": "a68a112a433601ee328e603af67c1945b4f808cf",
+    "action": "keep"
+  },
+  {
+    "archive_index": 4,
+    "source_turn": 2,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::1::page_figure::2",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::1::page_figure::2",
+    "fingerprint": "65b88cd9b4e46e03a6b2ea298e5d27fa8c0e1db3",
+    "action": "keep"
+  },
+  {
+    "archive_index": 5,
+    "source_turn": 2,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::147::block::18::text::3",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::147::block::18::text::3",
+    "fingerprint": "ca54fc103d10086bec83828e5138e430a9b5c9d2",
+    "action": "keep"
+  },
+  {
+    "archive_index": 6,
+    "source_turn": 3,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::30::block::2::table::1",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::30::block::2::table::1",
+    "fingerprint": "ed6cac3ccea71be5d39224e99ec0968633c00fea",
+    "action": "keep"
+  },
+  {
+    "archive_index": 7,
+    "source_turn": 3,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::30::page_figure::2",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::30::page_figure::2",
+    "fingerprint": "31c2e29091a1d80edca356770853bb71778f3a13",
+    "action": "keep"
+  },
+  {
+    "archive_index": 8,
+    "source_turn": 4,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::79::block::13::text::1",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::79::block::13::text::1",
+    "fingerprint": "62f9a18180e0d05aac90e24bf9cacb718c9d9204",
+    "action": "keep"
+  },
+  {
+    "archive_index": 9,
+    "source_turn": 4,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::79::page_figure::2",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::79::page_figure::2",
+    "fingerprint": "c40bda4a282481a96518890c6899c3d7afd7d35e",
+    "action": "keep"
+  },
+  {
+    "archive_index": 10,
+    "source_turn": 4,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::116::block::2::table::3",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::116::block::2::table::3",
+    "fingerprint": "5c3ce95e6f42cbb977126dff7ae7353814cdac93",
+    "action": "keep"
+  },
+  {
+    "archive_index": 11,
+    "source_turn": 4,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::116::page_figure::4",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::116::page_figure::4",
+    "fingerprint": "1609b1dc58648368f51d08e392580a961afe9110",
+    "action": "keep"
+  },
+  {
+    "archive_index": 12,
+    "source_turn": 5,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::34::block::7::table::1",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::34::block::7::table::1",
+    "fingerprint": "a3854ea7b880accb14eb177e184d1ecf6deb21b1",
+    "action": "keep"
+  },
+  {
+    "archive_index": 13,
+    "source_turn": 5,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::34::page_figure::2",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::34::page_figure::2",
+    "fingerprint": "afce545d65bf2e3c9b07d64d925a72cab10ae24d",
+    "action": "keep"
+  }
+]

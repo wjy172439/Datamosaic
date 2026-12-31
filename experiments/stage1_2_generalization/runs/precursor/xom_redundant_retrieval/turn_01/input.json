@@ -1,0 +1,7 @@
+{
+  "case": "xom_redundant_retrieval",
+  "turn": 1,
+  "seed": 7,
+  "history_passed": [],
+  "agent_input": "What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?"
+}

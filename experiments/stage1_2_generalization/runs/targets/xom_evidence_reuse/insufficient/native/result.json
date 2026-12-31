@@ -1,0 +1,37 @@
+{
+  "case": "xom_evidence_reuse",
+  "probe": "insufficient",
+  "condition": "native",
+  "question": "Conversation context:\n- What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+  "predicted_answer": "19.22",
+  "ground_truth_answer": null,
+  "rationale": "Based on the provided table for 'During 2020', the row 'Average production costs, per barrel - bitumen' shows a value of 19.22 for Canada/Other Americas and the Total.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer of 19.22 is fully supported by the provided evidence. The table on page 30 explicitly lists the 'Average production costs, per barrel - bitumen' under the 'During 2020' section as 19.22 for both Canada/Other Americas and the Total."
+  },
+  "steps_used": 7,
+  "evidence_count": 1,
+  "history_len": 7,
+  "seed": 7,
+  "runtime_seconds": 179.502,
+  "tokens": {
+    "prompt_tokens": 53566,
+    "completion_tokens": 9676,
+    "total_tokens": 63242,
+    "reasoning_tokens": 8203,
+    "cached_tokens": 576,
+    "llm_calls": 12,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

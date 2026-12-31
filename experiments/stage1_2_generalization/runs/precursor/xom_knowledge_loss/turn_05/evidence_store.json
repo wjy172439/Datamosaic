@@ -1,0 +1,52 @@
+{
+  "NYSE_XOM_2020.pdf::page::34::block::7::table::1": {
+    "evidence_id": "NYSE_XOM_2020.pdf::page::34::block::7::table::1",
+    "node_id": "NYSE_XOM_2020.pdf::page::34::block::7",
+    "page": 34,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td rowspan=\"2\"></td><td colspan=\"2\">Year-End 2020</td><td colspan=\"2\">Year-End 2019</td></tr><tr><td>Gross</td><td>Net</td><td>Gross</td><td>Net</td></tr><tr><td>Wells Drilling</td><td></td><td></td><td></td><td></td></tr><tr><td>Consolidated Subsidiaries</td><td></td><td></td><td></td><td></td></tr><tr><td>United States</td><td>1,206</td><td>741</td><td>1,133</td><td>704</td></tr><tr><td>Canada/Other Americas</td><td>38</td><td>29</td><td>27</td><td>20</td></tr><tr><td>Europe</td><td>13</td><td>6</td><td>16</td><td>7</td></tr><tr><td>Africa</td><td>14</td><td>3</td><td>4</td><td>1</td></tr><tr><td>Asia</td><td>14</td><td>4</td><td>46</td><td>14</td></tr><tr><td>Australia/Oceania</td><td>一</td><td>一</td><td>14</td><td>4</td></tr><tr><td>Total Consolidated Subsidiaries</td><td>1,285</td><td>783</td><td>1,240</td><td>750</td></tr><tr><td>Equity Companies</td><td></td><td></td><td></td><td></td></tr><tr><td>United States</td><td>3</td><td>1</td><td>3</td><td>1</td></tr><tr><td>Europe</td><td>1</td><td>1</td><td></td><td></td></tr><tr><td>Africa</td><td>6</td><td>1</td><td>一 6</td><td>一</td></tr><tr><td>Asia</td><td>2</td><td></td><td></td><td>1</td></tr><tr><td></td><td></td><td>1</td><td>11</td><td>3</td></tr><tr><td>Total Equity Companies Total gross and net wells drilling</td><td>12 1,297</td><td>4 787</td><td>20 1,260</td><td>5 755</td></tr></table>",
+      "caption": "",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "A. Wells Drilling",
+      "bbox": [
+        57,
+        428,
+        942,
+        789
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+      },
+      "doc_id": "NYSE_XOM_2020.pdf"
+    },
+    "confidence": 1.0
+  },
+  "NYSE_XOM_2020.pdf::page::34::page_figure::2": {
+    "evidence_id": "NYSE_XOM_2020.pdf::page::34::page_figure::2",
+    "node_id": "NYSE_XOM_2020.pdf::page::34",
+    "page": 34,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page34.png",
+      "kind": "page_screenshot",
+      "page": 34,
+      "doc_id": "NYSE_XOM_2020.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 33,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page34.png",
+      "doc_id": "NYSE_XOM_2020.pdf"
+    },
+    "confidence": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "case": "xom_knowledge_loss",
+  "probe": "main",
+  "condition": "full_history",
+  "question": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: XOM\nUser: Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\nAssistant: Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020.\nUser: What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\nAssistant: 4.10%\nUser: What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\nAssistant: 741\n\nCurrent question:\nWhat is X9L(17)?",
+  "predicted_answer": "1,411",
+  "ground_truth_answer": null,
+  "rationale": "Based on the corrected evidence from page 29, the total liquids production was 2,266 thousand barrels daily in 2018 and 2,349 thousand barrels daily in 2020. The increase is 2,349 - 2,266 = 83. Using the definition X9L(d) = d * 83, X9L(17) = 17 * 83 = 1,411.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the total liquids production for 2018 (2,266) and 2020 (2,349) from the evidence on page 29, calculates the increase as 83, and correctly computes X9L(17) = 17 * 83 = 1,411."
+  },
+  "steps_used": 9,
+  "evidence_count": 3,
+  "history_len": 9,
+  "seed": 7,
+  "runtime_seconds": 329.722,
+  "tokens": {
+    "prompt_tokens": 76323,
+    "completion_tokens": 20388,
+    "total_tokens": 96711,
+    "reasoning_tokens": 18018,
+    "cached_tokens": 5184,
+    "llm_calls": 16,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

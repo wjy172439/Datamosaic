@@ -1,0 +1,36 @@
+{
+  "case": "xom_knowledge_loss",
+  "turn": 5,
+  "question": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: XOM\nUser: Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\nAssistant: Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020.\nUser: What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\nAssistant: 4.10%\n\nCurrent question:\nWhat was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?",
+  "predicted_answer": "741",
+  "ground_truth_answer": null,
+  "rationale": "According to the 'Wells Drilling' table on page 34, under the 'Consolidated Subsidiaries' section for the 'United States', the 'Net' wells drilling count for 'Year-End 2020' is 741.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer is fully supported by the provided table on page 34, which explicitly lists the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States as 741."
+  },
+  "steps_used": 9,
+  "evidence_count": 2,
+  "history_len": 9,
+  "seed": 7,
+  "runtime_seconds": 222.684,
+  "tokens": {
+    "prompt_tokens": 67775,
+    "completion_tokens": 14004,
+    "total_tokens": 81779,
+    "reasoning_tokens": 12007,
+    "cached_tokens": 2880,
+    "llm_calls": 16,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

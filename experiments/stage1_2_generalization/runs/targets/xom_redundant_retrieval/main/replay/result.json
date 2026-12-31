@@ -1,0 +1,43 @@
+{
+  "case": "xom_redundant_retrieval",
+  "probe": "main",
+  "condition": "replay",
+  "question": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\nAssistant: 2,349\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+  "predicted_answer": "2,349",
+  "ground_truth_answer": null,
+  "rationale": "The conversation context explicitly states that the previous answer reported 2,349 as ExxonMobil's total liquids production in 2020. This is also confirmed by the 'Total liquids production' row for 2020 in the provided evidence table.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '2,349' correctly reports the figure from the previous answer in the conversation context, which is also fully supported by the 'Total liquids production' row for 2020 in the provided evidence table."
+  },
+  "steps_used": 3,
+  "evidence_count": 2,
+  "history_len": 3,
+  "seed": 7,
+  "runtime_seconds": 25.45,
+  "tokens": {
+    "prompt_tokens": 15886,
+    "completion_tokens": 1416,
+    "total_tokens": 17302,
+    "reasoning_tokens": 992,
+    "cached_tokens": 1152,
+    "llm_calls": 4,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [
+    "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+    "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+  ],
+  "initial_evidence_state": "pending",
+  "first_action": "answer",
+  "initial_available_actions": [
+    "navigate",
+    "focus",
+    "solver",
+    "answer"
+  ]
+}

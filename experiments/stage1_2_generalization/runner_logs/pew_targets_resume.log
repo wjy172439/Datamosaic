@@ -1,0 +1,13 @@
+skip existing /data/wangjiayang/docpilot/stage1_2_generalization/runs/targets/pew_knowledge_loss/main/native
+pew_knowledge_loss main full_history 42 56568
+pew_knowledge_loss main replay 42 37692
+pew_knowledge_loss main native_short 42 35974
+pew_redundant_retrieval main native 97% 29193
+pew_redundant_retrieval main full_history 97% 35184
+pew_redundant_retrieval main replay 97% 19180
+pew_evidence_reuse sufficient native 21 50717
+pew_evidence_reuse sufficient full_history 21 56518
+pew_evidence_reuse sufficient replay 21 18111
+pew_evidence_reuse insufficient native 65% 32220
+pew_evidence_reuse insufficient full_history 65% 26728
+pew_evidence_reuse insufficient replay 65% 84201

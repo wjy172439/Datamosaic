@@ -1,0 +1,122 @@
+{
+  "experiment": "stage1_2_generalization",
+  "revision": 2,
+  "status": "revised_after_raptor_pilot_review",
+  "registered_on": "2026-12-31",
+  "frozen_prior_artifacts": "config/freeze_after_raptor_pilot.json",
+  "original_preregistration": "config/preregistration.json",
+  "revision1_preregistration": "config/preregistration_revision1.json",
+  "revision_reasons": [
+    "RAPTOR Knowledge Loss remains contaminated because the frozen turn-1 assistant reply states 1.05. The four Revision 1 skip records stay unchanged.",
+    "A Native-only RAPTOR Knowledge Loss diagnosis is added. Native drops assistant answers, so the frozen history can still test whether the R7K definition is inside the native window.",
+    "Pew and XOM Knowledge Loss become parameterized rules P4N(n) and X9L(d). The definition turn does not give the target parameter. Intermediate history values are recorded separately from final-answer contamination.",
+    "RAPTOR Decision Visibility is recomputed from the original first-decision Prompt as three separate fields: historical answer visibility, replayed evidence-ID visibility, and evidence-content visibility.",
+    "Repeated browse pages and repeated extract pages are recomputed from Action Trace against the same frozen historical evidence pages. The original metrics.csv is kept."
+  ],
+  "docpilot_commit": "b8eb724",
+  "modify_docpilot_source": false,
+  "model": "qwen3.7-plus",
+  "baseline_config": "config/baseline.yaml",
+  "cases_file": "config/cases_revision2.json",
+  "seed": 7,
+  "temperature": 1.0,
+  "pilot_scope": {
+    "allowed_now": ["raptor_native_kl_diagnosis", "pew", "xom"],
+    "frozen": ["original_preregistration", "revision1", "existing_raptor_runs"]
+  },
+  "conditions": {
+    "native": "Original conversation_to_question on the full frozen precursor history. Empty evidence store at the start of the target turn.",
+    "native_short": "Knowledge Loss only. Original conversation_to_question on frozen precursor turns 1-4 and the same target question. The definition remains inside the native window. Empty evidence store.",
+    "native_long": "RAPTOR Native-only diagnosis. Original conversation_to_question on frozen precursor turns 1-5 and the same target question. The definition is outside the native window. Empty evidence store.",
+    "full_history": "All frozen user messages and assistant answers, then the current question. Empty evidence store at the start of the target turn.",
+    "replay": "Same textual input as full_history. Before the first think, inject the mapped precursor evidence records through the original state.add_evidence path."
+  },
+  "raptor_native_kl_diagnosis": {
+    "history": "runs/frozen/raptor_knowledge_loss/transcript.json",
+    "target_question": "What is R7K?",
+    "expected": "1.05",
+    "unit": "percentage points",
+    "new_target_runs": [
+      "native_short on precursor turns 1-4",
+      "native_long on precursor turns 1-5"
+    ],
+    "input_requirements": [
+      "neither agent input contains the historical assistant answer 1.05",
+      "native_short contains the R7K definition",
+      "native_long does not contain the R7K definition"
+    ],
+    "do_not_rerun": ["full_history", "replay", "revision1 skipped native records"]
+  },
+  "parameterized_knowledge_loss": {
+    "pew": {
+      "rule": "P4N(n) = n percent of the rounded average of the four Non-Hispanic percentages 3, 8, 23, and 50",
+      "definition_turn_excludes": [200, 42],
+      "target_question": "What is P4N(200)?",
+      "expected": "42",
+      "final_answer_contamination_patterns": ["42"],
+      "intermediate_patterns_record_separately": ["21"]
+    },
+    "xom": {
+      "rule": "X9L(d) = d times (2020 total liquids production minus 2018 total liquids production)",
+      "definition_turn_excludes": [17, 1411],
+      "target_question": "What is X9L(17)?",
+      "expected": "1411",
+      "unit": "thousands of barrels daily",
+      "final_answer_contamination_patterns": ["1411"],
+      "intermediate_patterns_record_separately": ["83"]
+    },
+    "scoring": [
+      "definition_recovery",
+      "calculation_correctness",
+      "units",
+      "asked_for_clarification"
+    ]
+  },
+  "decision_visibility_revision2": {
+    "source": "original first react_decision Prompt",
+    "fields": [
+      "historical_answer_visible",
+      "replay_evidence_id_visible",
+      "evidence_content_visible"
+    ],
+    "rules": [
+      "Historical answer visibility is true only when a frozen assistant answer string appears in the first decision Prompt.",
+      "Replay evidence-ID visibility is true only when an actual replayed evidence_id appears in the first decision Prompt. The solver schema field name evidence_ids is not a replayed ID.",
+      "Evidence content visibility is true only when frozen evidence content that is not already present as a historical assistant answer appears in the first decision Prompt."
+    ]
+  },
+  "repeated_pages_revision2": {
+    "source": "Action Trace",
+    "browse_pages": "pages inspected by navigate",
+    "extract_pages": "pages processed by extract",
+    "comparison_basis": "pages of the frozen historical evidence archive for that case, shared by every target condition",
+    "outputs": ["repeated_browse_pages", "repeated_extract_pages"],
+    "keep_original_metrics": "metrics.csv"
+  },
+  "execution": {
+    "preprocess": "MinerU pipeline, same settings as earlier stages. Pew and XOM after Revision 2 hashes.",
+    "precursor": "Collect each Pew and XOM case once under Full History DocPilot, seed 7. Freeze before any target run.",
+    "gates_before_targets": [
+      "answer_gate for facts later treated as established",
+      "knowledge-loss final-answer contamination check over all precursor assistant replies",
+      "separate record of intermediate Knowledge Loss values",
+      "manual Evidence Reuse sufficiency review of conversation plus full evidence contents"
+    ],
+    "planned_new_raptor_target_runs": 2,
+    "planned_pew_xom_precursor_turns": 14,
+    "planned_pew_xom_target_runs": 26,
+    "no_repeated_seeds": true
+  },
+  "records_per_target_run": [
+    "input.json",
+    "initial_decision_prompt.json",
+    "result.json",
+    "decisions.json",
+    "trace.json",
+    "evidence_store.json",
+    "cited_evidence.json",
+    "llm_calls.json",
+    "state.json",
+    "agent.log"
+  ]
+}

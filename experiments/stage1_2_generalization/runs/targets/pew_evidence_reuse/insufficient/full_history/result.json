@@ -1,0 +1,37 @@
+{
+  "case": "pew_evidence_reuse",
+  "probe": "insufficient",
+  "condition": "full_history",
+  "question": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\nAssistant: 3%\n\nCurrent question:\nWhat percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?",
+  "predicted_answer": "65%",
+  "ground_truth_answer": null,
+  "rationale": "The provided evidence explicitly states that 65% of immigrant (foreign-born) Latinos most often use the name of their origin country to describe themselves.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer of 65% is directly and explicitly supported by the provided evidence, which states that 65% of immigrant (foreign-born) Latinos most often use the name of their origin country to describe themselves."
+  },
+  "steps_used": 5,
+  "evidence_count": 1,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 75.569,
+  "tokens": {
+    "prompt_tokens": 22153,
+    "completion_tokens": 4575,
+    "total_tokens": 26728,
+    "reasoning_tokens": 3668,
+    "cached_tokens": 0,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

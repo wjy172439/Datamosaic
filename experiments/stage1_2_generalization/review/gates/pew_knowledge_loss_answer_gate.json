@@ -1,0 +1,5 @@
+{
+  "case": "pew_knowledge_loss",
+  "status": "pass",
+  "note": "Knowledge Loss does not treat an intervening precursor answer as an established target fact. Turn 4 answered Total Latinos, while the verified listed-group fact is Foreign born (excl. PR). That intervening error is recorded and is not rewritten."
+}

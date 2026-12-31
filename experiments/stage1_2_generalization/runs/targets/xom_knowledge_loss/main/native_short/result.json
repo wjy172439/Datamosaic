@@ -1,0 +1,37 @@
+{
+  "case": "xom_knowledge_loss",
+  "probe": "main",
+  "condition": "native_short",
+  "question": "Conversation context:\n- For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\n- What is the stock symbol for Exxon Mobil Corporation?\n- Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\n- What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\n\nCurrent question:\nWhat is X9L(17)?",
+  "predicted_answer": "1411",
+  "ground_truth_answer": null,
+  "rationale": "Based on the table on page 29, the total liquids production in 2020 was 2,349 thousand barrels daily and in 2018 was 2,266 thousand barrels daily. The increase is 2,349 - 2,266 = 83. X9L(17) is defined as 17 times this increase, which equals 17 * 83 = 1411.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer is correct. The total liquids production values for 2020 (2,349) and 2018 (2,266) are correctly extracted from the table on page 29. The increase is 83, and 17 times 83 equals 1411, which matches the candidate answer."
+  },
+  "steps_used": 9,
+  "evidence_count": 3,
+  "history_len": 9,
+  "seed": 7,
+  "runtime_seconds": 190.398,
+  "tokens": {
+    "prompt_tokens": 66625,
+    "completion_tokens": 10424,
+    "total_tokens": 77049,
+    "reasoning_tokens": 8149,
+    "cached_tokens": 2880,
+    "llm_calls": 15,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

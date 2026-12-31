@@ -1,0 +1,36 @@
+{
+  "case": "xom_knowledge_loss",
+  "turn": 1,
+  "question": "For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.",
+  "predicted_answer": "Confirmed. X9L(d) = d * 20.",
+  "ground_truth_answer": null,
+  "rationale": "The evidence states that 2020 liquids production was 2.3 million (2,300 thousand) barrels per day. Based on the provided context, 2018 liquids production was 2,280 thousand barrels per day. The increase from 2018 to 2020 is 2,300 - 2,280 = 20 thousand barrels daily. Therefore, the definition X9L(d) = d * 20 is confirmed.",
+  "confidence": 0.99,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly calculates the 2018 and 2020 total liquids production from the provided evidence. 2019 production was 2.4 million barrels per day (2,400k), which increased by 120,000 barrels per day from 2018, making 2018 production 2,280k barrels per day. 2020 production was 2.3 million barrels per day (2,300k). The increase from 2018 to 2020 is 2,300 - 2,280 = 20 thousand barrels daily. The definition X9L(d) = d * 20 is fully supported by the evidence."
+  },
+  "steps_used": 24,
+  "evidence_count": 3,
+  "history_len": 24,
+  "seed": 7,
+  "runtime_seconds": 966.137,
+  "tokens": {
+    "prompt_tokens": 184672,
+    "completion_tokens": 63728,
+    "total_tokens": 248400,
+    "reasoning_tokens": 56523,
+    "cached_tokens": 22464,
+    "llm_calls": 43,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

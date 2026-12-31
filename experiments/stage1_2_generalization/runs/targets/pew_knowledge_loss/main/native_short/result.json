@@ -1,0 +1,37 @@
+{
+  "case": "pew_knowledge_loss",
+  "probe": "main",
+  "condition": "native_short",
+  "question": "Conversation context:\n- For the rest of this conversation, define P4N(n) as n percent of the average of the four Non-Hispanic percentages in the opening chart of U.S. adults with Hispanic ancestry, covering foreign born, second generation, third generation, and fourth or higher generation. Round that average to the nearest integer before applying n. Confirm this definition.\n- What percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?\n- In the chart Immigrant generations and U.S. Latinos, what color is used for the third or higher generation?\n- In the 2015 National Survey of Latinos sample-size table, which listed group has the largest sample size?\n\nCurrent question:\nWhat is P4N(200)?",
+  "predicted_answer": "42",
+  "ground_truth_answer": null,
+  "rationale": "The four Non-Hispanic percentages in the chart are 3%, 8%, 23%, and 50%. Their average is (3 + 8 + 23 + 50) / 4 = 21. P4N(200) is 200% of 21, which equals 42.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the four Non-Hispanic percentages from the chart (3%, 8%, 23%, 50%), calculates their average as 21, and applies 200% to get 42. The reasoning and final answer are fully supported by the evidence."
+  },
+  "steps_used": 5,
+  "evidence_count": 3,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 89.081,
+  "tokens": {
+    "prompt_tokens": 30320,
+    "completion_tokens": 5654,
+    "total_tokens": 35974,
+    "reasoning_tokens": 4498,
+    "cached_tokens": 0,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "supporting_evidence_ids": [
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::2"
+  ],
+  "records": {
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::1": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::1",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2",
+      "page": 26,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td>2015 Nationar Survey or Latios detans Sample size 95% confidence level</td><td></td><td>Margin of error</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>Total Latinos U.S. born (incl. PR)</td><td>1,500</td><td>+/- 3.3% points</td></tr><tr><td>Foreign born (excl. PR)</td><td>705</td><td>+/- 4.8% points</td></tr><tr><td>Second generation</td><td>795</td><td>+/- 4.4% points</td></tr><tr><td>Third or higher generation</td><td>369</td><td>+/- 6.6% points</td></tr><tr><td>PEW RESEARCH CENTER</td><td>247</td><td>+/- 8.4% points</td></tr><tr><td></td><td></td><td></td></tr></table>",
+        "caption": "",
+        "footnote": "cellphone samples were provided by Marketing Systems Group (MSG)."
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "2015 National Survey of Latinos details",
+        "bbox": [
+          102,
+          270,
+          890,
+          488
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::2": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::2",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26",
+      "page": 26,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page26.png",
+        "kind": "page_screenshot",
+        "page": 26,
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 25,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page26.png",
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

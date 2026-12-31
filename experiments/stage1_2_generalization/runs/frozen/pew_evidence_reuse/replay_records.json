@@ -1,0 +1,70 @@
+[
+  {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6",
+    "page": 5,
+    "modality": "image",
+    "content": {
+      "bbox": [
+        0,
+        0,
+        260,
+        353
+      ],
+      "scale": 2.5,
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg",
+      "zoom_path": "/data/wangjiayang/docpilot/stage1_2_generalization/runs/precursor/pew_evidence_reuse/turn_01/workspace/extracts/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf-page-5-block-6/zoom_2.png",
+      "zoomed_size": [
+        650,
+        882
+      ],
+      "title": "Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away",
+      "summary": "",
+      "text": ""
+    },
+    "provenance": {
+      "node_type": "figure",
+      "title": "Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away",
+      "bbox": [
+        377,
+        329,
+        885,
+        489
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "chart",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "original_image_path": "images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 1,
+    "archive_index": 0
+  },
+  {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5",
+    "page": 5,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page5.png",
+      "kind": "page_screenshot",
+      "page": 5,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 4,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page5.png",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0,
+    "source_turn": 1,
+    "archive_index": 1
+  }
+]

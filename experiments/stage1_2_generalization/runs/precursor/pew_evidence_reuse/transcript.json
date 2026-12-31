@@ -1,0 +1,12 @@
+[
+  {
+    "turn": 1,
+    "role": "user",
+    "content": "In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?"
+  },
+  {
+    "turn": 1,
+    "role": "assistant",
+    "content": "3%"
+  }
+]

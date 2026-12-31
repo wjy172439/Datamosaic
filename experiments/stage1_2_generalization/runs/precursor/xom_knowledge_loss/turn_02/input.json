@@ -1,0 +1,16 @@
+{
+  "case": "xom_knowledge_loss",
+  "turn": 2,
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition."
+    },
+    {
+      "role": "assistant",
+      "content": "Confirmed. X9L(d) = d * 20."
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\n\nCurrent question:\nWhat is the stock symbol for Exxon Mobil Corporation?"
+}

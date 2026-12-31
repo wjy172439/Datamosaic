@@ -1,0 +1,54 @@
+{
+  "supporting_evidence_ids": [
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1::text::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::page_figure::2"
+  ],
+  "records": {
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1::text::1": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1::text::1",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1",
+      "page": 21,
+      "modality": "text",
+      "content": "The composition of networks of friends varies widely across immigrant generations. Most (77%) immigrant Latinos say all or most of their friends are Latinos. But this share drops to 55% among second-generation selfidentified Latinos and only 37% among third or higher generation self-identified Latinos.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "The composition of networks of friends varies widely across immigrant generations. Most (77%) immigrant Latinos say all ",
+        "bbox": [
+          102,
+          142,
+          473,
+          285
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::page_figure::2": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::page_figure::2",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21",
+      "page": 21,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page21.png",
+        "kind": "page_screenshot",
+        "page": 21,
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 20,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page21.png",
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "index": {
+    "documents": 1,
+    "source_samples": 6
+  },
+  "mineru-manifest": {
+    "mineru_manifest": 1
+  },
+  "mineru-run": {
+    "mineru_failed": 0,
+    "mineru_skipped": 0,
+    "mineru_success": 1
+  },
+  "page-objects": {
+    "page_objects": 32,
+    "parse_failures": 0
+  }
+}

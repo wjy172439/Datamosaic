@@ -1,0 +1,18 @@
+[
+  {
+    "archive_index": 0,
+    "source_turn": 1,
+    "original_evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1",
+    "replay_evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1",
+    "fingerprint": "efcea99b020673b2b66c57bffae414a643ee3fc0",
+    "action": "keep"
+  },
+  {
+    "archive_index": 1,
+    "source_turn": 1,
+    "original_evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2",
+    "replay_evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2",
+    "fingerprint": "d01a3757f9b953941bc5a0e45677c4ebb548fb11",
+    "action": "keep"
+  }
+]

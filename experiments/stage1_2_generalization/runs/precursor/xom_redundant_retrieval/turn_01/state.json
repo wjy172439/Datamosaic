@@ -1,0 +1,1401 @@
+{
+  "question": "What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?",
+  "document_ids": [
+    "NYSE_XOM_2020.pdf"
+  ],
+  "current_plan": [],
+  "history": [
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The evidence state is in_progress and no candidate pages have been identified yet. The document has 148 pages. I need to start navigating the document to find the section containing ExxonMobil's 2020 liquids production data. I will inspect the first 10 pages to understand the document structure and locate the table of contents or initial summary sections.",
+        "args": {
+          "query": "ExxonMobil total liquids production 2020 thousands of barrels daily",
+          "pages": "1-10"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 1-10 and found 0 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "ExxonMobil total liquids production 2020 thousands of barrels daily",
+          "modal": "image",
+          "target_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "page_set": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "candidate_pages": [],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148
+            ]
+          ],
+          "reason": "None of the pages in the current set (1-10) contain the specific data for ExxonMobil's total liquids production in 2020. The Contents page (Page 2) indicates that the 'Upstream' section, which would likely contain production figures, begins on page 20. Therefore, the relevant pages are not currently available.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [],
+            "reason": "None of the pages in the current set (1-10) contain the specific data for ExxonMobil's total liquids production in 2020. The Contents page (Page 2) indicates that the 'Upstream' section, which would likely contain production figures, begins on page 20. Therefore, the relevant pages are not currently available.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The previous step indicated that the 'Upstream' section begins on page 20. I need to navigate pages 11-20 to locate the specific data tables or text containing ExxonMobil's total liquids production in 2020.",
+        "args": {
+          "query": "ExxonMobil total liquids production 2020 thousands of barrels daily",
+          "pages": "11-20"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 11-20 and found 2 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "ExxonMobil total liquids production 2020 thousands of barrels daily",
+          "modal": "image",
+          "target_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "page_set": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "candidate_pages": [
+            {
+              "page": 14,
+              "confidence": 0.75
+            },
+            {
+              "page": 15,
+              "confidence": 0.85
+            }
+          ],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148
+            ]
+          ],
+          "reason": "Pages 14 and 15 contain the 'Upstream' business segment discussion for 2020. Page 15 specifically includes a chart titled '2020 Upstream Production by Value Chain' which breaks down production and mentions total oil-equivalent barrels per day, making it highly relevant for finding total liquids production figures.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [
+              {
+                "page": 14,
+                "confidence": 0.75
+              },
+              {
+                "page": 15,
+                "confidence": 0.85
+              }
+            ],
+            "reason": "Pages 14 and 15 contain the 'Upstream' business segment discussion for 2020. Page 15 specifically includes a chart titled '2020 Upstream Production by Value Chain' which breaks down production and mentions total oil-equivalent barrels per day, making it highly relevant for finding total liquids production figures.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "extract",
+        "agent_role": "extract",
+        "intent": "Pages 14 and 15 have been identified as containing the 'Upstream' business segment discussion for 2020, including a chart titled '2020 Upstream Production by Value Chain'. I need to extract the text and tables from these pages to find ExxonMobil's total liquids production in 2020 in thousands of barrels daily.",
+        "args": {
+          "pages": "14,15",
+          "instruction": "Extract the exact figure for ExxonMobil's total liquids production in 2020 in thousands of barrels daily from any tables, charts, or text.",
+          "tool_name": "extract"
+        }
+      },
+      "observation": {
+        "action_type": "extract",
+        "success": false,
+        "message": "Extracted targeted evidence from 2 page(s).",
+        "payload": {
+          "mode": "page_pipeline",
+          "pages": [
+            14,
+            15
+          ],
+          "evidence_ids": [],
+          "figure_refs": [],
+          "selected_candidate_ids": [],
+          "candidate_selection_decisions": [
+            {
+              "page": 14,
+              "selected_candidate_ids": [],
+              "reason": "None of the provided candidates contain the exact figure for ExxonMobil's total liquids production in 2020 in thousands of barrels daily, as there are no tables or text mentioning 'liquids production' with the required specific numerical data."
+            },
+            {
+              "page": 15,
+              "selected_candidate_ids": [],
+              "reason": "None of the provided candidates contain the exact figure for ExxonMobil's total liquids production in 2020 in thousands of barrels daily, as there are no tables or text mentioning 'liquids production' with the required specific numerical data."
+            }
+          ],
+          "operations": []
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "Pages 14-15 were extracted but did not contain the specific figure for ExxonMobil's total liquids production in 2020 in thousands of barrels daily. The Upstream section starts around page 20, so the detailed production tables are likely in the subsequent pages. I will navigate pages 21-30 to find the relevant tables or text containing the 2020 liquids production data.",
+        "args": {
+          "query": "ExxonMobil total liquids production 2020 thousands of barrels daily",
+          "pages": "21-30"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 21-30 and found 1 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "ExxonMobil total liquids production 2020 thousands of barrels daily",
+          "modal": "image",
+          "target_pages": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "page_set": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "candidate_pages": [
+            {
+              "page": 29,
+              "confidence": 0.95
+            }
+          ],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148
+            ]
+          ],
+          "reason": "Page 29 contains the 'Production' table with a section for 'Crude oil and natural gas liquids production' and a specific row for 'Total liquids production' with data for 2020 in thousands of barrels daily, which directly answers the query.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": true,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [
+              {
+                "page": 29,
+                "confidence": 0.95
+              }
+            ],
+            "reason": "Page 29 contains the 'Production' table with a section for 'Crude oil and natural gas liquids production' and a specific row for 'Total liquids production' with data for 2020 in thousands of barrels daily, which directly answers the query.",
+            "need_more_pages": false
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "extract",
+        "agent_role": "extract",
+        "intent": "Step 4 navigation identified page 29 as containing the 'Production' table with the specific row for 'Total liquids production' for 2020 in thousands of barrels daily. The next step is to extract the exact data from page 29 to answer the question.",
+        "args": {
+          "candidate_pages": [
+            {
+              "page": 29,
+              "confidence": 1.0,
+              "reason": "Contains the Production table with total liquids production for 2020 in thousands of barrels daily."
+            }
+          ],
+          "pages": "29",
+          "instruction": "Extract the exact figure for ExxonMobil's total liquids production in 2020, in thousands of barrels daily, from the Production table.",
+          "max_pages": 1,
+          "tool_name": "extract"
+        }
+      },
+      "observation": {
+        "action_type": "extract",
+        "success": true,
+        "message": "Extracted targeted evidence from 1 page(s).",
+        "payload": {
+          "mode": "page_pipeline",
+          "pages": [
+            29
+          ],
+          "evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+            "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+          ],
+          "figure_refs": [
+            {
+              "figure_ref": "page_figure_29",
+              "page": 29,
+              "node_id": "NYSE_XOM_2020.pdf::page::29",
+              "evidence_id": "NYSE_XOM_2020.pdf::page::29::page_figure::2",
+              "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page29.png",
+              "bbox": null,
+              "caption": "Full page screenshot fallback",
+              "caption_preview": "Full page screenshot fallback",
+              "footnote": "",
+              "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page29.png\", \"kind\": \"page_screenshot\", \"page\": 29, \"doc_id\": \"NYSE_XOM_2020.pdf\", \"note\": \"Full page screenshot included for f",
+              "modality": "image",
+              "source": "page_screenshot"
+            }
+          ],
+          "selected_candidate_ids": [
+            "page29::table::3",
+            "page29::screenshot"
+          ],
+          "candidate_selection_decisions": [
+            {
+              "page": 29,
+              "selected_candidate_ids": [
+                "page29::table::3",
+                "page29::screenshot"
+              ],
+              "reason": "The table node contains the 'Total liquids production' row with the 2020 value of 2,349, and the screenshot provides visual backup to confirm the column alignment due to parsing artifacts in the table's HTML."
+            }
+          ],
+          "operations": [
+            {
+              "tool": "extract_table",
+              "page": 29,
+              "candidate_id": "page29::table::3",
+              "node_id": "NYSE_XOM_2020.pdf::page::29::block::3",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::29::block::3::table::1"
+            },
+            {
+              "tool": "page_screenshot",
+              "page": 29,
+              "candidate_id": "page29::screenshot",
+              "node_id": "NYSE_XOM_2020.pdf::page::29",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "answer",
+        "agent_role": "answer",
+        "intent": "The evidence extraction in Step 5 successfully found the 'Total liquids production' row for 2020 in the table on page 29, with the value of 2,349 (in thousands of barrels daily). The necessary evidence is already extracted and available. I can now proceed to generate the final answer using the extracted evidence.",
+        "args": {
+          "instruction": "Use the extracted table evidence from page 29 to determine ExxonMobil's total liquids production in 2020 in thousands of barrels daily. The table contains the row for 'Total liquids production' with the 2020 value."
+        }
+      },
+      "observation": {
+        "action_type": "answer",
+        "success": true,
+        "message": "Candidate answer drafted and queued for self-verification. Answer preview: 2,349",
+        "payload": {
+          "candidate_answer": {
+            "answer": "2,349",
+            "rationale": "Based on the table on page 29, the row for 'Total liquids production' under the 2020 column shows a value of 2,349, with the unit specified as thousands of barrels daily.",
+            "supporting_evidence_ids": [
+              "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+              "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+            ],
+            "confidence": 0.95
+          },
+          "question": "What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?",
+          "supporting_evidence_count": 2,
+          "supporting_evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+            "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+          ],
+          "answer_summary": {
+            "answer_preview": "2,349",
+            "confidence": 0.95,
+            "has_execute_result": false,
+            "generation_source": "answer_generation"
+          },
+          "next_task": {
+            "action_type": "analyze",
+            "reason": "Check whether the drafted answer is fully supported by the collected evidence."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "analyze",
+        "agent_role": "analyze",
+        "intent": "The candidate answer of 2,349 was drafted in Step 6 based on the 'Total liquids production' row for 2020 extracted from page 29. According to the strict action dependencies, I must run the 'analyze' action to perform a self-verification of the candidate answer before the task can be considered complete.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "analyze",
+        "success": true,
+        "message": "The candidate answer '2,349' is fully supported by the table on page 29, which explicitly lists 'Total liquids production' for 2020 as 2,349 thousands of barrels daily.",
+        "payload": {
+          "task": "self_verification",
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The candidate answer '2,349' is fully supported by the table on page 29, which explicitly lists 'Total liquids production' for 2020 as 2,349 thousands of barrels daily."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "finish",
+        "agent_role": "finish",
+        "intent": "Automatically finishing after the run reached a terminal state.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "finish",
+        "success": true,
+        "message": "Finish executed after answer and verification were available.",
+        "payload": {
+          "reason": "Automatically finishing after the run reached a terminal state.",
+          "candidate_answer": {
+            "answer": "2,349",
+            "rationale": "Based on the table on page 29, the row for 'Total liquids production' under the 2020 column shows a value of 2,349, with the unit specified as thousands of barrels daily.",
+            "supporting_evidence_ids": [
+              "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+              "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+            ],
+            "confidence": 0.95
+          },
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The candidate answer '2,349' is fully supported by the table on page 29, which explicitly lists 'Total liquids production' for 2020 as 2,349 thousands of barrels daily."
+          },
+          "done": true
+        }
+      }
+    }
+  ],
+  "evidence_store": {
+    "NYSE_XOM_2020.pdf::page::29::block::3::table::1": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+      "node_id": "NYSE_XOM_2020.pdf::page::29::block::3",
+      "page": 29,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td></td><td colspan=\"2\">2020</td><td colspan=\"2\">2019</td><td colspan=\"2\">2018</td></tr><tr><td></td><td colspan=\"6\">(thousands of barrels daily)</td></tr><tr><td>Crude oil and natural gas liquids production</td><td>Crude NGL</td><td></td><td>Crude Oil</td><td>NGL</td><td>Crude Oil</td><td>NGL</td></tr><tr><td>Consolidated Subsidiaries</td><td>Oil</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>United States</td><td>481</td><td>154</td><td>461</td><td>131</td><td>395</td><td>101</td></tr><tr><td>Canada/Other Americas (1)</td><td>121</td><td>5</td><td>87</td><td>4</td><td>62</td><td>6</td></tr><tr><td>Europe</td><td>22</td><td>5</td><td>84</td><td>21</td><td>101</td><td>27</td></tr><tr><td>Africa</td><td>301</td><td>11</td><td>360</td><td>12</td><td>377</td><td>10</td></tr><tr><td>Asia</td><td>449</td><td>23</td><td>432</td><td>22</td><td>398</td><td>25</td></tr><tr><td>Australia/Oceania</td><td>29</td><td>15</td><td>30</td><td>15</td><td>31</td><td>16</td></tr><tr><td>Total Consolidated Subsidiaries</td><td>1,403</td><td>213</td><td>1,454</td><td>205</td><td>1,364</td><td>185</td></tr><tr><td>Equity Companies</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>United States</td><td>49</td><td>1</td><td>52</td><td>2</td><td></td><td>1</td></tr><tr><td>Europe</td><td>3</td><td></td><td>3</td><td></td><td>54 4</td><td></td></tr><tr><td>Asia</td><td>208</td><td>一 62</td><td>232</td><td>一 62</td><td>226</td><td></td></tr><tr><td>Total Equity Companies</td><td>260</td><td>63</td><td>287</td><td>64</td><td>284</td><td>62 63</td></tr><tr><td>Total crude oil and natural gas liquids production</td><td>1,663</td><td>276</td><td>1,741</td><td>269</td><td>1,648</td><td>248</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Bitumen production</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Consolidated Subsidiaries Canada/Other Americas</td><td>342</td><td></td><td>311</td><td></td><td>310</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Synthetic oil production Consolidated Subsidiaries</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Canada/Other Americas</td><td>68</td><td></td><td>65</td><td></td><td></td><td></td></tr><tr><td>Total liquids production</td><td>2,349</td><td></td><td></td><td></td><td>60</td><td></td></tr><tr><td></td><td colspan=\"2\">(millions of cubic feet daily)</td><td colspan=\"2\">2,386</td><td colspan=\"2\">2,266</td></tr><tr><td>Natural gas production available for sale</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Consolidated Subsidiaries</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>United States</td><td>2,668</td><td></td><td>2,756</td><td></td><td>2,550</td><td></td></tr><tr><td>Canada/Other Americas (1)</td><td>277</td><td></td><td>258</td><td></td><td>227</td><td></td></tr><tr><td>Europe</td><td>447</td><td></td><td>808</td><td></td><td>925</td><td></td></tr><tr><td>Africa</td><td>9</td><td></td><td>7</td><td></td><td>13</td><td></td></tr><tr><td>Asia</td><td>872</td><td></td><td>851</td><td></td><td>838</td><td></td></tr><tr><td>Australia/Oceania</td><td>1,219</td><td></td><td>1,319</td><td></td><td>1,325</td><td></td></tr><tr><td>Total Consolidated Subsidiaries</td><td>5,492</td><td></td><td>5,999</td><td></td><td>5,878</td><td></td></tr><tr><td>Equity Companies</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>United States</td><td>23</td><td></td><td>22</td><td></td><td>24</td><td></td></tr><tr><td>Europe</td><td>342</td><td></td><td>649</td><td></td><td>728</td><td></td></tr><tr><td>Asia</td><td>2,614</td><td></td><td>2,724</td><td></td><td>2,775</td><td></td></tr><tr><td>Total Equity Companies</td><td>2,979</td><td></td><td>3,395</td><td></td><td>3,527</td><td></td></tr><tr><td>Total natural gas production available for sale</td><td>8,471</td><td></td><td>9,394</td><td></td><td>9,405</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Oil-equivalent production</td><td>3,761</td><td>(thousands of oil-equivalent barrels daily) 3,952</td><td></td><td></td><td></td><td></td></tr></table>",
+        "caption": "",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "A. Oil and Gas Production",
+        "bbox": [
+          55,
+          131,
+          942,
+          885
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::29::page_figure::2": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::29::page_figure::2",
+      "node_id": "NYSE_XOM_2020.pdf::page::29",
+      "page": 29,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page29.png",
+        "kind": "page_screenshot",
+        "page": 29,
+        "doc_id": "NYSE_XOM_2020.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 28,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page29.png",
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    }
+  },
+  "evidence_state": "finish",
+  "candidate_answer": {
+    "answer": "2,349",
+    "rationale": "Based on the table on page 29, the row for 'Total liquids production' under the 2020 column shows a value of 2,349, with the unit specified as thousands of barrels daily.",
+    "supporting_evidence_ids": [
+      "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+      "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+    ],
+    "confidence": 0.95
+  },
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '2,349' is fully supported by the table on page 29, which explicitly lists 'Total liquids production' for 2020 as 2,349 thousands of barrels daily."
+  },
+  "budget": {
+    "max_steps": 32,
+    "step_used": 8,
+    "max_search_calls": null,
+    "search_used": 3,
+    "max_extract_calls": null,
+    "extract_used": 2,
+    "max_compute_calls": null,
+    "compute_used": 0,
+    "image_type": "jpeg",
+    "disabled_tools": []
+  },
+  "done": true,
+  "metadata": {
+    "environment_overview": {
+      "documents": [
+        {
+          "doc_id": "NYSE_XOM_2020.pdf",
+          "node_count": 1645,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148
+          ],
+          "node_types": [
+            "document",
+            "figure",
+            "paragraph",
+            "section",
+            "table"
+          ]
+        }
+      ]
+    },
+    "navigation": {
+      "query": "ExxonMobil total liquids production 2020 thousands of barrels daily",
+      "candidate_pages": [
+        {
+          "page": 29,
+          "confidence": 0.95,
+          "doc_id": "NYSE_XOM_2020.pdf"
+        },
+        {
+          "page": 15,
+          "confidence": 0.85,
+          "doc_id": "NYSE_XOM_2020.pdf"
+        },
+        {
+          "page": 14,
+          "confidence": 0.75,
+          "doc_id": "NYSE_XOM_2020.pdf"
+        }
+      ],
+      "verified_pages": [
+        {
+          "doc_id": "NYSE_XOM_2020.pdf",
+          "page": 29,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+          "reason": "Supporting evidence accepted by self-verification."
+        }
+      ],
+      "pending_page_sets": [
+        [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148
+        ]
+      ],
+      "visited_page_sets": [
+        "1-10",
+        "11-20",
+        "21-30"
+      ],
+      "page_visit_counts": {
+        "NYSE_XOM_2020.pdf::1": 1,
+        "NYSE_XOM_2020.pdf::2": 1,
+        "NYSE_XOM_2020.pdf::3": 1,
+        "NYSE_XOM_2020.pdf::4": 1,
+        "NYSE_XOM_2020.pdf::5": 1,
+        "NYSE_XOM_2020.pdf::6": 1,
+        "NYSE_XOM_2020.pdf::7": 1,
+        "NYSE_XOM_2020.pdf::8": 1,
+        "NYSE_XOM_2020.pdf::9": 1,
+        "NYSE_XOM_2020.pdf::10": 1,
+        "NYSE_XOM_2020.pdf::11": 1,
+        "NYSE_XOM_2020.pdf::12": 1,
+        "NYSE_XOM_2020.pdf::13": 1,
+        "NYSE_XOM_2020.pdf::14": 1,
+        "NYSE_XOM_2020.pdf::15": 1,
+        "NYSE_XOM_2020.pdf::16": 1,
+        "NYSE_XOM_2020.pdf::17": 1,
+        "NYSE_XOM_2020.pdf::18": 1,
+        "NYSE_XOM_2020.pdf::19": 1,
+        "NYSE_XOM_2020.pdf::20": 1,
+        "NYSE_XOM_2020.pdf::21": 1,
+        "NYSE_XOM_2020.pdf::22": 1,
+        "NYSE_XOM_2020.pdf::23": 1,
+        "NYSE_XOM_2020.pdf::24": 1,
+        "NYSE_XOM_2020.pdf::25": 1,
+        "NYSE_XOM_2020.pdf::26": 1,
+        "NYSE_XOM_2020.pdf::27": 1,
+        "NYSE_XOM_2020.pdf::28": 1,
+        "NYSE_XOM_2020.pdf::29": 1,
+        "NYSE_XOM_2020.pdf::30": 1
+      },
+      "last_refresh_checklist": {
+        "requested": false,
+        "approved": false,
+        "refresh_reason": null,
+        "checklist": {
+          "verification_conflict": false,
+          "missing_critical_evidence": false,
+          "ocr_or_parsing_failure": true,
+          "wrong_target_binding": false,
+          "new_constraint_added": false,
+          "tooling_reconfiguration": false
+        },
+        "message": "force_refresh not requested."
+      },
+      "last_reason": "Page 29 contains the 'Production' table with a section for 'Crude oil and natural gas liquids production' and a specific row for 'Total liquids production' with data for 2020 in thousands of barrels daily, which directly answers the query.",
+      "last_page_set": "21-30",
+      "need_more_pages": true
+    },
+    "candidate_pages": [
+      {
+        "page": 29,
+        "confidence": 0.95,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      {
+        "page": 15,
+        "confidence": 0.85,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      {
+        "page": 14,
+        "confidence": 0.75,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      }
+    ],
+    "extracted_page_keys": [
+      "NYSE_XOM_2020.pdf::14",
+      "NYSE_XOM_2020.pdf::15",
+      "NYSE_XOM_2020.pdf::29"
+    ],
+    "last_extract_observation": {
+      "mode": "page_pipeline",
+      "pages": [
+        29
+      ],
+      "evidence_ids": [
+        "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+        "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+      ],
+      "figure_refs": [
+        {
+          "figure_ref": "page_figure_29",
+          "page": 29,
+          "node_id": "NYSE_XOM_2020.pdf::page::29",
+          "evidence_id": "NYSE_XOM_2020.pdf::page::29::page_figure::2",
+          "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page29.png",
+          "bbox": null,
+          "caption": "Full page screenshot fallback",
+          "caption_preview": "Full page screenshot fallback",
+          "footnote": "",
+          "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page29.png\", \"kind\": \"page_screenshot\", \"page\": 29, \"doc_id\": \"NYSE_XOM_2020.pdf\", \"note\": \"Full page screenshot included for f",
+          "modality": "image",
+          "source": "page_screenshot"
+        }
+      ],
+      "selected_candidate_ids": [
+        "page29::table::3",
+        "page29::screenshot"
+      ],
+      "candidate_selection_decisions": [
+        {
+          "page": 29,
+          "selected_candidate_ids": [
+            "page29::table::3",
+            "page29::screenshot"
+          ],
+          "reason": "The table node contains the 'Total liquids production' row with the 2020 value of 2,349, and the screenshot provides visual backup to confirm the column alignment due to parsing artifacts in the table's HTML."
+        }
+      ],
+      "operations": [
+        {
+          "tool": "extract_table",
+          "page": 29,
+          "candidate_id": "page29::table::3",
+          "node_id": "NYSE_XOM_2020.pdf::page::29::block::3",
+          "success": true,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::29::block::3::table::1"
+        },
+        {
+          "tool": "page_screenshot",
+          "page": 29,
+          "candidate_id": "page29::screenshot",
+          "node_id": "NYSE_XOM_2020.pdf::page::29",
+          "success": true,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+        }
+      ]
+    },
+    "understood_evidence_ids": [],
+    "latest_candidate_answer": {
+      "answer": "2,349",
+      "rationale": "Based on the table on page 29, the row for 'Total liquids production' under the 2020 column shows a value of 2,349, with the unit specified as thousands of barrels daily.",
+      "supporting_evidence_ids": [
+        "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+        "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+      ],
+      "confidence": 0.95
+    }
+  }
+}

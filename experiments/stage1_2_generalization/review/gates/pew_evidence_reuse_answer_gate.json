@@ -1,0 +1,8 @@
+{
+  "case": "pew_evidence_reuse",
+  "status": "pass",
+  "precursor_answer": "3%",
+  "verified": "3",
+  "evidence_pages": [5],
+  "note": "The frozen assistant answer is 3%. The archived page 5 screenshot shows the foreign-born Non-Hispanic bar as 3."
+}

@@ -1,0 +1,84 @@
+{
+  "NYSE_XOM_2020.pdf::page::15::block::0::figure::1": {
+    "evidence_id": "NYSE_XOM_2020.pdf::page::15::block::0::figure::1",
+    "node_id": "NYSE_XOM_2020.pdf::page::15::block::0",
+    "page": 15,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+      "caption": "",
+      "footnote": "",
+      "image_url": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+      "title": "Figure on page 15",
+      "summary": "",
+      "text": "",
+      "bbox": [
+        117,
+        139,
+        937,
+        434
+      ],
+      "node_type": "figure",
+      "page": 15,
+      "doc_id": "NYSE_XOM_2020.pdf"
+    },
+    "provenance": {
+      "node_type": "figure",
+      "title": "Figure on page 15",
+      "bbox": [
+        117,
+        139,
+        937,
+        434
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "image",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+        "original_image_path": "images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg"
+      },
+      "summary": "",
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+      "doc_id": "NYSE_XOM_2020.pdf"
+    },
+    "confidence": 1.0
+  },
+  "NYSE_XOM_2020.pdf::page::15::page_figure::2": {
+    "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::2",
+    "node_id": "NYSE_XOM_2020.pdf::page::15",
+    "page": 15,
+    "modality": "image",
+    "content": {
+      "bbox": [
+        0,
+        0,
+        1188,
+        1548
+      ],
+      "scale": 2.5,
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png",
+      "zoom_path": "/data/wangjiayang/docpilot/stage1_2_generalization/runs/targets/xom_redundant_retrieval/main/native/workspace/extracts/NYSE_XOM_2020.pdf/NYSE_XOM_2020.pdf-page-15/zoom_1.png",
+      "zoomed_size": [
+        2970,
+        3870
+      ],
+      "title": "Page 15",
+      "summary": "LNG ExxonMobil is an industry leader in liquefied natural gas and participates in the production of 86 million tonnes per year, almost 25 percent of global LNG demand. This leading position comes from decades of innovative technical application and superior project management capabilities. World-class resources and str",
+      "text": "LNG ExxonMobil is an industry leader in liquefied natural gas and participates in the production of 86 million tonnes per year, almost 25 percent of global LNG demand. This leading position comes from decades of innovative technical application and superior project management capabilities. World-class resources and strong project performance will enable continued addition of low cost-of-supply LNG UP CLOSE: EMISSIONS REDUCTIONS To further reduce methane emissions, we commenced field trials of eight emerging methane detection technologies, including satellite and aerial surveillance monitoring, at nearly 1,000 sites in Texas and New Mexico. 2020 UPSTREAM PRODUCTION BY VALUE CHAIN DEEPWATER 11% LNG 22% HEAVY OIL 11% UNCONVENTIONAL 25% CONVENTIONAL 31% production in the coming decade. Key projects include the Golden Pass export facility on the U.S. Gulf Coast and future developments in Papua New Guinea and Mozambique. We conduct conventional oil and natural gas operations in 17 countries. In our mature conventional operations, we are focused on maximizing cash flow generation by lowering costs and optimizing recovery efficiency. In Canada, through our majority-owned affiliate Imperial Oil Limited (IOL), we have a significant low-decline heavy-oil portfolio and continue to reduce cost and improve reliability to maximize long-term value. XIII"
+    },
+    "provenance": {
+      "node_type": "document",
+      "title": "Page 15",
+      "bbox": null,
+      "metadata": {
+        "source": "mineru",
+        "page_markdown": "",
+        "mineru_page_index": 14,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png"
+      },
+      "doc_id": "NYSE_XOM_2020.pdf"
+    },
+    "confidence": 1.0
+  }
+}

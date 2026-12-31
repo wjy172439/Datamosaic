@@ -1,0 +1,36 @@
+{
+  "case": "xom_knowledge_loss",
+  "turn": 2,
+  "question": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\n\nCurrent question:\nWhat is the stock symbol for Exxon Mobil Corporation?",
+  "predicted_answer": "XOM",
+  "ground_truth_answer": null,
+  "rationale": "The evidence from page 147 explicitly states 'STOCK SYMBOL: XOM' under the 'MARKET INFORMATION' section.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer 'XOM' is fully supported by the evidence on page 147, which explicitly states 'STOCK SYMBOL: XOM' under the 'MARKET INFORMATION' section, as well as on page 1 in the securities registration table."
+  },
+  "steps_used": 10,
+  "evidence_count": 3,
+  "history_len": 10,
+  "seed": 7,
+  "runtime_seconds": 264.252,
+  "tokens": {
+    "prompt_tokens": 613349,
+    "completion_tokens": 13541,
+    "total_tokens": 626890,
+    "reasoning_tokens": 11376,
+    "cached_tokens": 4032,
+    "llm_calls": 18,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

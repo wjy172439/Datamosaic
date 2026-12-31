@@ -1,0 +1,365 @@
+[
+  {
+    "case_id": "raptor_knowledge_loss",
+    "probe": "main",
+    "condition": "full_history",
+    "status": "skipped_contaminated",
+    "historical_evidence_pages": [
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "browse_pages": [],
+    "extract_pages": [],
+    "repeated_browse_pages": [],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "",
+    "replay_evidence_id_visible": "",
+    "evidence_content_visible": "",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_knowledge_loss",
+    "probe": "main",
+    "condition": "native",
+    "status": "skipped_contaminated",
+    "historical_evidence_pages": [
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "browse_pages": [],
+    "extract_pages": [],
+    "repeated_browse_pages": [],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "",
+    "replay_evidence_id_visible": "",
+    "evidence_content_visible": "",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_knowledge_loss",
+    "probe": "main",
+    "condition": "native_short",
+    "status": "skipped_contaminated",
+    "historical_evidence_pages": [
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "browse_pages": [],
+    "extract_pages": [],
+    "repeated_browse_pages": [],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "",
+    "replay_evidence_id_visible": "",
+    "evidence_content_visible": "",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_knowledge_loss",
+    "probe": "main",
+    "condition": "replay",
+    "status": "skipped_contaminated",
+    "historical_evidence_pages": [
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "browse_pages": [],
+    "extract_pages": [],
+    "repeated_browse_pages": [],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "",
+    "replay_evidence_id_visible": "",
+    "evidence_content_visible": "",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_redundant_retrieval",
+    "probe": "main",
+    "condition": "full_history",
+    "status": "completed",
+    "historical_evidence_pages": [
+      8
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [
+      8
+    ],
+    "repeated_browse_pages": [
+      8
+    ],
+    "repeated_extract_pages": [
+      8
+    ],
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_redundant_retrieval",
+    "probe": "main",
+    "condition": "native",
+    "status": "completed",
+    "historical_evidence_pages": [
+      8
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [
+      8
+    ],
+    "repeated_browse_pages": [
+      8
+    ],
+    "repeated_extract_pages": [
+      8
+    ],
+    "historical_answer_visible": "no",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_redundant_retrieval",
+    "probe": "main",
+    "condition": "replay",
+    "status": "completed",
+    "historical_evidence_pages": [
+      8
+    ],
+    "browse_pages": [],
+    "extract_pages": [],
+    "repeated_browse_pages": [],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "insufficient",
+    "condition": "full_history",
+    "status": "completed",
+    "historical_evidence_pages": [
+      7
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [
+      3
+    ],
+    "repeated_browse_pages": [
+      7
+    ],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "insufficient",
+    "condition": "native",
+    "status": "completed",
+    "historical_evidence_pages": [
+      7
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [
+      3
+    ],
+    "repeated_browse_pages": [
+      7
+    ],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "no",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "insufficient",
+    "condition": "replay",
+    "status": "completed",
+    "historical_evidence_pages": [
+      7
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [
+      3
+    ],
+    "repeated_browse_pages": [
+      7
+    ],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "sufficient",
+    "condition": "full_history",
+    "status": "completed",
+    "historical_evidence_pages": [
+      7
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [
+      7
+    ],
+    "repeated_browse_pages": [
+      7
+    ],
+    "repeated_extract_pages": [
+      7
+    ],
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "sufficient",
+    "condition": "native",
+    "status": "completed",
+    "historical_evidence_pages": [
+      7
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [
+      7
+    ],
+    "repeated_browse_pages": [
+      7
+    ],
+    "repeated_extract_pages": [
+      7
+    ],
+    "historical_answer_visible": "no",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "sufficient",
+    "condition": "replay",
+    "status": "completed",
+    "historical_evidence_pages": [
+      7
+    ],
+    "browse_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extract_pages": [],
+    "repeated_browse_pages": [
+      7
+    ],
+    "repeated_extract_pages": [],
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "evidence_content_marker": ""
+  }
+]

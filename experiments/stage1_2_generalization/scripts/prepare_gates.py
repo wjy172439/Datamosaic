@@ -43,6 +43,11 @@ def main():
                 if pat in blob:
                     hits.append(pat)
             item["automatic_contamination_hits"] = hits
+            intermediate = []
+            for pat in case.get("intermediate_patterns") or []:
+                if pat in blob:
+                    intermediate.append(pat)
+            item["automatic_intermediate_hits"] = intermediate
         out["cases"].append(item)
         H.dump(H.REVIEW_DIR / "gates" / f"{case['id']}_materials.json", item)
     H.dump(H.REVIEW_DIR / "gates" / f"{document}_materials.json", out)

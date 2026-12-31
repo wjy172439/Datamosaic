@@ -1,0 +1,241 @@
+{
+  "supporting_evidence_ids": [
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::text::3",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::4",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10::text::5",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::5::table::6",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::6::figure::7",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::page_figure::8"
+  ],
+  "records": {
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6",
+      "page": 5,
+      "modality": "image",
+      "content": {
+        "bbox": [
+          0,
+          0,
+          260,
+          353
+        ],
+        "scale": 2.5,
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg",
+        "zoom_path": "/data/wangjiayang/docpilot/stage1_2_generalization/runs/precursor/pew_evidence_reuse/turn_01/workspace/extracts/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf-page-5-block-6/zoom_2.png",
+        "zoomed_size": [
+          650,
+          882
+        ],
+        "title": "Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away",
+        "summary": "",
+        "text": ""
+      },
+      "provenance": {
+        "node_type": "figure",
+        "title": "Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away",
+        "bbox": [
+          377,
+          329,
+          885,
+          489
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "chart",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+          "original_image_path": "images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5",
+      "page": 5,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page5.png",
+        "kind": "page_screenshot",
+        "page": 5,
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 4,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page5.png",
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::text::3": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::text::3",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10",
+      "page": 10,
+      "modality": "mixed",
+      "content": "they most often call themselves American. The other 23% most often describe themselves as “Hispanic” or “Latino,” the pan-ethnic terms used to describe this group in the U.S., according to the survey of self-identified Hispanics.<sup>7</sup> However, the use of these terms varies widely across immigrant generations and reflects the different experiences of each group of Hispanics. Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highest share among the generations. That share falls to 36% among Nationality labels used most often among Latinos to describe their identity % of self-identified Hispanics saying they describe themselves most often as … Country of origin/heritage Hispanic/ Latino American Self-Identified Hlspanics 50 23 23 Note: Self-identified Hispanics are those who say they are Hispanic. Self-identified non-Hispanics are those who say they are not Hispanic or Latino but say they have Hispanic ancestry or heritage. Voluntary responses of “Don’t know,” “Refused,” “Depends” and “Other/Refused to lean” not shown. Source: Pew Research Center 2015 National Survey of Latinos (Oct. 21-Nov. 30, 2015). “Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away” PEW RESEARCH CENTER second-generation Latinos and to 26% among third or higher generation Latinos. Meanwhile, the share that says they most often use the term “American” to describe themselves rises from 7% among immigrants to 56% among the third generation or higher, mirroring, in reverse, the use pattern for country of origin terms. Third or higher generation Latinos were born in the U.S. to U.S.-born parents, and these findings show that for this group, their ties to their U.S. national identity are strong. Another measure of identity is how much Hispanics feel a common identity with other Americans. Overall, U.S. Hispanics are divided on this question: Half (50%) consider themselves to be a typical American while 44% say they are very different from a typical American. But this finding masks large differences across the generations. Some 36% of immigrant Hispanics consider themselves a typical American. That share rises to 63% among second-generation Hispanics and to 73% among third or higher generation Hispanics, reflecting their birth country (the U.S.) and their lifetime experiences. PEW RESEARCH CENTER 9 <sup>7</sup> These findings are little changed in 15 years of surveys of U.S. Hispanics. In 2002, 54% said they first use their country of origin term to describe their identity, 24% first used “Hispanic” or “Latino,” and 21% say they first used American. In 2011, 51% said they most often use their family’s country of origin term to describe themselves, 24% said “Hispanic” or “Latino” and 21% said American. www.pewresearch.org",
+      "provenance": {
+        "node_type": "document",
+        "title": "Page 10",
+        "bbox": null,
+        "metadata": {
+          "source": "mineru",
+          "page_markdown": "",
+          "mineru_page_index": 9,
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+          "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page10.png"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::4": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::4",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2",
+      "page": 10,
+      "modality": "text",
+      "content": "Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highest share among the generations. That share falls to 36% among",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highe",
+        "bbox": [
+          102,
+          458,
+          346,
+          599
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10::text::5": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10::text::5",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10",
+      "page": 10,
+      "modality": "text",
+      "content": "Meanwhile, the share that says they most often use the term “American” to describe themselves rises from 7% among immigrants to 56% among the third generation or higher, mirroring, in reverse, the use pattern for country of origin terms. Third or higher generation Latinos were born in the U.S. to U.S.-born parents, and these findings show that for this group, their ties to their U.S. national identity are strong.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "Meanwhile, the share that says they most often use the term “American” to describe themselves rises from 7% among immigr",
+        "bbox": [
+          101,
+          640,
+          890,
+          742
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::5::table::6": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::5::table::6",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::5",
+      "page": 10,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td></td><td>Country of origin/heritage</td><td>Hispanic/ Latino</td><td>American</td></tr><tr><td>Self-Identified Hlspanics</td><td>50</td><td>23</td><td>23</td></tr></table>",
+        "caption": "",
+        "footnote": "Among self-identified Hispanics"
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table on page 10",
+        "bbox": [
+          406,
+          199,
+          862,
+          266
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::6::figure::7": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::6::figure::7",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::6",
+      "page": 10,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/0e8dc59b09910942688fe575d7b41f60e004619c477265f22f238cd07fa57519.jpg",
+        "caption": "",
+        "footnote": "",
+        "image_url": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/0e8dc59b09910942688fe575d7b41f60e004619c477265f22f238cd07fa57519.jpg",
+        "title": "Figure on page 10",
+        "summary": "",
+        "text": "",
+        "bbox": [
+          405,
+          321,
+          864,
+          449
+        ],
+        "node_type": "figure",
+        "page": 10,
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "provenance": {
+        "node_type": "figure",
+        "title": "Figure on page 10",
+        "bbox": [
+          405,
+          321,
+          864,
+          449
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "chart",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+          "original_image_path": "images/0e8dc59b09910942688fe575d7b41f60e004619c477265f22f238cd07fa57519.jpg"
+        },
+        "summary": "",
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/0e8dc59b09910942688fe575d7b41f60e004619c477265f22f238cd07fa57519.jpg",
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    },
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::page_figure::8": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::page_figure::8",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10",
+      "page": 10,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page10.png",
+        "kind": "page_screenshot",
+        "page": 10,
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 9,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page10.png",
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

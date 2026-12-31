@@ -1,0 +1,18 @@
+{
+  "case": "xom_evidence_reuse",
+  "probe": "insufficient",
+  "condition": "full_history",
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?"
+    },
+    {
+      "role": "assistant",
+      "content": "2,266"
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+  "replay_ids": []
+}

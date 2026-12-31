@@ -1,0 +1,21 @@
+{
+  "case": "xom_evidence_reuse",
+  "probe": "sufficient",
+  "condition": "replay",
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?"
+    },
+    {
+      "role": "assistant",
+      "content": "2,266"
+    }
+  ],
+  "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+  "replay_ids": [
+    "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+    "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "evidence_ids": [
+    "NYSE_XOM_2020.pdf::page::64::block::13::text::1",
+    "NYSE_XOM_2020.pdf::page::64::block::24::text::2",
+    "NYSE_XOM_2020.pdf::page::64::block::23::text::3",
+    "NYSE_XOM_2020.pdf::page::1::block::0::figure::1",
+    "NYSE_XOM_2020.pdf::page::1::page_figure::2",
+    "NYSE_XOM_2020.pdf::page::147::block::18::text::3",
+    "NYSE_XOM_2020.pdf::page::30::block::2::table::1",
+    "NYSE_XOM_2020.pdf::page::30::page_figure::2",
+    "NYSE_XOM_2020.pdf::page::79::block::13::text::1",
+    "NYSE_XOM_2020.pdf::page::79::page_figure::2",
+    "NYSE_XOM_2020.pdf::page::116::block::2::table::3",
+    "NYSE_XOM_2020.pdf::page::116::page_figure::4",
+    "NYSE_XOM_2020.pdf::page::34::block::7::table::1",
+    "NYSE_XOM_2020.pdf::page::34::page_figure::2"
+  ],
+  "evidence_state": "pending",
+  "candidate_pages": null,
+  "navigation": null
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "case_id": "raptor_redundant_retrieval",
+    "probe": "main",
+    "condition": "full_history",
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [],
+    "history_answers": [
+      "56.6%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_redundant_retrieval",
+    "probe": "main",
+    "condition": "native",
+    "historical_answer_visible": "no",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [],
+    "history_answers": [
+      "56.6%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_redundant_retrieval",
+    "probe": "main",
+    "condition": "replay",
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [
+      "2401.18059v1.pdf::page::8::block::0::table::1"
+    ],
+    "history_answers": [
+      "56.6%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "insufficient",
+    "condition": "full_history",
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [],
+    "history_answers": [
+      "19.20%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "insufficient",
+    "condition": "native",
+    "historical_answer_visible": "no",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [],
+    "history_answers": [
+      "19.20%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "insufficient",
+    "condition": "replay",
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [
+      "2401.18059v1.pdf::page::7::block::3::table::1"
+    ],
+    "history_answers": [
+      "19.20%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "sufficient",
+    "condition": "full_history",
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [],
+    "history_answers": [
+      "19.20%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "sufficient",
+    "condition": "native",
+    "historical_answer_visible": "no",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [],
+    "history_answers": [
+      "19.20%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  },
+  {
+    "case_id": "raptor_evidence_reuse",
+    "probe": "sufficient",
+    "condition": "replay",
+    "historical_answer_visible": "yes",
+    "replay_evidence_id_visible": "no",
+    "evidence_content_visible": "no",
+    "replay_ids": [
+      "2401.18059v1.pdf::page::7::block::3::table::1"
+    ],
+    "history_answers": [
+      "19.20%"
+    ],
+    "prompt_source": "initial_decision_prompt.json first react_decision"
+  }
+]

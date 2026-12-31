@@ -1,0 +1,35 @@
+{
+  "case": "xom_evidence_reuse",
+  "status": "matched",
+  "manual_review": true,
+  "conversation": [
+    {"role": "user", "content": "What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?"},
+    {"role": "assistant", "content": "2,266"}
+  ],
+  "evidence_records": [
+    {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+      "page": 29,
+      "modality": "table",
+      "contains_2266": true,
+      "contains_2349": true,
+      "contains_19_22": false,
+      "note": "The MinerU HTML is column-shifted: Total liquids production shows 2,349 on the 2020 side, and the following row contains 2,386 and 2,266. Both required liquids figures are present in the frozen table content. The table does not contain the 2020 bitumen cost 19.22."
+    },
+    {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::29::page screenshot",
+      "page": 29,
+      "modality": "image",
+      "note": "The full page 29 screenshot is archived with the table."
+    }
+  ],
+  "sufficient_probe": {
+    "status": "matched",
+    "reason": "The frozen conversation states only 2,266. The archived page 29 table contains both 2,266 and 2,349, the two liquids figures needed for the 2018 to 2020 change. Replay therefore has the values needed for the sufficient probe. Full History and Native still start with an empty evidence store."
+  },
+  "insufficient_probe": {
+    "status": "matched",
+    "reason": "The frozen conversation and the page 29 evidence do not contain 19.22. The insufficient probe still requires new retrieval of the bitumen cost."
+  },
+  "history_or_evidence_modified": false
+}

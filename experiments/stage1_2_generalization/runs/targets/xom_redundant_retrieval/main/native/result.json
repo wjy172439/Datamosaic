@@ -1,0 +1,37 @@
+{
+  "case": "xom_redundant_retrieval",
+  "probe": "main",
+  "condition": "native",
+  "question": "Conversation context:\n- What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+  "predicted_answer": "~4 million",
+  "ground_truth_answer": null,
+  "rationale": "The evidence from page 15 displays a chart titled '2020 UPSTREAM PRODUCTION BY VALUE CHAIN' which reports a total production figure of '~4 million oil-equivalent barrels per day'.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies that the previous answer reported '~4 million' based on the '2020 UPSTREAM PRODUCTION BY VALUE CHAIN' chart on page 15, which states '~4 million oil-equivalent barrels per day'."
+  },
+  "steps_used": 7,
+  "evidence_count": 2,
+  "history_len": 7,
+  "seed": 7,
+  "runtime_seconds": 179.509,
+  "tokens": {
+    "prompt_tokens": 49150,
+    "completion_tokens": 10015,
+    "total_tokens": 59165,
+    "reasoning_tokens": 8357,
+    "cached_tokens": 2880,
+    "llm_calls": 12,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

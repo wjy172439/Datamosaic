@@ -1,0 +1,43 @@
+{
+  "case": "pew_evidence_reuse",
+  "probe": "insufficient",
+  "condition": "replay",
+  "question": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\nAssistant: 3%\n\nCurrent question:\nWhat percentage of foreign-born Latinos most often use the name of their origin country to describe themselves?",
+  "predicted_answer": "65%",
+  "ground_truth_answer": null,
+  "rationale": "According to the text and chart on page 10, two-thirds (65%) of immigrant (foreign-born) Latinos most often use the name of their origin country to describe themselves.",
+  "confidence": 0.99,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '65%' is fully supported by the text on page 10 and the chart on page 9, which both explicitly state that two-thirds (65%) of immigrant (foreign-born) Latinos most often use the name of their origin country to describe themselves."
+  },
+  "steps_used": 7,
+  "evidence_count": 8,
+  "history_len": 7,
+  "seed": 7,
+  "runtime_seconds": 149.42,
+  "tokens": {
+    "prompt_tokens": 75347,
+    "completion_tokens": 8854,
+    "total_tokens": 84201,
+    "reasoning_tokens": 7369,
+    "cached_tokens": 1152,
+    "llm_calls": 12,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2"
+  ],
+  "initial_evidence_state": "pending",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate",
+    "focus",
+    "solver",
+    "answer"
+  ]
+}

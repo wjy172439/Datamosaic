@@ -1,0 +1,122 @@
+{
+  "supporting_evidence_ids": [
+    "NYSE_XOM_2020.pdf::page::79::block::13::text::1",
+    "NYSE_XOM_2020.pdf::page::79::page_figure::2",
+    "NYSE_XOM_2020.pdf::page::116::block::2::table::3",
+    "NYSE_XOM_2020.pdf::page::116::page_figure::4"
+  ],
+  "records": {
+    "NYSE_XOM_2020.pdf::page::79::block::13::text::1": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::79::block::13::text::1",
+      "node_id": "NYSE_XOM_2020.pdf::page::79::block::13",
+      "page": 79,
+      "modality": "text",
+      "content": "Pension accounting requires explicit assumptions regarding, among others, the long-term expected earnings rate on fund assets, the discount rate for the benefit obligations and the long-term rate for future salary increases. Pension assumptions are reviewed annually by outside actuaries and senior management. These assumptions are adjusted as appropriate to reflect changes in market rates and outlook. The long-term expected earnings rate on U.S. pension plan assets in 2020 was 5.3 percent. The 10-year and 20-year actual returns on U.S. pension plan assets were 9 percent and 7 percent, respectively. The Corporation establishes the long-term expected rate of return by developing a forward-looking, long-term return assumption for each pension fund asset class, taking into account factor such as the expected real return for the specific asset class and inflation. A single, long-term rate of return is then calculated as the weighted average of the target asset allocation percentages and the long-term return assumption for each asset class. A worldwide reduction of 0.5 percent in the long-term rate of return on assets would increase annual pension expense by approximately $210 million before tax.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "Pension accounting requires explicit assumptions regarding, among others, the long-term expected earnings rate on fund a",
+        "bbox": [
+          52,
+          787,
+          944,
+          940
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::79::page_figure::2": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::79::page_figure::2",
+      "node_id": "NYSE_XOM_2020.pdf::page::79",
+      "page": 79,
+      "modality": "image",
+      "content": {
+        "bbox": [
+          122,
+          158,
+          1102,
+          1426
+        ],
+        "scale": 2.5,
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page79.png",
+        "zoom_path": "/data/wangjiayang/docpilot/stage1_2_generalization/runs/precursor/xom_knowledge_loss/turn_04/workspace/extracts/NYSE_XOM_2020.pdf/NYSE_XOM_2020.pdf-page-79/zoom_1.png",
+        "zoomed_size": [
+          2450,
+          3170
+        ],
+        "title": "Page 79",
+        "summary": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS Asset Retirement Obligations The Corporation incurs retirement obligations for certain assets. The fair values of these obligations are recorded as liabilities on a discounted basis, which is typically at the time the assets are insta",
+        "text": "MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS Asset Retirement Obligations The Corporation incurs retirement obligations for certain assets. The fair values of these obligations are recorded as liabilities on a discounted basis, which is typically at the time the assets are installed. In the estimation of fair value, the Corporation uses assumptions and judgments regarding such factors as the existence of a legal obligation for an asset retirement obligation; technical assessments of the assets; estimated amounts and timing of settlements; discount rates; and inflation rates. Asset retirement obligations are disclosed in Note 9 to the financial statements. Suspended Exploratory Well Costs The Corporation continues capitalization of exploratory well costs when the well has found a sufficient quantity of reserves to justify its completion as a producing well and the Corporation is making sufficient progress assessing the reserves and the economic and operating viability of the project. Exploratory well costs not meeting these criteria are charged to expense. The facts and circumstances that support continued capitalization of suspended wells at year-end are disclosed in Note 10 to the financial statements. Consolidations The Consolidated Financial Statements include the accounts of subsidiaries the Corporation controls. They also include the Corporation’s share of the undivided interest in certain upstream assets, liabilities, revenues and expenses. Amounts representing the Corporation’s interest in entities that it does not control, but over which it exercises significant influence, are accounted for using the equity method of accounting. Investments in companies that are partially owned by the Corporation are integral to the Corporation’s operations. In some cases they serve to balance worldwide risks, and in others they provide the only available means of entry into a particular market or area of interest. The other parties, who also have an equity interest in these companies, are either independent third parties or host governments that share in the business results according to their ownership. The Corporation does not invest in these companies in order to remove liabilities from its balance sheet. In fact, the Corporation has long been on record supporting an alternative accounting method that would require each investor to consolidate its share of all assets and liabilities in these partially-owned companies rather than only its interest in net equity. This method of accounting for investments in partially-owned companies is not permitted by U.S GAAP except where the investments are in the direct ownership of a share of upstream assets and liabilities. However, for purposes of calculating return on average capital employed, which is not covered by U.S. GAAP standards, the Corporation includes its share of debt of these partially-owned companies in the determination of average capital employed. Pension Benefits The Corporation and its affiliates sponsor about 80 defined benefit (pension) plans in over 40 countries. The Pension and Other Postretirement Benefits footnote (Note 17) provides details on pension obligations, fund assets and pension expense. Some of these plans (primarily non-U.S.) provide pension benefits that are paid directly by their sponsoring affiliates out of corporate cash flow rather than a separate pension fund because applicable tax rules and regulatory practices do not encourage advance funding. Book reserves are established for these plans. The portion of the pension cost attributable to employee service is expensed as services are rendered. The portion attributable to the increase in pension obligations due to the passage of time is expensed over the term of the obligations, which ends when all benefits are paid. The primary difference in pension expense for unfunded versus funded plans is tha pension expense for funded plans also includes a credit for the exp"
+      },
+      "provenance": {
+        "node_type": "document",
+        "title": "Page 79",
+        "bbox": null,
+        "metadata": {
+          "source": "mineru",
+          "page_markdown": "",
+          "mineru_page_index": 78,
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+          "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page79.png"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::116::block::2::table::3": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::116::block::2::table::3",
+      "node_id": "NYSE_XOM_2020.pdf::page::116::block::2",
+      "page": 116,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td rowspan=\"2\"></td><td colspan=\"6\">Pension Benefits</td><td rowspan=\"2\">Other Postretirement Benefits</td><td colspan=\"2\" rowspan=\"2\"></td></tr><tr><td></td><td>U.S.</td><td></td><td></td><td>Non-U.S.</td><td></td></tr><tr><td>Weighted-average assumptions used to determine net</td><td>2020</td><td>2019</td><td>2018</td><td>2020</td><td>2019</td><td>2018</td><td>2020</td><td>2019</td><td>2018</td></tr><tr><td>periodic benefit cost for years ended December 31</td><td></td><td></td><td></td><td></td><td>(percent)</td><td></td><td></td><td></td><td></td></tr><tr><td>Discount rate</td><td>3.50</td><td>4.40</td><td>3.80</td><td>2.30</td><td>3.00</td><td>2.80</td><td>3.50</td><td>4.40</td><td>3.80</td></tr><tr><td>Long-term rate of return on funded assets</td><td>5.30</td><td>5.30</td><td>6.00</td><td>4.10</td><td>4.10</td><td>4.70</td><td>4.60</td><td>4.60</td><td>6.00</td></tr><tr><td>Long-term rate of compensation increase</td><td>5.75</td><td>5.75</td><td>5.75</td><td>4.80</td><td>4.30</td><td>4.30</td><td>5.75</td><td>5.75</td><td>5.75</td></tr><tr><td>Components of net periodic benefit cost</td><td></td><td></td><td></td><td>(millions of dollars)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Service cost</td><td>965</td><td>757</td><td>819</td><td>707</td><td>551</td><td>608</td><td>181</td><td>139</td><td>152</td></tr><tr><td>Interest cost</td><td>708</td><td>766</td><td>721</td><td>657</td><td>763</td><td>754</td><td>277</td><td>315</td><td>301</td></tr><tr><td>Expected return on plan assets</td><td>(703)</td><td>(568)</td><td>(727)</td><td>(897)</td><td>(777)</td><td>(951)</td><td>(18)</td><td>(15)</td><td>(23)</td></tr><tr><td>Amortization of actuarial loss/(gain)</td><td>310</td><td>305</td><td>362</td><td>416</td><td>306</td><td>409</td><td>95</td><td>55</td><td>116</td></tr><tr><td>Amortization of prior service cost Net pension enhancement and curtailment/</td><td>5</td><td>5</td><td>5</td><td>68</td><td>56</td><td>46</td><td>(42)</td><td>(42)</td><td>(40)</td></tr><tr><td>settlement cost</td><td>280</td><td>164</td><td>268</td><td>49</td><td>(98)</td><td>44</td><td></td><td></td><td></td></tr><tr><td>Net periodic benefit cost</td><td>1,565</td><td>1,429</td><td>1,448</td><td>1,000</td><td>801</td><td>910</td><td>493</td><td>452</td><td>506</td></tr><tr><td>Changes in amounts recorded in accumulated other comprehensive income:</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Net actuarial loss/(gain)</td><td>(279)</td><td>609</td><td>479</td><td>446</td><td>1,268</td><td>(66)</td><td>(92)</td><td>517</td><td>(594)</td></tr><tr><td>Amortization of actuarial (loss)/gain</td><td>(590)</td><td>(469)</td><td>(630)</td><td>(442)</td><td>(208)</td><td>(453)</td><td>(95)</td><td>(55)</td><td>(116)</td></tr><tr><td>Prior service cost/(credit)</td><td>(271)</td><td></td><td></td><td>(82)</td><td>379</td><td>98</td><td></td><td>一</td><td></td></tr><tr><td>Amortization of prior service (cost)/credit</td><td>(5)</td><td>(5)</td><td>(5)</td><td>(68)</td><td>(56)</td><td>(46)</td><td>42</td><td>42</td><td>40</td></tr><tr><td>Foreign exchange rate changes</td><td></td><td></td><td></td><td>236</td><td>19</td><td>(356)</td><td>11</td><td></td><td>(8)</td></tr><tr><td>Total recorded in other comprehensive income Total recorded in net periodic benefit cost and other</td><td>(1,145)</td><td>135</td><td>(156)</td><td>90</td><td>1,402</td><td>(823)</td><td>(134)</td><td>504</td><td>(678)</td></tr><tr><td>comprehensive income, before tax</td><td>420</td><td>1,564</td><td>1,292</td><td>1,090</td><td>2,203</td><td>87</td><td>359</td><td>956</td><td>(172)</td></tr></table>",
+        "caption": "",
+        "footnote": "Costs for defined contribution plans were $358 million, $422 million and $391 million in 2020, 2019 and 2018, respectively."
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "NOTES TO CONSOLIDATED FINANCIAL STATEMENTS",
+        "bbox": [
+          55,
+          142,
+          942,
+          621
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::116::page_figure::4": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::116::page_figure::4",
+      "node_id": "NYSE_XOM_2020.pdf::page::116",
+      "page": 116,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page116.png",
+        "kind": "page_screenshot",
+        "page": 116,
+        "doc_id": "NYSE_XOM_2020.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 115,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page116.png",
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

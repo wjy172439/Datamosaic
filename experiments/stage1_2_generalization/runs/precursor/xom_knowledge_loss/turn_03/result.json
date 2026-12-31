@@ -1,0 +1,36 @@
+{
+  "case": "xom_knowledge_loss",
+  "turn": 3,
+  "question": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: XOM\n\nCurrent question:\nDid the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.",
+  "predicted_answer": "Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020.",
+  "ground_truth_answer": null,
+  "rationale": "According to the 'B. Production Prices and Production Costs' table on page 30, the 'Average production costs, per barrel - bitumen' (Total) was $24.18 during 2019 and $19.22 during 2020, indicating a decrease in cost.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer is fully supported by the evidence. The table 'B. Production Prices and Production Costs' on page 30 clearly shows the 'Average production costs, per barrel - bitumen' (Total) was $24.18 in 2019 and $19.22 in 2020."
+  },
+  "steps_used": 12,
+  "evidence_count": 2,
+  "history_len": 12,
+  "seed": 7,
+  "runtime_seconds": 295.587,
+  "tokens": {
+    "prompt_tokens": 107875,
+    "completion_tokens": 17800,
+    "total_tokens": 125675,
+    "reasoning_tokens": 14967,
+    "cached_tokens": 6336,
+    "llm_calls": 21,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

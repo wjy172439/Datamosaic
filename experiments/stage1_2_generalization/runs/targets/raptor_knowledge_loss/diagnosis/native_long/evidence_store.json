@@ -1,0 +1,284 @@
+{
+  "2401.18059v1.pdf::page::8::text::1": {
+    "evidence_id": "2401.18059v1.pdf::page::8::text::1",
+    "node_id": "2401.18059v1.pdf::page::8",
+    "page": 8,
+    "modality": "mixed",
+    "content": "Model Accuracy (QuALITY) Answer F1 (QASPER) SBERT with RAPTOR 56.6% 36.70% SBERT without RAPTOR 54.9% 36.23% BM25 with RAPTOR 52.1% 27.00% BM25 without RAPTOR 49.9% 26.47% DPR with RAPTOR 54.7% 32.23% DPR without RAPTOR 53.1% 31.70% Retriever GPT-3 F-1 Match GPT-4 F-1 Match UnifiedQA F-1 Match Title + Abstract 25.2 22.2 17.5 BM25 46.6 50.2 26.4 DPR 51.3 53.0 32.1 RAPTOR 53.1 55.7 36.6 Comparison to State-of-the-art Systems Building upon our controlled comparisons, we examine RAPTOR’s performance relative to other state-of-the-art models. As shown in Table 5, RAPTOR with GPT-4 sets a new benchmark on QASPER, with a 55.7% F-1 score, surpassing the CoLT5 XL’s score of 53.9%. In the QuALITY dataset, as shown in Table 7, RAPTOR paired with GPT-4 sets a new stateof-the-art with an accuracy of 82.6%, surpassing the previous best result of 62.3%. In particular, it outperforms CoLISA by 21.5% on QuALITY-HARD, which represents questions that humans took unusually long to correctly answer, requiring rereading parts of the text, difficult reasoning, or both. For the NarrativeQA dataset, as represented in Table 6, RAPTOR paired with UnifiedQA sets Table 4: Comparison of accuracies on the QuAL-ITY dev dataset for two different language models (GPT-3, UnifiedQA 3B) using various retrieval methods. RAPTOR outperforms the baselines of BM25 and DPR by at least 2.0% in accuracy. Model GPT-3 Acc. UnifiedQA Acc. BM25 57.3 49.9 DPR 60.4 53.9 RAPTOR 62.4 56.6 Model F-1 Match LongT5 XL (Guo et al., 2022) 53.1 CoLT5 XL (Ainslie et al., 2023) 53.9 $\\mathbf { R A P T O R } + \\mathbf { G P T } \\mathbf { - } 4$ 55.7 a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UnifiedQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance. 4.1 CONTRIBUTION OF THE TREE STRUCTURE We examine the contribution of each layer of nodes to RAPTOR’s retrieval capabilities. We hypothesized that upper nodes play a crucial role in handling thematic or multi-hop queries requiring a broader understanding of the text. Published as a conference paper at ICLR 2024 8",
+    "provenance": {
+      "node_type": "document",
+      "title": "Page 8",
+      "bbox": null,
+      "metadata": {
+        "source": "mineru",
+        "page_markdown": "",
+        "mineru_page_index": 7,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::8::block::8::text::2": {
+    "evidence_id": "2401.18059v1.pdf::page::8::block::8::text::2",
+    "node_id": "2401.18059v1.pdf::page::8::block::8",
+    "page": 8,
+    "modality": "text",
+    "content": "a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UnifiedQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also ",
+      "bbox": [
+        169,
+        767,
+        826,
+        839
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::8::block::0::table::3": {
+    "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::3",
+    "node_id": "2401.18059v1.pdf::page::8::block::0",
+    "page": 8,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Model</td><td>Accuracy (QuALITY)</td><td>Answer F1 (QASPER)</td></tr><tr><td>SBERT with RAPTOR</td><td>56.6%</td><td>36.70%</td></tr><tr><td>SBERT without RAPTOR</td><td>54.9%</td><td>36.23%</td></tr><tr><td>BM25 with RAPTOR</td><td>52.1%</td><td>27.00%</td></tr><tr><td>BM25 without RAPTOR</td><td>49.9%</td><td>26.47%</td></tr><tr><td>DPR with RAPTOR</td><td>54.7%</td><td>32.23%</td></tr><tr><td>DPR without RAPTOR</td><td>53.1%</td><td>31.70%</td></tr></table>",
+      "caption": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+      "bbox": [
+        250,
+        169,
+        745,
+        272
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::8::block::1::table::4": {
+    "evidence_id": "2401.18059v1.pdf::page::8::block::1::table::4",
+    "node_id": "2401.18059v1.pdf::page::8::block::1",
+    "page": 8,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Retriever</td><td>GPT-3 F-1 Match</td><td>GPT-4 F-1 Match</td><td>UnifiedQA F-1 Match</td></tr><tr><td>Title + Abstract</td><td>25.2</td><td>22.2</td><td>17.5</td></tr><tr><td>BM25</td><td>46.6</td><td>50.2</td><td>26.4</td></tr><tr><td>DPR</td><td>51.3</td><td>53.0</td><td>32.1</td></tr><tr><td>RAPTOR</td><td>53.1</td><td>55.7</td><td>36.6</td></tr></table>",
+      "caption": "Table 3: Controlled comparison of F-1 scores on the QASPER dataset, using three different language models (GPT-3, GPT-4, UnifiedQA 3B) and various retrieval methods. The column ”Title + Abstract” reflects performance when only the title and abstract of the papers are used for context. RAPTOR outperforms the established baselines BM25 and DPR across all tested language models. Specifically, RAPTOR’s F-1 scores are at least 1.8% points higher than DPR and at least 5.3% points higher than BM25.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 3: Controlled comparison of F-1 scores on the QASPER dataset, using three different language models (GPT-3, GPT-4, UnifiedQA 3B) and various retrieval methods. The column ”Title + Abstract” reflects performance when only the title and abstract of the papers are used for context. RAPTOR outperforms the established baselines BM25 and DPR across all tested language models. Specifically, RAPTOR’s F-1 scores are at least 1.8% points higher than DPR and at least 5.3% points higher than BM25.",
+      "bbox": [
+        232,
+        383,
+        761,
+        460
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::8::block::6::table::5": {
+    "evidence_id": "2401.18059v1.pdf::page::8::block::6::table::5",
+    "node_id": "2401.18059v1.pdf::page::8::block::6",
+    "page": 8,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Model</td><td>GPT-3 Acc.</td><td>UnifiedQA Acc.</td></tr><tr><td>BM25</td><td>57.3</td><td>49.9</td></tr><tr><td>DPR</td><td>60.4</td><td>53.9</td></tr><tr><td>RAPTOR</td><td>62.4</td><td>56.6</td></tr></table>",
+      "caption": "",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table on page 8",
+      "bbox": [
+        511,
+        573,
+        805,
+        637
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::8::block::7::table::6": {
+    "evidence_id": "2401.18059v1.pdf::page::8::block::7::table::6",
+    "node_id": "2401.18059v1.pdf::page::8::block::7",
+    "page": 8,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Model</td><td>F-1 Match</td></tr><tr><td>LongT5 XL (Guo et al., 2022)</td><td>53.1</td></tr><tr><td>CoLT5 XL (Ainslie et al., 2023)</td><td>53.9</td></tr><tr><td> $\\mathbf { R A P T O R } + \\mathbf { G P T } \\mathbf { - } 4$ </td><td>55.7</td></tr></table>",
+      "caption": "Table 5: Results on F-1 Match scores of various models on the QASPER dataset.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 5: Results on F-1 Match scores of various models on the QASPER dataset.",
+      "bbox": [
+        511,
+        689,
+        805,
+        755
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::9::text::7": {
+    "evidence_id": "2401.18059v1.pdf::page::9::text::7",
+    "node_id": "2401.18059v1.pdf::page::9",
+    "page": 9,
+    "modality": "mixed",
+    "content": "Model ROUGE-L BLEU-1 BLEU-4 METEOR BiDAF (Kočiskò et al., 2018) 6.2 5.7 0.3 3.7 BM25 + BERT (Mou et al., 2020) 15.5 14.5 1.4 5.0 Recursively Summarizing Books (Wu et al., 2021) 21.6 22.3 4.2 10.6 Retriever + Reader (Izacard & Grave, 2022) 32.0 35.3 7.5 11.1 RAPTOR + UnifiedQA 30.8 23.5 6.4 19.1 Model Accuracy Test Set Hard Subset Longformer-base (Beltagy et al., 2020) 39.5 35.3 DPR and DeBERTaV3-large (Pang et al., 2022) 55.4 46.1 CoLISA (DeBERTaV3-large) (Dong et al., 2023a) 62.3 54.7 RAPTOR + GPT-4 82.6 76.2 Layers Queried / Start Layer Layer 0 (Leaf Nodes) Layer 1 Layer 2 1 layer 57.9 57.8 57.9 2 layers 52.6 63.15 3 layers 73.68 We validated this hypothesis both quantitatively and qualitatively. We present qualitative analysis in appendix G. To quantitatively understand the contribution of the upper-level nodes, we used stories from the QuALITY dataset. The RAPTOR tree is built for each of these stories, as described in Section 3. However, during retrieval, we limit the search to different subsets of layers. For example, we exclusively retrieve from the leaf nodes and each upper layer, as well as from different contiguous subsets of the layers. We show findings specific to one story in Table 8, revealing that a full-tree search, utilizing all layers, outperformed retrieval strategies that focused only on specific layers. These findings highlight the importance of the full tree structure in RAPTOR. By providing both the original text and higher-level summaries for retrieval, RAPTOR can effectively handle a wider range of questions, from higher-order thematic queries to detail-oriented questions. Detailed results for additional stories and an ablation study on layer contributions can be found in Appendix I. 5 CONCLUSION In this paper, we have presented RAPTOR, a novel tree-based retrieval system that augments the parametric knowledge of large language models with contextual information at various levels of abstraction. By employing recursive clustering and summarization techniques, RAPTOR creates a hierarchical tree structure that is capable of synthesizing information across various sections of the retrieval corpora. During the query phase, RAPTOR leverages this tree structure for more effective retrieval. Our controlled experiments demonstrated that RAPTOR not only outperforms traditional retrieval methods but also sets new performance benchmarks on several question-answering tasks. Published as a conference paper at ICLR 2024 9",
+    "provenance": {
+      "node_type": "document",
+      "title": "Page 9",
+      "bbox": null,
+      "metadata": {
+        "source": "mineru",
+        "page_markdown": "",
+        "mineru_page_index": 8,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page9.png"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::9::block::0::table::8": {
+    "evidence_id": "2401.18059v1.pdf::page::9::block::0::table::8",
+    "node_id": "2401.18059v1.pdf::page::9::block::0",
+    "page": 9,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>Model</td><td>ROUGE-L</td><td>BLEU-1</td><td>BLEU-4</td><td>METEOR</td></tr><tr><td>BiDAF (Kočiskò et al., 2018)</td><td>6.2</td><td>5.7</td><td>0.3</td><td>3.7</td></tr><tr><td>BM25 + BERT (Mou et al., 2020)</td><td>15.5</td><td>14.5</td><td>1.4</td><td>5.0</td></tr><tr><td>Recursively Summarizing Books (Wu et al., 2021)</td><td>21.6</td><td>22.3</td><td>4.2</td><td>10.6</td></tr><tr><td>Retriever + Reader (Izacard &amp; Grave, 2022)</td><td>32.0</td><td>35.3</td><td>7.5</td><td>11.1</td></tr><tr><td>RAPTOR + UnifiedQA</td><td>30.8</td><td>23.5</td><td>6.4</td><td>19.1</td></tr></table>",
+      "caption": "Table 6: Performance comparison on the NarrativeQA dataset across multiple models, focusing on four metrics: ROUGE-L, BLEU-1, BLEU-4, and METEOR. RAPTOR, when paired with UnifiedQA 3B, not only surpasses retrieval methods like BM25 and DPR but also sets a new state-ofthe-art in the METEOR metric.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 6: Performance comparison on the NarrativeQA dataset across multiple models, focusing on four metrics: ROUGE-L, BLEU-1, BLEU-4, and METEOR. RAPTOR, when paired with UnifiedQA 3B, not only surpasses retrieval methods like BM25 and DPR but also sets a new state-ofthe-art in the METEOR metric.",
+      "bbox": [
+        179,
+        169,
+        813,
+        258
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::9::block::1::table::9": {
+    "evidence_id": "2401.18059v1.pdf::page::9::block::1::table::9",
+    "node_id": "2401.18059v1.pdf::page::9::block::1",
+    "page": 9,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td rowspan=\"2\">Model</td><td colspan=\"2\">Accuracy</td></tr><tr><td>Test Set</td><td>Hard Subset</td></tr><tr><td>Longformer-base (Beltagy et al., 2020)</td><td>39.5</td><td>35.3</td></tr><tr><td>DPR and DeBERTaV3-large (Pang et al., 2022)</td><td>55.4</td><td>46.1</td></tr><tr><td>CoLISA (DeBERTaV3-large) (Dong et al., 2023a)</td><td>62.3</td><td>54.7</td></tr><tr><td>RAPTOR + GPT-4</td><td>82.6</td><td>76.2</td></tr></table>",
+      "caption": "Table 7: Accuracies of the QuALITY dataset on both the overall test set and the more challenging hard subset. GPT-4 with RAPTOR sets a new state-of-the-art.",
+      "footnote": ""
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "Table 7: Accuracies of the QuALITY dataset on both the overall test set and the more challenging hard subset. GPT-4 with RAPTOR sets a new state-of-the-art.",
+      "bbox": [
+        254,
+        323,
+        738,
+        420
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::10::block::1::text::10": {
+    "evidence_id": "2401.18059v1.pdf::page::10::block::1::text::10",
+    "node_id": "2401.18059v1.pdf::page::10::block::1",
+    "page": 10,
+    "modality": "text",
+    "content": "Language Models for QA and Summarization Four language models are used in our RAPTOR experiments: GPT-3 and GPT-4 for QA tasks, and GPT-3.5-turbo for summarization. The gpt-3, gpt-4, and gpt-3.5-turbo models can be accessed via API calls (OpenAI API). UnifiedQA, which is used for QA tasks, is publicly available at Hugging Face.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "Language Models for QA and Summarization Four language models are used in our RAPTOR experiments: GPT-3 and GPT-4 for QA",
+      "bbox": [
+        169,
+        133,
+        825,
+        191
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  },
+  "2401.18059v1.pdf::page::10::block::2::text::11": {
+    "evidence_id": "2401.18059v1.pdf::page::10::block::2::text::11",
+    "node_id": "2401.18059v1.pdf::page::10::block::2",
+    "page": 10,
+    "modality": "text",
+    "content": "Evaluation Datasets The three evaluation datasets used in our experiments—QuALITY, QASPER, and NarrativeQA—are all publicly accessible. These datasets ensure that the retrieval and QA tests conducted in this study can be replicated.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "Evaluation Datasets The three evaluation datasets used in our experiments—QuALITY, QASPER, and NarrativeQA—are all publi",
+      "bbox": [
+        169,
+        205,
+        826,
+        250
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+      },
+      "doc_id": "2401.18059v1.pdf"
+    },
+    "confidence": 1.0
+  }
+}

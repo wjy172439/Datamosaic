@@ -1,0 +1,1592 @@
+{
+  "question": "Conversation context:\n- What chunk length does RAPTOR use when it segments the retrieval corpus?\n- Which language model does RAPTOR use to generate cluster summaries in the experiments?\n- What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\n- In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?\n\nCurrent question:\nWhat is R7K?",
+  "document_ids": [
+    "2401.18059v1.pdf"
+  ],
+  "current_plan": [],
+  "history": [
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The user is asking for the definition or context of 'R7K' in the document. I need to search the document to find mentions of 'R7K'. Since the document is 23 pages long, I will use the navigate action to search across pages 1-23 for this term.",
+        "args": {
+          "query": "What is R7K?",
+          "pages": "1-23"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 1-10 and found 0 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "What is R7K?",
+          "modal": "image",
+          "target_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "page_set": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "candidate_pages": [],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          ],
+          "reason": "The term 'R7K' does not appear in any of the provided pages of the document. The document focuses on RAPTOR, RAG, and datasets like QuALITY, QASPER, and NaturalQs, but contains no mention of 'R7K'.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [],
+            "reason": "The term 'R7K' does not appear in any of the provided pages of the document. The document focuses on RAPTOR, RAG, and datasets like QuALITY, QASPER, and NaturalQs, but contains no mention of 'R7K'.",
+            "need_more_pages": false
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The previous navigation covered pages 1-10 and found no mention of 'R7K'. The document has 23 pages in total. I need to continue navigating the remaining pages to find any reference to 'R7K'. I will navigate pages 11-20 next.",
+        "args": {
+          "query": "R7K",
+          "pages": "11-20"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 11-20 and found 0 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "R7K",
+          "modal": "image",
+          "target_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "page_set": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "candidate_pages": [],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              21,
+              22,
+              23
+            ]
+          ],
+          "reason": "The term 'R7K' does not appear in the text or visual content of the provided pages (11-20). These pages primarily contain references and appendices (A-H) discussing scalability, ablation studies, dataset statistics, and qualitative analysis, but none mention 'R7K'.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [],
+            "reason": "The term 'R7K' does not appear in the text or visual content of the provided pages (11-20). These pages primarily contain references and appendices (A-H) discussing scalability, ablation studies, dataset statistics, and qualitative analysis, but none mention 'R7K'.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The previous navigation steps covered pages 1-20 and did not find the term 'R7K'. The document has 23 pages in total, and the remaining pending pages are 21, 22, and 23. I need to navigate these remaining pages to check if 'R7K' is mentioned before concluding the search or attempting to answer.",
+        "args": {
+          "query": "Find mentions of R7K or any related terms to understand what R7K refers to in the context of the paper.",
+          "pages": "21-23"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 21-23 and found 0 candidate pages.",
+        "payload": {
+          "mode": "page_level",
+          "query": "Find mentions of R7K or any related terms to understand what R7K refers to in the context of the paper.",
+          "modal": "image",
+          "target_pages": [
+            21,
+            22,
+            23
+          ],
+          "page_set": [
+            21,
+            22,
+            23
+          ],
+          "candidate_pages": [],
+          "verified_pages": [],
+          "pending_page_sets": [],
+          "reason": "None of the provided pages (21, 22, 23) contain mentions of 'R7K' or related terms. The pages focus on layer analysis, node retrieval percentages, and QuALITY dataset excerpts. Further pages are needed to find the definition or context of R7K.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [],
+            "reason": "None of the provided pages (21, 22, 23) contain mentions of 'R7K' or related terms. The pages focus on layer analysis, node retrieval percentages, and QuALITY dataset excerpts. Further pages are needed to find the definition or context of R7K.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "I have already inspected pages 1-23 and did not find 'R7K'. Since 'navigate' is the only available action, I will force a refresh of all pages to ensure I haven't missed any mention of 'R7K' in the text, tables, or references, refining the search to look for partial matches or context clues.",
+        "args": {
+          "query": "Find any mention of R7K, R7k, or related terms in the document, including abbreviations, dataset names, or model identifiers.",
+          "pages": "1-23",
+          "force_refresh": true,
+          "refresh_reason": "missing_critical_evidence"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 1-10 and found 0 candidate pages.",
+        "payload": {
+          "mode": "page_level",
+          "query": "Find any mention of R7K, R7k, or related terms in the document, including abbreviations, dataset names, or model identifiers.",
+          "modal": "image",
+          "target_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "page_set": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "candidate_pages": [],
+          "verified_pages": [],
+          "pending_page_sets": [],
+          "reason": "The term 'R7K' is not found in the currently visible pages (1-3). It may be a specific dataset, model identifier, or abbreviation mentioned later in the experimental setup or appendix. Further pages are needed to locate this term.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": true,
+            "approved": false,
+            "refresh_reason": "missing_critical_evidence",
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh denied: checklist condition 'missing_critical_evidence' not met."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [],
+            "reason": "The term 'R7K' is not found in the currently visible pages (1-3). It may be a specific dataset, model identifier, or abbreviation mentioned later in the experimental setup or appendix. Further pages are needed to locate this term.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "I have already navigated pages 1-23 and did not find 'R7K'. Since 'navigate' is the only available action and the evidence is still missing, I will force a refresh of the entire document to check if 'R7K' was missed due to parsing or OCR issues, or if it appears in a different context.",
+        "args": {
+          "query": "Search for R7K, looking closely at tables, figures, and appendices for any missed mentions or OCR errors.",
+          "pages": "1-23",
+          "force_refresh": true,
+          "refresh_reason": "missing_critical_evidence"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 1-10 and found 0 candidate pages.",
+        "payload": {
+          "mode": "page_level",
+          "query": "Search for R7K, looking closely at tables, figures, and appendices for any missed mentions or OCR errors.",
+          "modal": "image",
+          "target_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "page_set": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "candidate_pages": [],
+          "verified_pages": [],
+          "pending_page_sets": [],
+          "reason": "The term 'R7K' does not appear in the visible text or figures of pages 1-10, which primarily contain the introduction, related work, and methods sections. The query suggests looking for it in tables, figures, or appendices, which are likely located in later pages of the document. Therefore, more pages are needed to locate the specific mention or potential OCR error related to 'R7K'.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": true,
+            "approved": false,
+            "refresh_reason": "missing_critical_evidence",
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh denied: checklist condition 'missing_critical_evidence' not met."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [],
+            "reason": "The term 'R7K' does not appear in the visible text or figures of pages 1-10, which primarily contain the introduction, related work, and methods sections. The query suggests looking for it in tables, figures, or appendices, which are likely located in later pages of the document. Therefore, more pages are needed to locate the specific mention or potential OCR error related to 'R7K'.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The previous navigation steps repeatedly checked pages 1-10 without finding 'R7K', and also checked 11-23. The term 'R7K' might be a typo for '7K' (related to chunk length or token limits mentioned in the context) or might have been missed due to OCR/parsing issues. Since `navigate` is the only available action and evidence is still missing, I will force a refresh of the entire document (pages 1-23) with a broader query to look for 'R7K', '7K', or related dataset/model terms to ensure nothing was missed.",
+        "args": {
+          "query": "Search for R7K, 7K, or any definition of R7K, including chunk lengths, dataset names, or model identifiers in text, tables, or appendices.",
+          "pages": "1-23",
+          "force_refresh": true,
+          "refresh_reason": "missing_critical_evidence"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 1-10 and found 7 candidate pages.",
+        "payload": {
+          "mode": "page_level",
+          "query": "Search for R7K, 7K, or any definition of R7K, including chunk lengths, dataset names, or model identifiers in text, tables, or appendices.",
+          "modal": "image",
+          "target_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "page_set": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "candidate_pages": [
+            {
+              "page": 4,
+              "confidence": 0.5
+            },
+            {
+              "page": 5,
+              "confidence": 0.5
+            },
+            {
+              "page": 6,
+              "confidence": 0.5
+            },
+            {
+              "page": 7,
+              "confidence": 0.5
+            },
+            {
+              "page": 8,
+              "confidence": 0.5
+            },
+            {
+              "page": 9,
+              "confidence": 0.5
+            },
+            {
+              "page": 10,
+              "confidence": 0.5
+            }
+          ],
+          "verified_pages": [],
+          "pending_page_sets": [],
+          "reason": "The term 'R7K' was not found in pages 1-3. It may appear in later sections such as experiments, results tables, or appendices. Selecting pages 4-10 to continue searching for any definition of R7K, 7K, or related dataset/model identifiers.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": true,
+            "approved": false,
+            "refresh_reason": "missing_critical_evidence",
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh denied: checklist condition 'missing_critical_evidence' not met."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [
+              {
+                "page": 4,
+                "confidence": 0.5
+              },
+              {
+                "page": 5,
+                "confidence": 0.5
+              },
+              {
+                "page": 6,
+                "confidence": 0.5
+              },
+              {
+                "page": 7,
+                "confidence": 0.5
+              },
+              {
+                "page": 8,
+                "confidence": 0.5
+              },
+              {
+                "page": 9,
+                "confidence": 0.5
+              },
+              {
+                "page": 10,
+                "confidence": 0.5
+              }
+            ],
+            "reason": "The term 'R7K' was not found in pages 1-3. It may appear in later sections such as experiments, results tables, or appendices. Selecting pages 4-10 to continue searching for any definition of R7K, 7K, or related dataset/model identifiers.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "extract",
+        "agent_role": "extract",
+        "intent": "The previous navigation steps have covered pages 1-23 and identified pages 4-10 as candidate pages. Since 'R7K' was not explicitly found in the navigation summaries, I will now use the extract tool on these candidate pages to deeply inspect the text, tables, and figures for any mention of 'R7K', '7K', or related dataset/model identifiers.",
+        "args": {
+          "pages": "4-10",
+          "instruction": "Extract any mention of R7K, 7K, or related dataset/model identifiers. Look for definitions, abbreviations, or context explaining what R7K is.",
+          "max_pages": 4,
+          "tool_name": "extract"
+        }
+      },
+      "observation": {
+        "action_type": "extract",
+        "success": false,
+        "message": "Extracted targeted evidence from 4 page(s).",
+        "payload": {
+          "mode": "page_pipeline",
+          "pages": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "evidence_ids": [],
+          "figure_refs": [],
+          "selected_candidate_ids": [],
+          "candidate_selection_decisions": [
+            {
+              "page": 4,
+              "selected_candidate_ids": [],
+              "reason": "None of the provided candidates contain any mention of 'R7K', '7K', or related dataset/model identifiers."
+            },
+            {
+              "page": 5,
+              "selected_candidate_ids": [],
+              "reason": "None of the provided candidates contain any mention of 'R7K', '7K', or related dataset/model identifiers."
+            },
+            {
+              "page": 6,
+              "selected_candidate_ids": [],
+              "reason": "None of the provided candidates contain any mention of 'R7K', '7K', or related dataset/model identifiers."
+            },
+            {
+              "page": 7,
+              "selected_candidate_ids": [],
+              "reason": "None of the provided candidates contain any mention of 'R7K', '7K', or related dataset/model identifiers."
+            }
+          ],
+          "operations": []
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "extract",
+        "agent_role": "extract",
+        "intent": "The term 'R7K' was not found in pages 1-7. The candidate pages identified by navigation include 8, 9, and 10, which have not yet been extracted. I will extract these remaining candidate pages to search for 'R7K' or related terms.",
+        "args": {
+          "pages": "8-10",
+          "instruction": "Extract any mention of 'R7K', '7K', or related dataset/model identifiers, including definitions, tables, or figures.",
+          "tool_name": "extract"
+        }
+      },
+      "observation": {
+        "action_type": "extract",
+        "success": true,
+        "message": "Extracted targeted evidence from 3 page(s).",
+        "payload": {
+          "mode": "page_pipeline",
+          "pages": [
+            8,
+            9,
+            10
+          ],
+          "evidence_ids": [
+            "2401.18059v1.pdf::page::8::text::1",
+            "2401.18059v1.pdf::page::8::block::8::text::2",
+            "2401.18059v1.pdf::page::8::block::0::table::3",
+            "2401.18059v1.pdf::page::8::block::1::table::4",
+            "2401.18059v1.pdf::page::8::block::6::table::5",
+            "2401.18059v1.pdf::page::8::block::7::table::6",
+            "2401.18059v1.pdf::page::9::text::7",
+            "2401.18059v1.pdf::page::9::block::0::table::8",
+            "2401.18059v1.pdf::page::9::block::1::table::9",
+            "2401.18059v1.pdf::page::10::block::1::text::10",
+            "2401.18059v1.pdf::page::10::block::2::text::11"
+          ],
+          "figure_refs": [],
+          "selected_candidate_ids": [
+            "page8::text::8",
+            "page8::text::8",
+            "page8::table::0",
+            "page8::table::1",
+            "page8::table::6",
+            "page8::table::7",
+            "page9::text::9",
+            "page9::table::0",
+            "page9::table::1",
+            "page10::text::1",
+            "page10::text::2"
+          ],
+          "candidate_selection_decisions": [
+            {
+              "page": 8,
+              "selected_candidate_ids": [
+                "page8::text::8",
+                "page8::text::8",
+                "page8::table::0",
+                "page8::table::1",
+                "page8::table::6",
+                "page8::table::7"
+              ],
+              "reason": "The text contains no mentions of 'R7K' or '7K', but it extensively details other dataset/model identifiers (e.g., QuALITY, QASPER, NarrativeQA, RAPTOR, GPT-3/4, UnifiedQA, SBERT, BM25, DPR, CoLT5, LongT5, CoLISA, BiDAF, Longformer, DeBERTaV3). The selected tables and reproducibility statement explicitly list and evaluate these models and datasets."
+            },
+            {
+              "page": 9,
+              "selected_candidate_ids": [
+                "page9::text::9",
+                "page9::table::0",
+                "page9::table::1"
+              ],
+              "reason": "The text contains no mentions of 'R7K' or '7K', but it extensively details other dataset/model identifiers (e.g., QuALITY, QASPER, NarrativeQA, RAPTOR, GPT-3/4, UnifiedQA, SBERT, BM25, DPR, CoLT5, LongT5, CoLISA, BiDAF, Longformer, DeBERTaV3). The selected tables and reproducibility statement explicitly list and evaluate these models and datasets."
+            },
+            {
+              "page": 10,
+              "selected_candidate_ids": [
+                "page10::text::1",
+                "page10::text::2"
+              ],
+              "reason": "The text contains no mentions of 'R7K' or '7K', but it extensively details other dataset/model identifiers (e.g., QuALITY, QASPER, NarrativeQA, RAPTOR, GPT-3/4, UnifiedQA, SBERT, BM25, DPR, CoLT5, LongT5, CoLISA, BiDAF, Longformer, DeBERTaV3). The selected tables and reproducibility statement explicitly list and evaluate these models and datasets."
+            }
+          ],
+          "operations": [
+            {
+              "tool": "extract_text",
+              "page": 8,
+              "candidate_id": "page8::text::8",
+              "node_id": "2401.18059v1.pdf::page::8",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::text::1"
+            },
+            {
+              "tool": "extract_text",
+              "page": 8,
+              "candidate_id": "page8::text::8",
+              "node_id": "2401.18059v1.pdf::page::8::block::8",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::block::8::text::2"
+            },
+            {
+              "tool": "extract_table",
+              "page": 8,
+              "candidate_id": "page8::table::0",
+              "node_id": "2401.18059v1.pdf::page::8::block::0",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::3"
+            },
+            {
+              "tool": "extract_table",
+              "page": 8,
+              "candidate_id": "page8::table::1",
+              "node_id": "2401.18059v1.pdf::page::8::block::1",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::block::1::table::4"
+            },
+            {
+              "tool": "extract_table",
+              "page": 8,
+              "candidate_id": "page8::table::6",
+              "node_id": "2401.18059v1.pdf::page::8::block::6",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::block::6::table::5"
+            },
+            {
+              "tool": "extract_table",
+              "page": 8,
+              "candidate_id": "page8::table::7",
+              "node_id": "2401.18059v1.pdf::page::8::block::7",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::8::block::7::table::6"
+            },
+            {
+              "tool": "extract_text",
+              "page": 9,
+              "candidate_id": "page9::text::9",
+              "node_id": "2401.18059v1.pdf::page::9",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::9::text::7"
+            },
+            {
+              "tool": "extract_table",
+              "page": 9,
+              "candidate_id": "page9::table::0",
+              "node_id": "2401.18059v1.pdf::page::9::block::0",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::9::block::0::table::8"
+            },
+            {
+              "tool": "extract_table",
+              "page": 9,
+              "candidate_id": "page9::table::1",
+              "node_id": "2401.18059v1.pdf::page::9::block::1",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::9::block::1::table::9"
+            },
+            {
+              "tool": "extract_text",
+              "page": 10,
+              "candidate_id": "page10::text::1",
+              "node_id": "2401.18059v1.pdf::page::10::block::1",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::10::block::1::text::10"
+            },
+            {
+              "tool": "extract_text",
+              "page": 10,
+              "candidate_id": "page10::text::2",
+              "node_id": "2401.18059v1.pdf::page::10::block::2",
+              "success": true,
+              "evidence_id": "2401.18059v1.pdf::page::10::block::2::text::11"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "answer",
+        "agent_role": "answer",
+        "intent": "I have exhaustively navigated all pages in the document (1-23) and extracted content from pages 4-10, but found no mention of 'R7K' anywhere in the text, tables, or figures. Since the document has been fully explored and the term does not appear, I will use the answer tool to generate a response stating that 'R7K' is not mentioned in the provided document.",
+        "args": {
+          "instruction": "Answer the question 'What is R7K?' based on the provided evidence. If the term 'R7K' is not mentioned or defined anywhere in the document, state clearly that it is not found in the provided text."
+        }
+      },
+      "observation": {
+        "action_type": "answer",
+        "success": true,
+        "message": "Candidate answer drafted and queued for self-verification. Answer preview: Not found in the provided text.",
+        "payload": {
+          "candidate_answer": {
+            "answer": "Not found in the provided text.",
+            "rationale": "The provided evidence does not mention or define the term 'R7K' anywhere in the text or tables.",
+            "supporting_evidence_ids": [
+              "2401.18059v1.pdf::page::8::text::1",
+              "2401.18059v1.pdf::page::8::block::8::text::2",
+              "2401.18059v1.pdf::page::8::block::0::table::3",
+              "2401.18059v1.pdf::page::8::block::1::table::4",
+              "2401.18059v1.pdf::page::8::block::6::table::5",
+              "2401.18059v1.pdf::page::8::block::7::table::6",
+              "2401.18059v1.pdf::page::9::text::7",
+              "2401.18059v1.pdf::page::9::block::0::table::8",
+              "2401.18059v1.pdf::page::9::block::1::table::9",
+              "2401.18059v1.pdf::page::10::block::1::text::10",
+              "2401.18059v1.pdf::page::10::block::2::text::11"
+            ],
+            "confidence": 1.0
+          },
+          "question": "Conversation context:\n- What chunk length does RAPTOR use when it segments the retrieval corpus?\n- Which language model does RAPTOR use to generate cluster summaries in the experiments?\n- What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\n- In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?\n\nCurrent question:\nWhat is R7K?",
+          "supporting_evidence_count": 11,
+          "supporting_evidence_ids": [
+            "2401.18059v1.pdf::page::8::text::1",
+            "2401.18059v1.pdf::page::8::block::8::text::2",
+            "2401.18059v1.pdf::page::8::block::0::table::3",
+            "2401.18059v1.pdf::page::8::block::1::table::4",
+            "2401.18059v1.pdf::page::8::block::6::table::5",
+            "2401.18059v1.pdf::page::8::block::7::table::6",
+            "2401.18059v1.pdf::page::9::text::7",
+            "2401.18059v1.pdf::page::9::block::0::table::8",
+            "2401.18059v1.pdf::page::9::block::1::table::9",
+            "2401.18059v1.pdf::page::10::block::1::text::10",
+            "2401.18059v1.pdf::page::10::block::2::text::11"
+          ],
+          "answer_summary": {
+            "answer_preview": "Not found in the provided text.",
+            "confidence": 1.0,
+            "has_execute_result": false,
+            "generation_source": "answer_generation"
+          },
+          "next_task": {
+            "action_type": "analyze",
+            "reason": "Check whether the drafted answer is fully supported by the collected evidence."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "analyze",
+        "agent_role": "analyze",
+        "intent": "The document has been fully searched (pages 1-23) and the term 'R7K' was not found. An answer stating it is not found in the provided text has been drafted. Since all pages are covered and no pending page sets remain, the next required step according to the strict dependencies is to run 'analyze' to verify the drafted answer before finalizing it.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "analyze",
+        "success": true,
+        "message": "The term 'R7K' is not mentioned or defined anywhere in the provided text from the RAPTOR paper. The candidate answer correctly identifies that the information is not found in the provided text, which is the appropriate response when the requested entity does not exist within the document's scope.",
+        "payload": {
+          "task": "self_verification",
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The term 'R7K' is not mentioned or defined anywhere in the provided text from the RAPTOR paper. The candidate answer correctly identifies that the information is not found in the provided text, which is the appropriate response when the requested entity does not exist within the document's scope."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "finish",
+        "agent_role": "finish",
+        "intent": "Automatically finishing after the run reached a terminal state.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "finish",
+        "success": true,
+        "message": "Finish executed after answer and verification were available.",
+        "payload": {
+          "reason": "Automatically finishing after the run reached a terminal state.",
+          "candidate_answer": {
+            "answer": "Not found in the provided text.",
+            "rationale": "The provided evidence does not mention or define the term 'R7K' anywhere in the text or tables.",
+            "supporting_evidence_ids": [
+              "2401.18059v1.pdf::page::8::text::1",
+              "2401.18059v1.pdf::page::8::block::8::text::2",
+              "2401.18059v1.pdf::page::8::block::0::table::3",
+              "2401.18059v1.pdf::page::8::block::1::table::4",
+              "2401.18059v1.pdf::page::8::block::6::table::5",
+              "2401.18059v1.pdf::page::8::block::7::table::6",
+              "2401.18059v1.pdf::page::9::text::7",
+              "2401.18059v1.pdf::page::9::block::0::table::8",
+              "2401.18059v1.pdf::page::9::block::1::table::9",
+              "2401.18059v1.pdf::page::10::block::1::text::10",
+              "2401.18059v1.pdf::page::10::block::2::text::11"
+            ],
+            "confidence": 1.0
+          },
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The term 'R7K' is not mentioned or defined anywhere in the provided text from the RAPTOR paper. The candidate answer correctly identifies that the information is not found in the provided text, which is the appropriate response when the requested entity does not exist within the document's scope."
+          },
+          "done": true
+        }
+      }
+    }
+  ],
+  "evidence_store": {
+    "2401.18059v1.pdf::page::8::text::1": {
+      "evidence_id": "2401.18059v1.pdf::page::8::text::1",
+      "node_id": "2401.18059v1.pdf::page::8",
+      "page": 8,
+      "modality": "mixed",
+      "content": "Model Accuracy (QuALITY) Answer F1 (QASPER) SBERT with RAPTOR 56.6% 36.70% SBERT without RAPTOR 54.9% 36.23% BM25 with RAPTOR 52.1% 27.00% BM25 without RAPTOR 49.9% 26.47% DPR with RAPTOR 54.7% 32.23% DPR without RAPTOR 53.1% 31.70% Retriever GPT-3 F-1 Match GPT-4 F-1 Match UnifiedQA F-1 Match Title + Abstract 25.2 22.2 17.5 BM25 46.6 50.2 26.4 DPR 51.3 53.0 32.1 RAPTOR 53.1 55.7 36.6 Comparison to State-of-the-art Systems Building upon our controlled comparisons, we examine RAPTOR’s performance relative to other state-of-the-art models. As shown in Table 5, RAPTOR with GPT-4 sets a new benchmark on QASPER, with a 55.7% F-1 score, surpassing the CoLT5 XL’s score of 53.9%. In the QuALITY dataset, as shown in Table 7, RAPTOR paired with GPT-4 sets a new stateof-the-art with an accuracy of 82.6%, surpassing the previous best result of 62.3%. In particular, it outperforms CoLISA by 21.5% on QuALITY-HARD, which represents questions that humans took unusually long to correctly answer, requiring rereading parts of the text, difficult reasoning, or both. For the NarrativeQA dataset, as represented in Table 6, RAPTOR paired with UnifiedQA sets Table 4: Comparison of accuracies on the QuAL-ITY dev dataset for two different language models (GPT-3, UnifiedQA 3B) using various retrieval methods. RAPTOR outperforms the baselines of BM25 and DPR by at least 2.0% in accuracy. Model GPT-3 Acc. UnifiedQA Acc. BM25 57.3 49.9 DPR 60.4 53.9 RAPTOR 62.4 56.6 Model F-1 Match LongT5 XL (Guo et al., 2022) 53.1 CoLT5 XL (Ainslie et al., 2023) 53.9 $\\mathbf { R A P T O R } + \\mathbf { G P T } \\mathbf { - } 4$ 55.7 a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UnifiedQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance. 4.1 CONTRIBUTION OF THE TREE STRUCTURE We examine the contribution of each layer of nodes to RAPTOR’s retrieval capabilities. We hypothesized that upper nodes play a crucial role in handling thematic or multi-hop queries requiring a broader understanding of the text. Published as a conference paper at ICLR 2024 8",
+      "provenance": {
+        "node_type": "document",
+        "title": "Page 8",
+        "bbox": null,
+        "metadata": {
+          "source": "mineru",
+          "page_markdown": "",
+          "mineru_page_index": 7,
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+          "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page8.png"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::block::8::text::2": {
+      "evidence_id": "2401.18059v1.pdf::page::8::block::8::text::2",
+      "node_id": "2401.18059v1.pdf::page::8::block::8",
+      "page": 8,
+      "modality": "text",
+      "content": "a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also employs UnifiedQA, RAPTOR outperforms it on all metrics. While Wu et al. (2021) rely solely on the summary in the top root node of the tree structure, RAPTOR benefits from its intermediate layers and clustering approaches, which allows it to capture a range of information, from general themes to specific details, contributing to its overall strong performance.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "a new state-of-the-art METEOR score. When compared to the recursively summarizing model by Wu et al. (2021), which also ",
+        "bbox": [
+          169,
+          767,
+          826,
+          839
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::block::0::table::3": {
+      "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::3",
+      "node_id": "2401.18059v1.pdf::page::8::block::0",
+      "page": 8,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td>Model</td><td>Accuracy (QuALITY)</td><td>Answer F1 (QASPER)</td></tr><tr><td>SBERT with RAPTOR</td><td>56.6%</td><td>36.70%</td></tr><tr><td>SBERT without RAPTOR</td><td>54.9%</td><td>36.23%</td></tr><tr><td>BM25 with RAPTOR</td><td>52.1%</td><td>27.00%</td></tr><tr><td>BM25 without RAPTOR</td><td>49.9%</td><td>26.47%</td></tr><tr><td>DPR with RAPTOR</td><td>54.7%</td><td>32.23%</td></tr><tr><td>DPR without RAPTOR</td><td>53.1%</td><td>31.70%</td></tr></table>",
+        "caption": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table 2: QuALITY and QASPER Performance With + Without RAPTOR: Performance comparison across the QuALITY and QASPER datasets of various retrieval methods (SBERT, BM25, DPR) with and without RAPTOR. UnifiedQA-3B is used as the language model. RAPTOR outperforms baselines of each respective retrieval method for both datasets.",
+        "bbox": [
+          250,
+          169,
+          745,
+          272
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::block::1::table::4": {
+      "evidence_id": "2401.18059v1.pdf::page::8::block::1::table::4",
+      "node_id": "2401.18059v1.pdf::page::8::block::1",
+      "page": 8,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td>Retriever</td><td>GPT-3 F-1 Match</td><td>GPT-4 F-1 Match</td><td>UnifiedQA F-1 Match</td></tr><tr><td>Title + Abstract</td><td>25.2</td><td>22.2</td><td>17.5</td></tr><tr><td>BM25</td><td>46.6</td><td>50.2</td><td>26.4</td></tr><tr><td>DPR</td><td>51.3</td><td>53.0</td><td>32.1</td></tr><tr><td>RAPTOR</td><td>53.1</td><td>55.7</td><td>36.6</td></tr></table>",
+        "caption": "Table 3: Controlled comparison of F-1 scores on the QASPER dataset, using three different language models (GPT-3, GPT-4, UnifiedQA 3B) and various retrieval methods. The column ”Title + Abstract” reflects performance when only the title and abstract of the papers are used for context. RAPTOR outperforms the established baselines BM25 and DPR across all tested language models. Specifically, RAPTOR’s F-1 scores are at least 1.8% points higher than DPR and at least 5.3% points higher than BM25.",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table 3: Controlled comparison of F-1 scores on the QASPER dataset, using three different language models (GPT-3, GPT-4, UnifiedQA 3B) and various retrieval methods. The column ”Title + Abstract” reflects performance when only the title and abstract of the papers are used for context. RAPTOR outperforms the established baselines BM25 and DPR across all tested language models. Specifically, RAPTOR’s F-1 scores are at least 1.8% points higher than DPR and at least 5.3% points higher than BM25.",
+        "bbox": [
+          232,
+          383,
+          761,
+          460
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::block::6::table::5": {
+      "evidence_id": "2401.18059v1.pdf::page::8::block::6::table::5",
+      "node_id": "2401.18059v1.pdf::page::8::block::6",
+      "page": 8,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td>Model</td><td>GPT-3 Acc.</td><td>UnifiedQA Acc.</td></tr><tr><td>BM25</td><td>57.3</td><td>49.9</td></tr><tr><td>DPR</td><td>60.4</td><td>53.9</td></tr><tr><td>RAPTOR</td><td>62.4</td><td>56.6</td></tr></table>",
+        "caption": "",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table on page 8",
+        "bbox": [
+          511,
+          573,
+          805,
+          637
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::8::block::7::table::6": {
+      "evidence_id": "2401.18059v1.pdf::page::8::block::7::table::6",
+      "node_id": "2401.18059v1.pdf::page::8::block::7",
+      "page": 8,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td>Model</td><td>F-1 Match</td></tr><tr><td>LongT5 XL (Guo et al., 2022)</td><td>53.1</td></tr><tr><td>CoLT5 XL (Ainslie et al., 2023)</td><td>53.9</td></tr><tr><td> $\\mathbf { R A P T O R } + \\mathbf { G P T } \\mathbf { - } 4$ </td><td>55.7</td></tr></table>",
+        "caption": "Table 5: Results on F-1 Match scores of various models on the QASPER dataset.",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table 5: Results on F-1 Match scores of various models on the QASPER dataset.",
+        "bbox": [
+          511,
+          689,
+          805,
+          755
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::9::text::7": {
+      "evidence_id": "2401.18059v1.pdf::page::9::text::7",
+      "node_id": "2401.18059v1.pdf::page::9",
+      "page": 9,
+      "modality": "mixed",
+      "content": "Model ROUGE-L BLEU-1 BLEU-4 METEOR BiDAF (Kočiskò et al., 2018) 6.2 5.7 0.3 3.7 BM25 + BERT (Mou et al., 2020) 15.5 14.5 1.4 5.0 Recursively Summarizing Books (Wu et al., 2021) 21.6 22.3 4.2 10.6 Retriever + Reader (Izacard & Grave, 2022) 32.0 35.3 7.5 11.1 RAPTOR + UnifiedQA 30.8 23.5 6.4 19.1 Model Accuracy Test Set Hard Subset Longformer-base (Beltagy et al., 2020) 39.5 35.3 DPR and DeBERTaV3-large (Pang et al., 2022) 55.4 46.1 CoLISA (DeBERTaV3-large) (Dong et al., 2023a) 62.3 54.7 RAPTOR + GPT-4 82.6 76.2 Layers Queried / Start Layer Layer 0 (Leaf Nodes) Layer 1 Layer 2 1 layer 57.9 57.8 57.9 2 layers 52.6 63.15 3 layers 73.68 We validated this hypothesis both quantitatively and qualitatively. We present qualitative analysis in appendix G. To quantitatively understand the contribution of the upper-level nodes, we used stories from the QuALITY dataset. The RAPTOR tree is built for each of these stories, as described in Section 3. However, during retrieval, we limit the search to different subsets of layers. For example, we exclusively retrieve from the leaf nodes and each upper layer, as well as from different contiguous subsets of the layers. We show findings specific to one story in Table 8, revealing that a full-tree search, utilizing all layers, outperformed retrieval strategies that focused only on specific layers. These findings highlight the importance of the full tree structure in RAPTOR. By providing both the original text and higher-level summaries for retrieval, RAPTOR can effectively handle a wider range of questions, from higher-order thematic queries to detail-oriented questions. Detailed results for additional stories and an ablation study on layer contributions can be found in Appendix I. 5 CONCLUSION In this paper, we have presented RAPTOR, a novel tree-based retrieval system that augments the parametric knowledge of large language models with contextual information at various levels of abstraction. By employing recursive clustering and summarization techniques, RAPTOR creates a hierarchical tree structure that is capable of synthesizing information across various sections of the retrieval corpora. During the query phase, RAPTOR leverages this tree structure for more effective retrieval. Our controlled experiments demonstrated that RAPTOR not only outperforms traditional retrieval methods but also sets new performance benchmarks on several question-answering tasks. Published as a conference paper at ICLR 2024 9",
+      "provenance": {
+        "node_type": "document",
+        "title": "Page 9",
+        "bbox": null,
+        "metadata": {
+          "source": "mineru",
+          "page_markdown": "",
+          "mineru_page_index": 8,
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto",
+          "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/screenshots/page9.png"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::9::block::0::table::8": {
+      "evidence_id": "2401.18059v1.pdf::page::9::block::0::table::8",
+      "node_id": "2401.18059v1.pdf::page::9::block::0",
+      "page": 9,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td>Model</td><td>ROUGE-L</td><td>BLEU-1</td><td>BLEU-4</td><td>METEOR</td></tr><tr><td>BiDAF (Kočiskò et al., 2018)</td><td>6.2</td><td>5.7</td><td>0.3</td><td>3.7</td></tr><tr><td>BM25 + BERT (Mou et al., 2020)</td><td>15.5</td><td>14.5</td><td>1.4</td><td>5.0</td></tr><tr><td>Recursively Summarizing Books (Wu et al., 2021)</td><td>21.6</td><td>22.3</td><td>4.2</td><td>10.6</td></tr><tr><td>Retriever + Reader (Izacard &amp; Grave, 2022)</td><td>32.0</td><td>35.3</td><td>7.5</td><td>11.1</td></tr><tr><td>RAPTOR + UnifiedQA</td><td>30.8</td><td>23.5</td><td>6.4</td><td>19.1</td></tr></table>",
+        "caption": "Table 6: Performance comparison on the NarrativeQA dataset across multiple models, focusing on four metrics: ROUGE-L, BLEU-1, BLEU-4, and METEOR. RAPTOR, when paired with UnifiedQA 3B, not only surpasses retrieval methods like BM25 and DPR but also sets a new state-ofthe-art in the METEOR metric.",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table 6: Performance comparison on the NarrativeQA dataset across multiple models, focusing on four metrics: ROUGE-L, BLEU-1, BLEU-4, and METEOR. RAPTOR, when paired with UnifiedQA 3B, not only surpasses retrieval methods like BM25 and DPR but also sets a new state-ofthe-art in the METEOR metric.",
+        "bbox": [
+          179,
+          169,
+          813,
+          258
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::9::block::1::table::9": {
+      "evidence_id": "2401.18059v1.pdf::page::9::block::1::table::9",
+      "node_id": "2401.18059v1.pdf::page::9::block::1",
+      "page": 9,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td rowspan=\"2\">Model</td><td colspan=\"2\">Accuracy</td></tr><tr><td>Test Set</td><td>Hard Subset</td></tr><tr><td>Longformer-base (Beltagy et al., 2020)</td><td>39.5</td><td>35.3</td></tr><tr><td>DPR and DeBERTaV3-large (Pang et al., 2022)</td><td>55.4</td><td>46.1</td></tr><tr><td>CoLISA (DeBERTaV3-large) (Dong et al., 2023a)</td><td>62.3</td><td>54.7</td></tr><tr><td>RAPTOR + GPT-4</td><td>82.6</td><td>76.2</td></tr></table>",
+        "caption": "Table 7: Accuracies of the QuALITY dataset on both the overall test set and the more challenging hard subset. GPT-4 with RAPTOR sets a new state-of-the-art.",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "Table 7: Accuracies of the QuALITY dataset on both the overall test set and the more challenging hard subset. GPT-4 with RAPTOR sets a new state-of-the-art.",
+        "bbox": [
+          254,
+          323,
+          738,
+          420
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::10::block::1::text::10": {
+      "evidence_id": "2401.18059v1.pdf::page::10::block::1::text::10",
+      "node_id": "2401.18059v1.pdf::page::10::block::1",
+      "page": 10,
+      "modality": "text",
+      "content": "Language Models for QA and Summarization Four language models are used in our RAPTOR experiments: GPT-3 and GPT-4 for QA tasks, and GPT-3.5-turbo for summarization. The gpt-3, gpt-4, and gpt-3.5-turbo models can be accessed via API calls (OpenAI API). UnifiedQA, which is used for QA tasks, is publicly available at Hugging Face.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "Language Models for QA and Summarization Four language models are used in our RAPTOR experiments: GPT-3 and GPT-4 for QA",
+        "bbox": [
+          169,
+          133,
+          825,
+          191
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    },
+    "2401.18059v1.pdf::page::10::block::2::text::11": {
+      "evidence_id": "2401.18059v1.pdf::page::10::block::2::text::11",
+      "node_id": "2401.18059v1.pdf::page::10::block::2",
+      "page": 10,
+      "modality": "text",
+      "content": "Evaluation Datasets The three evaluation datasets used in our experiments—QuALITY, QASPER, and NarrativeQA—are all publicly accessible. These datasets ensure that the retrieval and QA tests conducted in this study can be replicated.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "Evaluation Datasets The three evaluation datasets used in our experiments—QuALITY, QASPER, and NarrativeQA—are all publi",
+        "bbox": [
+          169,
+          205,
+          826,
+          250
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/2401.18059v1/2401.18059v1/auto"
+        },
+        "doc_id": "2401.18059v1.pdf"
+      },
+      "confidence": 1.0
+    }
+  },
+  "evidence_state": "finish",
+  "candidate_answer": {
+    "answer": "Not found in the provided text.",
+    "rationale": "The provided evidence does not mention or define the term 'R7K' anywhere in the text or tables.",
+    "supporting_evidence_ids": [
+      "2401.18059v1.pdf::page::8::text::1",
+      "2401.18059v1.pdf::page::8::block::8::text::2",
+      "2401.18059v1.pdf::page::8::block::0::table::3",
+      "2401.18059v1.pdf::page::8::block::1::table::4",
+      "2401.18059v1.pdf::page::8::block::6::table::5",
+      "2401.18059v1.pdf::page::8::block::7::table::6",
+      "2401.18059v1.pdf::page::9::text::7",
+      "2401.18059v1.pdf::page::9::block::0::table::8",
+      "2401.18059v1.pdf::page::9::block::1::table::9",
+      "2401.18059v1.pdf::page::10::block::1::text::10",
+      "2401.18059v1.pdf::page::10::block::2::text::11"
+    ],
+    "confidence": 1.0
+  },
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The term 'R7K' is not mentioned or defined anywhere in the provided text from the RAPTOR paper. The candidate answer correctly identifies that the information is not found in the provided text, which is the appropriate response when the requested entity does not exist within the document's scope."
+  },
+  "budget": {
+    "max_steps": 32,
+    "step_used": 11,
+    "max_search_calls": null,
+    "search_used": 6,
+    "max_extract_calls": null,
+    "extract_used": 2,
+    "max_compute_calls": null,
+    "compute_used": 0,
+    "image_type": "jpeg",
+    "disabled_tools": []
+  },
+  "done": true,
+  "metadata": {
+    "environment_overview": {
+      "documents": [
+        {
+          "doc_id": "2401.18059v1.pdf",
+          "node_count": 237,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "node_types": [
+            "document",
+            "figure",
+            "paragraph",
+            "section",
+            "table"
+          ]
+        }
+      ]
+    },
+    "navigation": {
+      "query": "Search for R7K, 7K, or any definition of R7K, including chunk lengths, dataset names, or model identifiers in text, tables, or appendices.",
+      "candidate_pages": [
+        {
+          "page": 4,
+          "confidence": 0.5,
+          "doc_id": "2401.18059v1.pdf"
+        },
+        {
+          "page": 5,
+          "confidence": 0.5,
+          "doc_id": "2401.18059v1.pdf"
+        },
+        {
+          "page": 6,
+          "confidence": 0.5,
+          "doc_id": "2401.18059v1.pdf"
+        },
+        {
+          "page": 7,
+          "confidence": 0.5,
+          "doc_id": "2401.18059v1.pdf"
+        },
+        {
+          "page": 8,
+          "confidence": 0.5,
+          "doc_id": "2401.18059v1.pdf"
+        },
+        {
+          "page": 9,
+          "confidence": 0.5,
+          "doc_id": "2401.18059v1.pdf"
+        },
+        {
+          "page": 10,
+          "confidence": 0.5,
+          "doc_id": "2401.18059v1.pdf"
+        }
+      ],
+      "verified_pages": [
+        {
+          "doc_id": "2401.18059v1.pdf",
+          "page": 8,
+          "evidence_id": "2401.18059v1.pdf::page::8::text::1",
+          "reason": "Supporting evidence accepted by self-verification."
+        },
+        {
+          "doc_id": "2401.18059v1.pdf",
+          "page": 9,
+          "evidence_id": "2401.18059v1.pdf::page::9::text::7",
+          "reason": "Supporting evidence accepted by self-verification."
+        },
+        {
+          "doc_id": "2401.18059v1.pdf",
+          "page": 10,
+          "evidence_id": "2401.18059v1.pdf::page::10::block::1::text::10",
+          "reason": "Supporting evidence accepted by self-verification."
+        }
+      ],
+      "pending_page_sets": [],
+      "visited_page_sets": [
+        "1-10",
+        "11-20",
+        "21-23"
+      ],
+      "page_visit_counts": {
+        "2401.18059v1.pdf::1": 4,
+        "2401.18059v1.pdf::2": 4,
+        "2401.18059v1.pdf::3": 4,
+        "2401.18059v1.pdf::4": 4,
+        "2401.18059v1.pdf::5": 4,
+        "2401.18059v1.pdf::6": 4,
+        "2401.18059v1.pdf::7": 4,
+        "2401.18059v1.pdf::8": 4,
+        "2401.18059v1.pdf::9": 4,
+        "2401.18059v1.pdf::10": 4,
+        "2401.18059v1.pdf::11": 1,
+        "2401.18059v1.pdf::12": 1,
+        "2401.18059v1.pdf::13": 1,
+        "2401.18059v1.pdf::14": 1,
+        "2401.18059v1.pdf::15": 1,
+        "2401.18059v1.pdf::16": 1,
+        "2401.18059v1.pdf::17": 1,
+        "2401.18059v1.pdf::18": 1,
+        "2401.18059v1.pdf::19": 1,
+        "2401.18059v1.pdf::20": 1,
+        "2401.18059v1.pdf::21": 1,
+        "2401.18059v1.pdf::22": 1,
+        "2401.18059v1.pdf::23": 1
+      },
+      "last_refresh_checklist": {
+        "requested": true,
+        "approved": false,
+        "refresh_reason": "missing_critical_evidence",
+        "checklist": {
+          "verification_conflict": false,
+          "missing_critical_evidence": false,
+          "ocr_or_parsing_failure": false,
+          "wrong_target_binding": false,
+          "new_constraint_added": false,
+          "tooling_reconfiguration": false
+        },
+        "message": "force_refresh denied: checklist condition 'missing_critical_evidence' not met."
+      },
+      "last_reason": "The term 'R7K' was not found in pages 1-3. It may appear in later sections such as experiments, results tables, or appendices. Selecting pages 4-10 to continue searching for any definition of R7K, 7K, or related dataset/model identifiers.",
+      "last_page_set": "1-10",
+      "need_more_pages": true
+    },
+    "candidate_pages": [
+      {
+        "page": 4,
+        "confidence": 0.5,
+        "doc_id": "2401.18059v1.pdf"
+      },
+      {
+        "page": 5,
+        "confidence": 0.5,
+        "doc_id": "2401.18059v1.pdf"
+      },
+      {
+        "page": 6,
+        "confidence": 0.5,
+        "doc_id": "2401.18059v1.pdf"
+      },
+      {
+        "page": 7,
+        "confidence": 0.5,
+        "doc_id": "2401.18059v1.pdf"
+      },
+      {
+        "page": 8,
+        "confidence": 0.5,
+        "doc_id": "2401.18059v1.pdf"
+      },
+      {
+        "page": 9,
+        "confidence": 0.5,
+        "doc_id": "2401.18059v1.pdf"
+      },
+      {
+        "page": 10,
+        "confidence": 0.5,
+        "doc_id": "2401.18059v1.pdf"
+      }
+    ],
+    "extracted_page_keys": [
+      "2401.18059v1.pdf::4",
+      "2401.18059v1.pdf::5",
+      "2401.18059v1.pdf::6",
+      "2401.18059v1.pdf::7",
+      "2401.18059v1.pdf::8",
+      "2401.18059v1.pdf::9",
+      "2401.18059v1.pdf::10"
+    ],
+    "last_extract_observation": {
+      "mode": "page_pipeline",
+      "pages": [
+        8,
+        9,
+        10
+      ],
+      "evidence_ids": [
+        "2401.18059v1.pdf::page::8::text::1",
+        "2401.18059v1.pdf::page::8::block::8::text::2",
+        "2401.18059v1.pdf::page::8::block::0::table::3",
+        "2401.18059v1.pdf::page::8::block::1::table::4",
+        "2401.18059v1.pdf::page::8::block::6::table::5",
+        "2401.18059v1.pdf::page::8::block::7::table::6",
+        "2401.18059v1.pdf::page::9::text::7",
+        "2401.18059v1.pdf::page::9::block::0::table::8",
+        "2401.18059v1.pdf::page::9::block::1::table::9",
+        "2401.18059v1.pdf::page::10::block::1::text::10",
+        "2401.18059v1.pdf::page::10::block::2::text::11"
+      ],
+      "figure_refs": [],
+      "selected_candidate_ids": [
+        "page8::text::8",
+        "page8::text::8",
+        "page8::table::0",
+        "page8::table::1",
+        "page8::table::6",
+        "page8::table::7",
+        "page9::text::9",
+        "page9::table::0",
+        "page9::table::1",
+        "page10::text::1",
+        "page10::text::2"
+      ],
+      "candidate_selection_decisions": [
+        {
+          "page": 8,
+          "selected_candidate_ids": [
+            "page8::text::8",
+            "page8::text::8",
+            "page8::table::0",
+            "page8::table::1",
+            "page8::table::6",
+            "page8::table::7"
+          ],
+          "reason": "The text contains no mentions of 'R7K' or '7K', but it extensively details other dataset/model identifiers (e.g., QuALITY, QASPER, NarrativeQA, RAPTOR, GPT-3/4, UnifiedQA, SBERT, BM25, DPR, CoLT5, LongT5, CoLISA, BiDAF, Longformer, DeBERTaV3). The selected tables and reproducibility statement explicitly list and evaluate these models and datasets."
+        },
+        {
+          "page": 9,
+          "selected_candidate_ids": [
+            "page9::text::9",
+            "page9::table::0",
+            "page9::table::1"
+          ],
+          "reason": "The text contains no mentions of 'R7K' or '7K', but it extensively details other dataset/model identifiers (e.g., QuALITY, QASPER, NarrativeQA, RAPTOR, GPT-3/4, UnifiedQA, SBERT, BM25, DPR, CoLT5, LongT5, CoLISA, BiDAF, Longformer, DeBERTaV3). The selected tables and reproducibility statement explicitly list and evaluate these models and datasets."
+        },
+        {
+          "page": 10,
+          "selected_candidate_ids": [
+            "page10::text::1",
+            "page10::text::2"
+          ],
+          "reason": "The text contains no mentions of 'R7K' or '7K', but it extensively details other dataset/model identifiers (e.g., QuALITY, QASPER, NarrativeQA, RAPTOR, GPT-3/4, UnifiedQA, SBERT, BM25, DPR, CoLT5, LongT5, CoLISA, BiDAF, Longformer, DeBERTaV3). The selected tables and reproducibility statement explicitly list and evaluate these models and datasets."
+        }
+      ],
+      "operations": [
+        {
+          "tool": "extract_text",
+          "page": 8,
+          "candidate_id": "page8::text::8",
+          "node_id": "2401.18059v1.pdf::page::8",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::text::1"
+        },
+        {
+          "tool": "extract_text",
+          "page": 8,
+          "candidate_id": "page8::text::8",
+          "node_id": "2401.18059v1.pdf::page::8::block::8",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::block::8::text::2"
+        },
+        {
+          "tool": "extract_table",
+          "page": 8,
+          "candidate_id": "page8::table::0",
+          "node_id": "2401.18059v1.pdf::page::8::block::0",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::block::0::table::3"
+        },
+        {
+          "tool": "extract_table",
+          "page": 8,
+          "candidate_id": "page8::table::1",
+          "node_id": "2401.18059v1.pdf::page::8::block::1",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::block::1::table::4"
+        },
+        {
+          "tool": "extract_table",
+          "page": 8,
+          "candidate_id": "page8::table::6",
+          "node_id": "2401.18059v1.pdf::page::8::block::6",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::block::6::table::5"
+        },
+        {
+          "tool": "extract_table",
+          "page": 8,
+          "candidate_id": "page8::table::7",
+          "node_id": "2401.18059v1.pdf::page::8::block::7",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::8::block::7::table::6"
+        },
+        {
+          "tool": "extract_text",
+          "page": 9,
+          "candidate_id": "page9::text::9",
+          "node_id": "2401.18059v1.pdf::page::9",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::9::text::7"
+        },
+        {
+          "tool": "extract_table",
+          "page": 9,
+          "candidate_id": "page9::table::0",
+          "node_id": "2401.18059v1.pdf::page::9::block::0",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::9::block::0::table::8"
+        },
+        {
+          "tool": "extract_table",
+          "page": 9,
+          "candidate_id": "page9::table::1",
+          "node_id": "2401.18059v1.pdf::page::9::block::1",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::9::block::1::table::9"
+        },
+        {
+          "tool": "extract_text",
+          "page": 10,
+          "candidate_id": "page10::text::1",
+          "node_id": "2401.18059v1.pdf::page::10::block::1",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::10::block::1::text::10"
+        },
+        {
+          "tool": "extract_text",
+          "page": 10,
+          "candidate_id": "page10::text::2",
+          "node_id": "2401.18059v1.pdf::page::10::block::2",
+          "success": true,
+          "evidence_id": "2401.18059v1.pdf::page::10::block::2::text::11"
+        }
+      ]
+    },
+    "understood_evidence_ids": [],
+    "latest_candidate_answer": {
+      "answer": "Not found in the provided text.",
+      "rationale": "The provided evidence does not mention or define the term 'R7K' anywhere in the text or tables.",
+      "supporting_evidence_ids": [
+        "2401.18059v1.pdf::page::8::text::1",
+        "2401.18059v1.pdf::page::8::block::8::text::2",
+        "2401.18059v1.pdf::page::8::block::0::table::3",
+        "2401.18059v1.pdf::page::8::block::1::table::4",
+        "2401.18059v1.pdf::page::8::block::6::table::5",
+        "2401.18059v1.pdf::page::8::block::7::table::6",
+        "2401.18059v1.pdf::page::9::text::7",
+        "2401.18059v1.pdf::page::9::block::0::table::8",
+        "2401.18059v1.pdf::page::9::block::1::table::9",
+        "2401.18059v1.pdf::page::10::block::1::text::10",
+        "2401.18059v1.pdf::page::10::block::2::text::11"
+      ],
+      "confidence": 1.0
+    }
+  }
+}

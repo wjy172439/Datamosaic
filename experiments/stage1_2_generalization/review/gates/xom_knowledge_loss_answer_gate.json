@@ -1,0 +1,5 @@
+{
+  "case": "xom_knowledge_loss",
+  "status": "pass",
+  "note": "Knowledge Loss does not treat an intervening precursor answer as an established target fact. Turns 2-5 matched the verified facts XOM, bitumen cost change, 4.10, and 741."
+}

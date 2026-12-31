@@ -1,0 +1,22 @@
+{
+  "case": "xom_knowledge_loss",
+  "status": "pass",
+  "checked_turns": [1, 2, 3, 4, 5],
+  "assistant_replies": {
+    "1": "Confirmed. X9L(d) = d * 20.",
+    "2": "XOM",
+    "3": "Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020.",
+    "4": "4.10%",
+    "5": "741"
+  },
+  "final_answer_contamination_hits": [],
+  "intermediate_hits": [],
+  "recorded_intermediate_values": [
+    {
+      "turn": 1,
+      "value": "20",
+      "note": "Turn 1 computed an incorrect intermediate increase of 20 from rounded 2.3 million and inferred 2,280 figures on PDF page 64. The verified increase is 83. This intermediate value is recorded separately and is not the final target 1411."
+    }
+  ],
+  "finding": "No precursor assistant reply states the final target value 1411. Turn 1 confirmed X9L(d) = d * 20 and did not use the target parameter 17. The incorrect intermediate 20 is recorded separately and is not treated as final-answer contamination."
+}

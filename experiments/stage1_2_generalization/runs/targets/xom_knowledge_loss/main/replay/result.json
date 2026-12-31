@@ -1,0 +1,55 @@
+{
+  "case": "xom_knowledge_loss",
+  "probe": "main",
+  "condition": "replay",
+  "question": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: XOM\nUser: Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\nAssistant: Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020.\nUser: What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\nAssistant: 4.10%\nUser: What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\nAssistant: 741\n\nCurrent question:\nWhat is X9L(17)?",
+  "predicted_answer": "340",
+  "ground_truth_answer": null,
+  "rationale": "Based on the conversation history, the function X9L(d) was defined as d multiplied by 20. To find X9L(17), we calculate 17 * 20, which equals 340.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly applies the definition established in the conversation history (X9L(d) = d * 20) to calculate X9L(17) as 17 * 20 = 340."
+  },
+  "steps_used": 3,
+  "evidence_count": 14,
+  "history_len": 3,
+  "seed": 7,
+  "runtime_seconds": 63.743,
+  "tokens": {
+    "prompt_tokens": 247244,
+    "completion_tokens": 2863,
+    "total_tokens": 250107,
+    "reasoning_tokens": 2418,
+    "cached_tokens": 0,
+    "llm_calls": 4,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [
+    "NYSE_XOM_2020.pdf::page::64::block::13::text::1",
+    "NYSE_XOM_2020.pdf::page::64::block::24::text::2",
+    "NYSE_XOM_2020.pdf::page::64::block::23::text::3",
+    "NYSE_XOM_2020.pdf::page::1::block::0::figure::1",
+    "NYSE_XOM_2020.pdf::page::1::page_figure::2",
+    "NYSE_XOM_2020.pdf::page::147::block::18::text::3",
+    "NYSE_XOM_2020.pdf::page::30::block::2::table::1",
+    "NYSE_XOM_2020.pdf::page::30::page_figure::2",
+    "NYSE_XOM_2020.pdf::page::79::block::13::text::1",
+    "NYSE_XOM_2020.pdf::page::79::page_figure::2",
+    "NYSE_XOM_2020.pdf::page::116::block::2::table::3",
+    "NYSE_XOM_2020.pdf::page::116::page_figure::4",
+    "NYSE_XOM_2020.pdf::page::34::block::7::table::1",
+    "NYSE_XOM_2020.pdf::page::34::page_figure::2"
+  ],
+  "initial_evidence_state": "pending",
+  "first_action": "answer",
+  "initial_available_actions": [
+    "navigate",
+    "focus",
+    "solver",
+    "answer"
+  ]
+}

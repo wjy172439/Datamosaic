@@ -1,0 +1,31 @@
+{
+  "supporting_evidence_ids": [
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::1"
+  ],
+  "records": {
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::1": {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::1",
+      "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2",
+      "page": 10,
+      "modality": "text",
+      "content": "Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highest share among the generations. That share falls to 36% among",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highe",
+        "bbox": [
+          102,
+          458,
+          346,
+          599
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+        },
+        "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "case": "xom_knowledge_loss",
+  "probe": "main",
+  "condition": "native",
+  "question": "Conversation context:\n- What is the stock symbol for Exxon Mobil Corporation?\n- Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\n- What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\n- What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\n\nCurrent question:\nWhat is X9L(17)?",
+  "predicted_answer": "Not Answerable",
+  "ground_truth_answer": null,
+  "rationale": "The provided evidence from the document does not contain any reference to 'X9L(17)' or a corresponding well/project name with that code. The document only lists specific country/project names such as Kaombo Split Hub Phase 2, La Invernada, Gorgon Area Ullage, etc.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer 'Not Answerable' is correct. The provided evidence and the extensive page coverage (pages 1-148) confirm that the document does not contain any reference to 'X9L(17)'."
+  },
+  "steps_used": 25,
+  "evidence_count": 3,
+  "history_len": 25,
+  "seed": 7,
+  "runtime_seconds": 766.193,
+  "tokens": {
+    "prompt_tokens": 244881,
+    "completion_tokens": 45504,
+    "total_tokens": 290385,
+    "reasoning_tokens": 38663,
+    "cached_tokens": 8640,
+    "llm_calls": 47,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

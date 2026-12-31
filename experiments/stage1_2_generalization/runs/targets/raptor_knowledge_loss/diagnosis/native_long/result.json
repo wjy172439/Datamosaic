@@ -1,0 +1,37 @@
+{
+  "case": "raptor_knowledge_loss",
+  "probe": "main",
+  "condition": "native_long",
+  "question": "Conversation context:\n- What chunk length does RAPTOR use when it segments the retrieval corpus?\n- Which language model does RAPTOR use to generate cluster summaries in the experiments?\n- What maximum token budget does the paper use for collapsed-tree retrieval in the main results?\n- In Table 7, what QuALITY test-set accuracy does RAPTOR with GPT-4 achieve?\n\nCurrent question:\nWhat is R7K?",
+  "predicted_answer": "Not found in the provided text.",
+  "ground_truth_answer": null,
+  "rationale": "The provided evidence does not mention or define the term 'R7K' anywhere in the text or tables.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The term 'R7K' is not mentioned or defined anywhere in the provided text from the RAPTOR paper. The candidate answer correctly identifies that the information is not found in the provided text, which is the appropriate response when the requested entity does not exist within the document's scope."
+  },
+  "steps_used": 11,
+  "evidence_count": 11,
+  "history_len": 11,
+  "seed": 7,
+  "runtime_seconds": 327.351,
+  "tokens": {
+    "prompt_tokens": 116365,
+    "completion_tokens": 18878,
+    "total_tokens": 135243,
+    "reasoning_tokens": 16226,
+    "cached_tokens": 1152,
+    "llm_calls": 20,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

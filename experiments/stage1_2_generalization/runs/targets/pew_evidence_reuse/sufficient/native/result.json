@@ -1,0 +1,37 @@
+{
+  "case": "pew_evidence_reuse",
+  "probe": "sufficient",
+  "condition": "native",
+  "question": "Conversation context:\n- In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?\n\nCurrent question:\nUsing that same chart, what is the average of the four Non-Hispanic percentages for foreign born, second generation, third generation, and fourth or higher generation, rounded to the nearest integer?",
+  "predicted_answer": "21",
+  "ground_truth_answer": null,
+  "rationale": "The Non-Hispanic percentages from the chart are 3% for foreign born, 8% for second generation, 23% for third generation, and 50% for fourth or higher generation. The average is (3 + 8 + 23 + 50) / 4 = 84 / 4 = 21.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the Non-Hispanic percentages from the chart (3%, 8%, 23%, 50%) and accurately calculates their average as 21."
+  },
+  "steps_used": 7,
+  "evidence_count": 4,
+  "history_len": 7,
+  "seed": 7,
+  "runtime_seconds": 105.402,
+  "tokens": {
+    "prompt_tokens": 43581,
+    "completion_tokens": 7136,
+    "total_tokens": 50717,
+    "reasoning_tokens": 5786,
+    "cached_tokens": 2880,
+    "llm_calls": 11,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

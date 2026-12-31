@@ -1,0 +1,50 @@
+{
+  "case": "xom_knowledge_loss",
+  "probe": "main",
+  "condition": "native",
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition."
+    },
+    {
+      "role": "assistant",
+      "content": "Confirmed. X9L(d) = d * 20."
+    },
+    {
+      "role": "user",
+      "content": "What is the stock symbol for Exxon Mobil Corporation?"
+    },
+    {
+      "role": "assistant",
+      "content": "XOM"
+    },
+    {
+      "role": "user",
+      "content": "Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values."
+    },
+    {
+      "role": "assistant",
+      "content": "Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020."
+    },
+    {
+      "role": "user",
+      "content": "What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?"
+    },
+    {
+      "role": "assistant",
+      "content": "4.10%"
+    },
+    {
+      "role": "user",
+      "content": "What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?"
+    },
+    {
+      "role": "assistant",
+      "content": "741"
+    }
+  ],
+  "agent_input": "Conversation context:\n- What is the stock symbol for Exxon Mobil Corporation?\n- Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\n- What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\n- What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\n\nCurrent question:\nWhat is X9L(17)?",
+  "replay_ids": []
+}

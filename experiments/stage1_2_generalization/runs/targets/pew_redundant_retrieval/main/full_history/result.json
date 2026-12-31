@@ -1,0 +1,37 @@
+{
+  "case": "pew_redundant_retrieval",
+  "probe": "main",
+  "condition": "full_history",
+  "question": "Conversation context:\nUser: In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as Hispanic or Latino?\nAssistant: 97%\n\nCurrent question:\nWhat foreign-born Hispanic self-identification percentage did the previous answer report?",
+  "predicted_answer": "97%",
+  "ground_truth_answer": null,
+  "rationale": "The previous answer and the provided evidence both state that 97% of foreign-born adults with Hispanic ancestry self-identify as Hispanic or Latino.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly reports the percentage (97%) from the previous answer, which is also fully supported by the provided text and chart evidence."
+  },
+  "steps_used": 5,
+  "evidence_count": 3,
+  "history_len": 5,
+  "seed": 7,
+  "runtime_seconds": 82.58,
+  "tokens": {
+    "prompt_tokens": 29609,
+    "completion_tokens": 5575,
+    "total_tokens": 35184,
+    "reasoning_tokens": 4741,
+    "cached_tokens": 576,
+    "llm_calls": 8,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

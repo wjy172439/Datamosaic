@@ -1,0 +1,348 @@
+{
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::8::text::1": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::8::text::1",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::8",
+    "page": 5,
+    "modality": "text",
+    "content": "consider themselves Hispanic or Latino, according to Pew Research Center estimates. The closer they are to their immigrant roots, the more likely Americans with Hispanic ancestry are to identify as Hispanic. Nearly all immigrant adults from Latin America or Spain (97%) say they are Hispanic. Similarly, second-generation adults with Hispanic ancestry (the U.S.-born children of at least one immigrant parent) have nearly as high a Hispanic self-identification rate (92%), according to Pew Research Center estimates.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "consider themselves Hispanic or Latino, according to Pew Research Center estimates. The closer they are to their immigra",
+      "bbox": [
+        102,
+        655,
+        892,
+        777
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::9::text::2": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::9::text::2",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::9",
+    "page": 5,
+    "modality": "text",
+    "content": "By the third generation – a group made up of the U.S.-born children of U.S.-born parents and immigrant grandparents – the share that self-identifies as Hispanic falls to 77%. And by the fourth or higher generation (U.S.-born children of U.S.-born parents and U.S.-born grandparents, or even more distant relatives), just half of U.S. adults with Hispanic ancestry say they are Hispanic.<sup>1</sup>",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "By the third generation – a group made up of the U.S.-born children of U.S.-born parents and immigrant grandparents – th",
+      "bbox": [
+        102,
+        796,
+        888,
+        838
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::3": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::3",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6",
+    "page": 5,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg",
+      "caption": "",
+      "footnote": "",
+      "image_url": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg",
+      "title": "Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away",
+      "summary": "",
+      "text": "",
+      "bbox": [
+        377,
+        329,
+        885,
+        489
+      ],
+      "node_type": "figure",
+      "page": 5,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "provenance": {
+      "node_type": "figure",
+      "title": "Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away",
+      "bbox": [
+        377,
+        329,
+        885,
+        489
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "chart",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "original_image_path": "images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg"
+      },
+      "summary": "",
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto/images/9c13d76d4b4389f0caf46d786ebba3603d1bf3df9f12675209bf3a8925d2686e.jpg",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::4": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::4",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5",
+    "page": 5,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page5.png",
+      "kind": "page_screenshot",
+      "page": 5,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 4,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page5.png",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::text::1": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::text::1",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10",
+    "page": 10,
+    "modality": "mixed",
+    "content": "they most often call themselves American. The other 23% most often describe themselves as “Hispanic” or “Latino,” the pan-ethnic terms used to describe this group in the U.S., according to the survey of self-identified Hispanics.<sup>7</sup> However, the use of these terms varies widely across immigrant generations and reflects the different experiences of each group of Hispanics. Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highest share among the generations. That share falls to 36% among Nationality labels used most often among Latinos to describe their identity % of self-identified Hispanics saying they describe themselves most often as … Country of origin/heritage Hispanic/ Latino American Self-Identified Hlspanics 50 23 23 Note: Self-identified Hispanics are those who say they are Hispanic. Self-identified non-Hispanics are those who say they are not Hispanic or Latino but say they have Hispanic ancestry or heritage. Voluntary responses of “Don’t know,” “Refused,” “Depends” and “Other/Refused to lean” not shown. Source: Pew Research Center 2015 National Survey of Latinos (Oct. 21-Nov. 30, 2015). “Hispanic Identity Fades Across Generations as Immigrant Connections Fall Away” PEW RESEARCH CENTER second-generation Latinos and to 26% among third or higher generation Latinos. Meanwhile, the share that says they most often use the term “American” to describe themselves rises from 7% among immigrants to 56% among the third generation or higher, mirroring, in reverse, the use pattern for country of origin terms. Third or higher generation Latinos were born in the U.S. to U.S.-born parents, and these findings show that for this group, their ties to their U.S. national identity are strong. Another measure of identity is how much Hispanics feel a common identity with other Americans. Overall, U.S. Hispanics are divided on this question: Half (50%) consider themselves to be a typical American while 44% say they are very different from a typical American. But this finding masks large differences across the generations. Some 36% of immigrant Hispanics consider themselves a typical American. That share rises to 63% among second-generation Hispanics and to 73% among third or higher generation Hispanics, reflecting their birth country (the U.S.) and their lifetime experiences. PEW RESEARCH CENTER 9 <sup>7</sup> These findings are little changed in 15 years of surveys of U.S. Hispanics. In 2002, 54% said they first use their country of origin term to describe their identity, 24% first used “Hispanic” or “Latino,” and 21% say they first used American. In 2011, 51% said they most often use their family’s country of origin term to describe themselves, 24% said “Hispanic” or “Latino” and 21% said American. www.pewresearch.org",
+    "provenance": {
+      "node_type": "document",
+      "title": "Page 10",
+      "bbox": null,
+      "metadata": {
+        "source": "mineru",
+        "page_markdown": "",
+        "mineru_page_index": 9,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page10.png"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::2": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2::text::2",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::2",
+    "page": 10,
+    "modality": "text",
+    "content": "Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highest share among the generations. That share falls to 36% among",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "Two-thirds (65%) of immigrant Latinos most often uses the name of their origin country to describe themselves, the highe",
+      "bbox": [
+        102,
+        458,
+        346,
+        599
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10::text::3": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10::text::3",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::10::block::10",
+    "page": 10,
+    "modality": "text",
+    "content": "Meanwhile, the share that says they most often use the term “American” to describe themselves rises from 7% among immigrants to 56% among the third generation or higher, mirroring, in reverse, the use pattern for country of origin terms. Third or higher generation Latinos were born in the U.S. to U.S.-born parents, and these findings show that for this group, their ties to their U.S. national identity are strong.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "Meanwhile, the share that says they most often use the term “American” to describe themselves rises from 7% among immigr",
+      "bbox": [
+        101,
+        640,
+        890,
+        742
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::text::1": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::text::1",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9",
+    "page": 9,
+    "modality": "mixed",
+    "content": "further and the nation’s own sense of its diversity could change as fewer than expected Americans of Hispanic ancestry self-identify as Hispanic. What is Hispanic identity? When it comes to describing themselves and what makes someone Hispanic, there is some consensus across self-identified Hispanics. However, not all Hispanics agree, with views often linked to immigrant generation. The immigrant experience is an important part of the U.S. Hispanic experience. Roughly four-in-ten self-identified U.S. Hispanics (38%)<sup>6</sup> are immigrants themselves, a share that rises to 53% among adult Hispanics, according to a Pew Research Center analysis of U.S. Census Bureau data. Meanwhile, 62% of Hispanics are U.S. born, a share that falls to 48% among adult Hispanics. Immigrant generations and U.S. Latinos % of ___ self-identified Hispanics that are … Note: Self-identified Hispanics are those who say they are Hispanic. Foreign born refers to people born outside of the United States to parents neither of whom was a U.S. citizen. Although individuals born in Puerto Rico are U.S. citizens by birth, for the purposes of this report, they are included among the foreign born because they are born into a Spanishdominant culture. Source: Pew Research Center 2015 National Survey of Latinos (Oct. 21-Nov. 30, 2015) and survey of self-identified non-Hispanics with Hispanic ancestry or heritage only (Nov. 11, 2015-Feb. 7, 2016). PEW RESEARCH CENTER Some U.S.-born Latinos have direct links to their family’s immigrant roots – 34% are the U.S.- born children of at least one immigrant parent, or part of the second generation. Others are more distant from those roots – 28% are the U.S.-born children of U.S.-born Latino parents, or of the third or higher generation. Terms used most often to describe identity The terms that self-identified Hispanics use to describe themselves can provide a direct look at their views of identity and the link to their countries of birth or family origin. Among all Hispanic adults, for example, half say they most often describe themselves by their family’s country of origin or heritage, using terms such as Mexican, Cuban, Puerto Rican or Salvadoran. Another 23% say 8 PEW RESEARCH CENTER www.pewresearch.org <sup>6</sup> This estimate differs from that published in other Pew Research Center reports on immigrant generations among Hispanics, since Puerto Ricans are considered foreign born in this report, but as U.S. born elsewhere.",
+    "provenance": {
+      "node_type": "document",
+      "title": "Page 9",
+      "bbox": null,
+      "metadata": {
+        "source": "mineru",
+        "page_markdown": "",
+        "mineru_page_index": 8,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page9.png"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::block::9::text::2": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::block::9::text::2",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::block::9",
+    "page": 9,
+    "modality": "text",
+    "content": "PEW RESEARCH CENTER",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "PEW RESEARCH CENTER",
+      "bbox": [
+        416,
+        566,
+        565,
+        582
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::page_figure::3": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9::page_figure::3",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::9",
+    "page": 9,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page9.png",
+      "kind": "page_screenshot",
+      "page": 9,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 8,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page9.png",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::1": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::1",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2",
+    "page": 26,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>2015 Nationar Survey or Latios detans Sample size 95% confidence level</td><td></td><td>Margin of error</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>Total Latinos U.S. born (incl. PR)</td><td>1,500</td><td>+/- 3.3% points</td></tr><tr><td>Foreign born (excl. PR)</td><td>705</td><td>+/- 4.8% points</td></tr><tr><td>Second generation</td><td>795</td><td>+/- 4.4% points</td></tr><tr><td>Third or higher generation</td><td>369</td><td>+/- 6.6% points</td></tr><tr><td>PEW RESEARCH CENTER</td><td>247</td><td>+/- 8.4% points</td></tr><tr><td></td><td></td><td></td></tr></table>",
+      "caption": "",
+      "footnote": "cellphone samples were provided by Marketing Systems Group (MSG)."
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "2015 National Survey of Latinos details",
+      "bbox": [
+        102,
+        270,
+        890,
+        488
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::2": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::2",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26",
+    "page": 26,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page26.png",
+      "kind": "page_screenshot",
+      "page": 26,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 25,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page26.png",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1::text::1": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1::text::1",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::block::1",
+    "page": 21,
+    "modality": "text",
+    "content": "The composition of networks of friends varies widely across immigrant generations. Most (77%) immigrant Latinos say all or most of their friends are Latinos. But this share drops to 55% among second-generation selfidentified Latinos and only 37% among third or higher generation self-identified Latinos.",
+    "provenance": {
+      "node_type": "paragraph",
+      "title": "The composition of networks of friends varies widely across immigrant generations. Most (77%) immigrant Latinos say all ",
+      "bbox": [
+        102,
+        142,
+        473,
+        285
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "paragraph",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::page_figure::2": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21::page_figure::2",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::21",
+    "page": 21,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page21.png",
+      "kind": "page_screenshot",
+      "page": 21,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 20,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page21.png",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  }
+}

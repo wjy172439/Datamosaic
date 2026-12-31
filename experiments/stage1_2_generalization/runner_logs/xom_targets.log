@@ -1,0 +1,13 @@
+xom_knowledge_loss main native Not Answerable 290385
+xom_knowledge_loss main full_history 1,411 96711
+xom_knowledge_loss main replay 340 250107
+xom_knowledge_loss main native_short 1411 77049
+xom_redundant_retrieval main native ~4 million 59165
+xom_redundant_retrieval main full_history 2,349 57532
+xom_redundant_retrieval main replay 2,349 17302
+xom_evidence_reuse sufficient native increase of 83 109324
+xom_evidence_reuse sufficient full_history Increase of 83 89732
+xom_evidence_reuse sufficient replay Increased by 83 32976
+xom_evidence_reuse insufficient native 19.22 63242
+xom_evidence_reuse insufficient full_history 19.22 114954
+xom_evidence_reuse insufficient replay 19.22 94688

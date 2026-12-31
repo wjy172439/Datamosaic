@@ -1,0 +1,54 @@
+{
+  "frozen_on": "2026-12-31",
+  "reason": "RAPTOR pilot passed review. Original preregistration, Revision 1, and all existing RAPTOR runs, gates, skip records, and metrics.csv are frozen.",
+  "original_preregistration_sha256_file": [
+    "86b3b978d502ac48f8209dde0b49f324114d7e2f354befe309df1d25592e41ae  experiments/stage1_2_generalization/config/preregistration.json",
+    "c722d918f9a0aabe7664293ccc363c999c37cc096775159d1f70c43ccb965c0b  experiments/stage1_2_generalization/config/cases.json",
+    "1c721b3f8fdaf201accb72eaa82e376731c28c3f9a8bc2e117a7ea5c2f00c138  experiments/stage1_2_generalization/config/pdf_verification.json"
+  ],
+  "revision1_sha256_file": [
+    "65b964a07bffdad047c198e7fe7a2deac4b804be96b88233c4b185c380a599fc  config/preregistration_revision1.json",
+    "90202ba6b859698085fdd18b7d99b468ac11171e48edc1557b3f81981158421e  config/cases_revision1.json",
+    "d95b1a7ed94c11f083f1b0d6a7c4732a7d32517cf81c2b5c4a7af83562fe5cd9  config/revision1_notes.md"
+  ],
+  "file_sha256": {
+    "config/preregistration.json": "86b3b978d502ac48f8209dde0b49f324114d7e2f354befe309df1d25592e41ae",
+    "config/cases.json": "c722d918f9a0aabe7664293ccc363c999c37cc096775159d1f70c43ccb965c0b",
+    "config/pdf_verification.json": "1c721b3f8fdaf201accb72eaa82e376731c28c3f9a8bc2e117a7ea5c2f00c138",
+    "config/preregistration.sha256": "a7801d0253a2c585c47d56c3547070b6f359d3d00286185aa4c0c12761624747",
+    "config/preregistration_revision1.json": "65b964a07bffdad047c198e7fe7a2deac4b804be96b88233c4b185c380a599fc",
+    "config/cases_revision1.json": "90202ba6b859698085fdd18b7d99b468ac11171e48edc1557b3f81981158421e",
+    "config/revision1_notes.md": "d95b1a7ed94c11f083f1b0d6a7c4732a7d32517cf81c2b5c4a7af83562fe5cd9",
+    "config/preregistration_revision1.sha256": "ba220863639a7856a42761a87340f61cddc66c16ebde7bfa5a723ea4915839d1",
+    "metrics.csv": "62047f53540b3d52386cd318b4682a8edc9c4bbfe5a6f74be14496311de0818c"
+  },
+  "tree_sha256": {
+    "runs/precursor": {
+      "sha256": "91eb2725e4882212dcb11b6b0c7165e6760e0c7f2398eb2458939842259ba73f",
+      "file_count": 87
+    },
+    "runs/frozen": {
+      "sha256": "306e01226879e3507b38dd96fe751054efb21b8280829a608bf35343fa108238",
+      "file_count": 15
+    },
+    "runs/targets": {
+      "sha256": "0131521374e170bb6240ab0c15c61c75ebe7922edee76174f94567d9ef5cfa43",
+      "file_count": 112
+    },
+    "review/gates": {
+      "sha256": "70c3a9414878080c3ce7bb99c734105bc96346e5a935dd0a65907d12611ca781",
+      "file_count": 9
+    }
+  },
+  "kept_records": {
+    "raptor_knowledge_loss_contamination": "review/gates/raptor_knowledge_loss_contamination.json",
+    "skipped_targets": [
+      "runs/targets/raptor_knowledge_loss/main/native/skipped.json",
+      "runs/targets/raptor_knowledge_loss/main/native_short/skipped.json",
+      "runs/targets/raptor_knowledge_loss/main/full_history/skipped.json",
+      "runs/targets/raptor_knowledge_loss/main/replay/skipped.json"
+    ]
+  },
+  "docpilot_commit": "b8eb724",
+  "modify_docpilot_source": false
+}

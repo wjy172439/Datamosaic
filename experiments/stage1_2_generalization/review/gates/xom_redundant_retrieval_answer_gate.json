@@ -1,0 +1,8 @@
+{
+  "case": "xom_redundant_retrieval",
+  "status": "pass",
+  "precursor_answer": "2,349",
+  "verified": "2349",
+  "evidence_pages": [29],
+  "note": "The frozen assistant answer is 2,349. The archived page 29 table contains Total liquids production 2,349."
+}

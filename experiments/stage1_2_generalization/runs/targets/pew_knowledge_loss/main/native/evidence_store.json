@@ -1,0 +1,95 @@
+{
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::25::text::1": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::25::text::1",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::25",
+    "page": 25,
+    "modality": "mixed",
+    "content": "<sup></sup> How about your grandparents, as far as you know, are any of them of Hispanic or Latino origin or descent, or not? Thinking about your family history, as far as you know were any of your GREAT GRANDPARENTS or EARLIER ANCESTORS from Latin American or Spanish ancestry, or not? Combining the two surveys Some analyses in this report relied on combining data from both surveys. This was done by merging the two data files and adjusting the weights to that the two groups were proportional to their share of the total population. According to the 2015 American Community Survey, selfidentified Hispanics make up 16% of the nation’s non-institutionalized adult population, or account for 37.8 million adults. The share that do not identify as Hispanic, but say they have a Hispanic parent or grandparent was estimated to be just under 2% of all U.S. adults<sup>8</sup>, or 4.9 million. Consequently, the weights were scaled so that individuals who self-identify as Hispanic made up 89% of the combined sample and those who do not identify as Hispanics but say they have Hispanic ancestry made up 11%. The 2015 National Survey of Latinos Results for this study are partially based on telephone interviews conducted by SSRS for Pew Research Center among a nationally representative sample of 1,500 Latino respondents ages 18 and older. It was conducted on cellular and landline telephones from Oct. 21 through Nov. 30, 2015. For the full sample, a total of 705 respondents were U.S. born (including Puerto Rico), and 795 were foreign born (excluding Puerto Rico). For results based on the total sample, one can say with 95% confidence that the error attributable to sampling is plus or minus 3.3 percentage points. For this survey, SSRS used a staff of bilingual English- and Spanish-speaking interviewers who, when contacting a household, were able to offer respondents the option of completing the survey in Spanish or English. A total of 679 respondents (45%) were surveyed in Spanish, and 821 respondents (55%) were interviewed in English. Any person ages 18 or older who said they were of Latino origin or descent was eligible to complete the survey. 24 PEW RESEARCH CENTER <sup>8</sup> The share of all adults who say they have Hispanic ancestry but do not self-identify was estimated using all of the cases that were screened for the survey regardless of whether or not they were eventually determined to be eligible. www.pewresearch.org",
+    "provenance": {
+      "node_type": "document",
+      "title": "Page 25",
+      "bbox": null,
+      "metadata": {
+        "source": "mineru",
+        "page_markdown": "",
+        "mineru_page_index": 24,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page25.png"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::25::page_figure::2": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::25::page_figure::2",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::25",
+    "page": 25,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page25.png",
+      "kind": "page_screenshot",
+      "page": 25,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 24,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page25.png",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::3": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2::table::3",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::block::2",
+    "page": 26,
+    "modality": "table",
+    "content": {
+      "html": "<table><tr><td>2015 Nationar Survey or Latios detans Sample size 95% confidence level</td><td></td><td>Margin of error</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>Total Latinos U.S. born (incl. PR)</td><td>1,500</td><td>+/- 3.3% points</td></tr><tr><td>Foreign born (excl. PR)</td><td>705</td><td>+/- 4.8% points</td></tr><tr><td>Second generation</td><td>795</td><td>+/- 4.4% points</td></tr><tr><td>Third or higher generation</td><td>369</td><td>+/- 6.6% points</td></tr><tr><td>PEW RESEARCH CENTER</td><td>247</td><td>+/- 8.4% points</td></tr><tr><td></td><td></td><td></td></tr></table>",
+      "caption": "",
+      "footnote": "cellphone samples were provided by Marketing Systems Group (MSG)."
+    },
+    "provenance": {
+      "node_type": "table",
+      "title": "2015 National Survey of Latinos details",
+      "bbox": [
+        102,
+        270,
+        890,
+        488
+      ],
+      "metadata": {
+        "source": "mineru",
+        "block_type": "table",
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto"
+      },
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  },
+  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::4": {
+    "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26::page_figure::4",
+    "node_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::26",
+    "page": 26,
+    "modality": "image",
+    "content": {
+      "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page26.png",
+      "kind": "page_screenshot",
+      "page": 26,
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf",
+      "note": "Full page screenshot included for figure-level reading."
+    },
+    "provenance": {
+      "source": "page_screenshot",
+      "page_markdown": "",
+      "mineru_page_index": 25,
+      "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/auto",
+      "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/MMLongBench-Doc/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/Pew-Research-Center_Hispanic-Identity-Report_12.20.2017/screenshots/page26.png",
+      "doc_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf"
+    },
+    "confidence": 1.0
+  }
+}

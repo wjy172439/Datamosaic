@@ -1,0 +1,7 @@
+{
+  "case": "xom_knowledge_loss",
+  "turn": 1,
+  "seed": 7,
+  "history_passed": [],
+  "agent_input": "For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition."
+}

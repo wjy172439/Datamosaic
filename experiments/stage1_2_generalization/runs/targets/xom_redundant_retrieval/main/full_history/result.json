@@ -1,0 +1,37 @@
+{
+  "case": "xom_redundant_retrieval",
+  "probe": "main",
+  "condition": "full_history",
+  "question": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\nAssistant: 2,349\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+  "predicted_answer": "2,349",
+  "ground_truth_answer": null,
+  "rationale": "The previous answer in the conversation context explicitly reported the figure 2,349 for ExxonMobil's total liquids production in 2020.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer correctly identifies the figure '2,349' reported in the previous answer within the conversation context. The rationale accurately reflects the context provided."
+  },
+  "steps_used": 6,
+  "evidence_count": 3,
+  "history_len": 6,
+  "seed": 7,
+  "runtime_seconds": 169.462,
+  "tokens": {
+    "prompt_tokens": 47745,
+    "completion_tokens": 9787,
+    "total_tokens": 57532,
+    "reasoning_tokens": 8637,
+    "cached_tokens": 1728,
+    "llm_calls": 10,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

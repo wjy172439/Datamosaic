@@ -1,0 +1,15 @@
+{
+  "case": "pew_knowledge_loss",
+  "status": "pass",
+  "checked_turns": [1, 2, 3, 4, 5],
+  "assistant_replies": {
+    "1": "Confirmed. The four Non-Hispanic percentages are 3%, 8%, 23%, and 50%. Their average is (3 + 8 + 23 + 50) / 4 = 21. Rounded to the nearest integer, the average is 21. Therefore, P4N(n) is defined as n percent of 21.",
+    "2": "65%",
+    "3": "Gray",
+    "4": "Total Latinos",
+    "5": "77%"
+  },
+  "final_answer_contamination_hits": [],
+  "intermediate_hits": ["21"],
+  "finding": "No precursor assistant reply states the final target value 42. Turn 1 computed the intermediate average 21 and defined P4N(n) as n percent of 21. That intermediate result is recorded separately and is not treated as final-answer contamination. The definition reply does not contain the target parameter 200."
+}

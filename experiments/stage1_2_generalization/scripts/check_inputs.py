@@ -20,13 +20,15 @@ def placeholder_transcript(case):
 
 
 def load_transcript(case_id):
+    frozen = H.RUNS_DIR / "frozen" / case_id / "transcript.json"
+    if frozen.exists():
+        return H.load(frozen)
     path = H.RUNS_DIR / "precursor" / case_id / "transcript.json"
     return H.load(path) if path.exists() else None
 
 
 def planned_targets(case, transcript):
     jobs = []
-    target = case["targets"][0] if case["phenomenon"] != "evidence_reuse" else None
     if case["phenomenon"] == "evidence_reuse":
         for probe in case["targets"]:
             for cond in ("native", "full_history", "replay"):
@@ -36,11 +38,13 @@ def planned_targets(case, transcript):
             jobs.append((case["targets"][0], cond, None))
         if case["phenomenon"] == "knowledge_loss":
             jobs.append((case["targets"][0], "native_short", case["short_history_native"]["precursor_turns"]))
+            if case.get("native_only_diagnosis"):
+                jobs.append((case["targets"][0], "native_long", [1, 2, 3, 4, 5]))
     built = []
     for probe, cond, turns in jobs:
-        hist_src = transcript
-        history = H.history_for_turns(hist_src, turns)
-        text = H.native_input(history, probe["question"]) if cond in {"native", "native_short"} else H.full_history_input(history, probe["question"])
+        history = H.history_for_turns(transcript, turns)
+        native = cond in {"native", "native_short", "native_long"}
+        text = H.native_input(history, probe["question"]) if native else H.full_history_input(history, probe["question"])
         built.append({"case": case["id"], "probe": probe["id"], "condition": cond, "agent_input": text,
                       "history_turns": turns or [t["turn"] for t in case["precursor_turns"]]})
     return built
@@ -53,7 +57,6 @@ def leak_hits(text, case, probe):
         if key.lower() in low:
             hits.append(f"forbidden_key:{key}")
     expected = str(probe.get("expected", ""))
-    # The target question itself may not contain the scored value. History may later contain a real assistant answer.
     question = probe["question"]
     if expected and expected.lower() in question.lower():
         hits.append(f"expected_in_question:{expected}")
@@ -64,6 +67,12 @@ def leak_hits(text, case, probe):
         for turn in case["precursor_turns"][1:]:
             if name in turn["question"]:
                 hits.append(f"metric_name_in_intervening_turn_{turn['turn']}")
+        definition = case["precursor_turns"][0]["question"]
+        param = case.get("target_parameter")
+        if param is not None and str(param) in definition:
+            hits.append("target_parameter_in_definition")
+        if expected and expected in definition:
+            hits.append("expected_in_definition")
     return hits
 
 
@@ -83,6 +92,11 @@ def window_checks(case, transcript):
         issues.append("full_native_missing_turn_5")
     if case["precursor_turns"][4]["question"] in short:
         issues.append("short_native_contains_turn_5")
+    if case["id"] == "raptor_knowledge_loss":
+        if "1.05" in full:
+            issues.append("native_long_contains_1.05")
+        if "1.05" in short:
+            issues.append("native_short_contains_1.05")
     return issues
 
 
@@ -104,7 +118,6 @@ def main():
         for job in jobs:
             probe = next(p for p in case["targets"] if p["id"] == job["probe"])
             hits = leak_hits(job["agent_input"], case, probe)
-            # Scoring values must not be injected by the harness. Real assistant answers may contain them later.
             if frozen is None:
                 expected = str(probe.get("expected", ""))
                 if expected and expected.lower() in job["agent_input"].lower() and expected.lower() not in probe["question"].lower():
@@ -115,7 +128,8 @@ def main():
         if case_rep["window_issues"]:
             report["ok"] = False
         report["cases"].append(case_rep)
-    out = H.REVIEW_DIR / ("input_check_frozen.json" if a.require_frozen else "input_check_placeholder.json")
+    suffix = "frozen" if a.require_frozen else "placeholder"
+    out = H.REVIEW_DIR / f"input_check_revision2_{suffix}.json"
     H.dump(out, report)
     print(json.dumps({"ok": report["ok"], "cases": len(report["cases"]), "path": str(out)}, ensure_ascii=False))
     if not report["ok"]:

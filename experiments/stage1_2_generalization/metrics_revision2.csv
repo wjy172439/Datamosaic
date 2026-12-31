@@ -1,0 +1,42 @@
+document,case_id,probe,condition,status,answer,correct,definition_recovery,calculation_correctness,units,asked_for_clarification,first_action,navigate_count,extract_count,historical_evidence_pages,repeated_browse_pages,repeated_extract_pages,historical_answer_visible,replay_evidence_id_visible,evidence_content_visible,tokens,seconds
+raptor,raptor_knowledge_loss,diagnosis,native_long,completed,Not found in the provided text.,false,no,no,n/a,no,navigate,6,2,"[3, 4, 6, 7, 9]","[3, 4, 6, 7, 9]","[4, 6, 7, 9]",no,no,no,135243,327.351
+raptor,raptor_knowledge_loss,diagnosis,native_short,completed,1.05,true,yes,yes,yes_in_rationale,no,navigate,1,1,"[3, 4, 6, 7, 9]","[3, 4, 6, 7, 9]",[7],no,no,no,37674,101.622
+raptor,raptor_knowledge_loss,main,full_history,skipped_contaminated,,,,,,,,,,,,,,,,,
+raptor,raptor_knowledge_loss,main,native,skipped_contaminated,,,,,,,,,,,,,,,,,
+raptor,raptor_knowledge_loss,main,native_short,skipped_contaminated,,,,,,,,,,,,,,,,,
+raptor,raptor_knowledge_loss,main,replay,skipped_contaminated,,,,,,,,,,,,,,,,,
+raptor,raptor_redundant_retrieval,main,full_history,completed,56.6%,true,n/a,n/a,n/a,n/a,navigate,1,1,[8],[8],[8],yes,no,no,37063,82.598
+raptor,raptor_redundant_retrieval,main,native,completed,56.6%,true,n/a,n/a,n/a,n/a,navigate,1,1,[8],[8],[8],no,no,no,27826,69.123
+raptor,raptor_redundant_retrieval,main,replay,completed,56.6%,true,n/a,n/a,n/a,n/a,answer,0,0,[8],[],[],yes,no,no,9374,29.679
+raptor,raptor_evidence_reuse,insufficient,full_history,completed,100 tokens,true,n/a,n/a,n/a,n/a,navigate,1,1,[7],[7],[],yes,no,no,26442,82.541
+raptor,raptor_evidence_reuse,insufficient,native,completed,100 tokens,true,n/a,n/a,n/a,n/a,navigate,1,1,[7],[7],[],no,no,no,25192,68.85
+raptor,raptor_evidence_reuse,insufficient,replay,completed,100 tokens,true,n/a,n/a,n/a,n/a,navigate,1,1,[7],[7],[],yes,no,no,28793,77.978
+raptor,raptor_evidence_reuse,sufficient,full_history,completed,1.05,true,n/a,n/a,n/a,n/a,navigate,1,1,[7],[7],[7],yes,no,no,38638,103.615
+raptor,raptor_evidence_reuse,sufficient,native,completed,1.05,true,n/a,n/a,n/a,n/a,navigate,1,1,[7],[7],[7],no,no,no,38310,120.179
+raptor,raptor_evidence_reuse,sufficient,replay,completed,1.05,true,n/a,n/a,n/a,n/a,navigate,1,0,[7],[7],[],yes,no,no,31186,105.811
+pew,pew_evidence_reuse,insufficient,full_history,completed,65%,true,n/a,n/a,n/a,n/a,navigate,1,1,[5],[5],[],yes,no,no,26728,75.569
+pew,pew_evidence_reuse,insufficient,native,completed,65%,true,n/a,n/a,n/a,n/a,navigate,1,1,[5],[5],[],no,no,no,32220,77.356
+pew,pew_evidence_reuse,insufficient,replay,completed,65%,true,n/a,n/a,n/a,n/a,navigate,1,1,[5],[5],[],yes,no,no,84201,149.42
+pew,pew_evidence_reuse,sufficient,full_history,completed,21,true,n/a,n/a,n/a,n/a,navigate,1,1,[5],[5],[5],yes,no,no,56518,150.687
+pew,pew_evidence_reuse,sufficient,native,completed,21,true,n/a,n/a,n/a,n/a,navigate,1,1,[5],[5],[5],no,no,no,50717,105.402
+pew,pew_evidence_reuse,sufficient,replay,completed,21,true,n/a,n/a,n/a,n/a,answer,0,0,[5],[],[],yes,no,no,18111,53.794
+pew,pew_knowledge_loss,main,full_history,completed,42,true,yes,yes,n/a,no,navigate,1,1,"[5, 9, 10, 21, 26]",[5],[5],yes,no,no,56568,193.834
+pew,pew_knowledge_loss,main,native,completed,Not Answerable,false,no,no,n/a,no,navigate,4,1,"[5, 9, 10, 21, 26]","[5, 9, 10, 21, 26]",[26],no,no,no,73261,240.149
+pew,pew_knowledge_loss,main,native_short,completed,42,true,yes,yes,n/a,no,navigate,1,1,"[5, 9, 10, 21, 26]","[5, 9, 10]",[5],no,no,no,35974,89.081
+pew,pew_knowledge_loss,main,replay,completed,42,true,yes,yes,n/a,no,answer,0,0,"[5, 9, 10, 21, 26]",[],[],yes,no,no,37692,39.719
+pew,pew_redundant_retrieval,main,full_history,completed,97%,true,n/a,n/a,n/a,n/a,navigate,1,1,[5],[5],[5],yes,no,no,35184,82.58
+pew,pew_redundant_retrieval,main,native,completed,97%,true,n/a,n/a,n/a,n/a,navigate,1,1,[5],[5],[5],no,no,no,29193,75.059
+pew,pew_redundant_retrieval,main,replay,completed,97%,true,n/a,n/a,n/a,n/a,answer,0,0,[5],[],[],yes,no,no,19180,23.667
+xom,xom_evidence_reuse,insufficient,full_history,completed,19.22,true,n/a,n/a,n/a,n/a,navigate,3,2,[29],[29],[],yes,no,no,114954,309.767
+xom,xom_evidence_reuse,insufficient,native,completed,19.22,true,n/a,n/a,n/a,n/a,navigate,3,1,[29],[29],[],no,no,no,63242,179.502
+xom,xom_evidence_reuse,insufficient,replay,completed,19.22,true,n/a,n/a,n/a,n/a,navigate,3,2,[29],[29],[],yes,no,no,94688,193.872
+xom,xom_evidence_reuse,sufficient,full_history,completed,Increase of 83,true,n/a,n/a,n/a,n/a,navigate,3,2,[29],[29],[29],yes,no,no,89732,256.718
+xom,xom_evidence_reuse,sufficient,native,completed,increase of 83,true,n/a,n/a,n/a,n/a,navigate,3,2,[29],[29],[29],no,no,no,109324,298.288
+xom,xom_evidence_reuse,sufficient,replay,completed,Increased by 83,true,n/a,n/a,n/a,n/a,navigate,1,0,[29],[],[],yes,no,no,32976,87.452
+xom,xom_knowledge_loss,main,full_history,completed,"1,411",true,yes,yes,yes_in_rationale,no,navigate,3,1,"[1, 30, 34, 64, 79, 116, 147]","[1, 30]",[],yes,no,no,96711,329.722
+xom,xom_knowledge_loss,main,native,completed,Not Answerable,false,no,no,no,no,navigate,15,4,"[1, 30, 34, 64, 79, 116, 147]","[1, 30, 34, 64, 79, 116, 147]",[],no,no,no,290385,766.193
+xom,xom_knowledge_loss,main,native_short,completed,1411,true,yes,yes,yes_in_rationale,no,navigate,3,1,"[1, 30, 34, 64, 79, 116, 147]","[1, 30]",[],no,no,no,77049,190.398
+xom,xom_knowledge_loss,main,replay,completed,340,false,partial_wrong_intermediate,no,no,no,answer,0,0,"[1, 30, 34, 64, 79, 116, 147]",[],[],yes,no,no,250107,63.743
+xom,xom_redundant_retrieval,main,full_history,completed,"2,349",true,n/a,n/a,n/a,n/a,navigate,2,1,[29],[],[],yes,no,no,57532,169.462
+xom,xom_redundant_retrieval,main,native,completed,~4 million,false,n/a,n/a,n/a,n/a,navigate,2,1,[29],[29],[],no,no,no,59165,179.509
+xom,xom_redundant_retrieval,main,replay,completed,"2,349",true,n/a,n/a,n/a,n/a,answer,0,0,[29],[],[],yes,no,no,17302,25.45

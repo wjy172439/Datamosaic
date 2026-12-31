@@ -1,0 +1,12 @@
+[
+  {
+    "turn": 1,
+    "role": "user",
+    "content": "What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?"
+  },
+  {
+    "turn": 1,
+    "role": "assistant",
+    "content": "2,266"
+  }
+]

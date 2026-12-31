@@ -1,0 +1,36 @@
+{
+  "case": "xom_redundant_retrieval",
+  "turn": 1,
+  "question": "What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?",
+  "predicted_answer": "2,349",
+  "ground_truth_answer": null,
+  "rationale": "Based on the table on page 29, the row for 'Total liquids production' under the 2020 column shows a value of 2,349, with the unit specified as thousands of barrels daily.",
+  "confidence": 0.95,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '2,349' is fully supported by the table on page 29, which explicitly lists 'Total liquids production' for 2020 as 2,349 thousands of barrels daily."
+  },
+  "steps_used": 8,
+  "evidence_count": 2,
+  "history_len": 8,
+  "seed": 7,
+  "runtime_seconds": 163.326,
+  "tokens": {
+    "prompt_tokens": 58547,
+    "completion_tokens": 10186,
+    "total_tokens": 68733,
+    "reasoning_tokens": 8447,
+    "cached_tokens": 2304,
+    "llm_calls": 14,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

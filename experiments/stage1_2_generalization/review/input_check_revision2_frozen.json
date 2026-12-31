@@ -1,0 +1,185 @@
+{
+  "document": "xom",
+  "cases": [
+    {
+      "id": "xom_knowledge_loss",
+      "used_frozen_transcript": true,
+      "jobs": [
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What is the stock symbol for Exxon Mobil Corporation?\n- Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\n- What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\n- What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\n\nCurrent question:\nWhat is X9L(17)?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 428
+        },
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: XOM\nUser: Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\nAssistant: Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020.\nUser: What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\nAssistant: 4.10%\nUser: What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\nAssistant: 741\n\nCurrent question:\nWhat is X9L(17)?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 822
+        },
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\nAssistant: Confirmed. X9L(d) = d * 20.\nUser: What is the stock symbol for Exxon Mobil Corporation?\nAssistant: XOM\nUser: Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\nAssistant: Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020.\nUser: What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\nAssistant: 4.10%\nUser: What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?\nAssistant: 741\n\nCurrent question:\nWhat is X9L(17)?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 822
+        },
+        {
+          "case": "xom_knowledge_loss",
+          "probe": "main",
+          "condition": "native_short",
+          "agent_input": "Conversation context:\n- For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition.\n- What is the stock symbol for Exxon Mobil Corporation?\n- Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values.\n- What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?\n\nCurrent question:\nWhat is X9L(17)?",
+          "history_turns": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 522
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "xom_redundant_retrieval",
+      "used_frozen_transcript": true,
+      "jobs": [
+        {
+          "case": "xom_redundant_retrieval",
+          "probe": "main",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 203
+        },
+        {
+          "case": "xom_redundant_retrieval",
+          "probe": "main",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\nAssistant: 2,349\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 224
+        },
+        {
+          "case": "xom_redundant_retrieval",
+          "probe": "main",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\nAssistant: 2,349\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 224
+        }
+      ],
+      "window_issues": []
+    },
+    {
+      "id": "xom_evidence_reuse",
+      "used_frozen_transcript": true,
+      "jobs": [
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 281
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 302
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "sufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 302
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "native",
+          "agent_input": "Conversation context:\n- What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 194
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "full_history",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 215
+        },
+        {
+          "case": "xom_evidence_reuse",
+          "probe": "insufficient",
+          "condition": "replay",
+          "agent_input": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+          "history_turns": [
+            1
+          ],
+          "leak_hits": [],
+          "agent_input_chars": 215
+        }
+      ],
+      "window_issues": []
+    }
+  ],
+  "ok": true
+}

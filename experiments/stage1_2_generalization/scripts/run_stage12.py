@@ -1,7 +1,8 @@
 """Stage 1.2 runner. Usage examples:
-python scripts/run_stage12.py --precursor --document raptor
-python scripts/run_stage12.py --freeze --document raptor
-python scripts/run_stage12.py --targets --document raptor
+python scripts/run_stage12.py --precursor --document pew
+python scripts/run_stage12.py --freeze --document pew
+python scripts/run_stage12.py --targets --document pew
+python scripts/run_stage12.py --native-kl-diagnosis --document raptor
 """
 from __future__ import annotations
 
@@ -11,7 +12,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import harness as H
 
-ALLOWED = {"raptor"}
+ALLOWED = {"raptor", "pew", "xom"}
+FROZEN_RAPTOR = {"raptor"}
 
 
 def precursor_dir(case_id, turn):
@@ -22,9 +24,15 @@ def target_dir(case_id, probe, cond):
     return H.RUNS_DIR / "targets" / case_id / probe / cond
 
 
+def diagnosis_dir(cond):
+    return H.RUNS_DIR / "targets" / "raptor_knowledge_loss" / "diagnosis" / cond
+
+
 def collect_precursor(document):
     if document not in ALLOWED:
         raise SystemExit(f"{document} is held until later review")
+    if document in FROZEN_RAPTOR:
+        raise SystemExit("RAPTOR precursor runs are frozen and cannot be recollected")
     for case in H.CASES["cases"]:
         if case["document"] != document:
             continue
@@ -51,6 +59,8 @@ def collect_precursor(document):
 def freeze_document(document):
     if document not in ALLOWED:
         raise SystemExit(f"{document} is held until later review")
+    if document in FROZEN_RAPTOR:
+        raise SystemExit("RAPTOR frozen histories are frozen and cannot be rewritten")
     for case in H.CASES["cases"]:
         if case["document"] != document:
             continue
@@ -89,29 +99,29 @@ def require_gates(case):
         g = H.load(p)
         if g.get("status") not in {"pass", "matched"}:
             blocked.append(f"{p.name}:{g.get('status')}")
-    # contaminated or mismatched cases keep their frozen history and are not retargeted
     return blocked
 
 
 def run_targets(document):
     if document not in ALLOWED:
         raise SystemExit(f"{document} is held until later review")
+    if document in FROZEN_RAPTOR:
+        raise SystemExit("Existing RAPTOR target runs are frozen. Use --native-kl-diagnosis for the two new Native runs.")
     for case in H.CASES["cases"]:
         if case["document"] != document:
             continue
         blocked = require_gates(case)
         transcript = H.load(H.RUNS_DIR / "frozen" / case["id"] / "transcript.json")
         replay = H.load(H.RUNS_DIR / "frozen" / case["id"] / "replay_records.json")
-        probes = case["targets"]
         jobs = []
-        for probe in probes:
+        for probe in case["targets"]:
             for cond in ("native", "full_history", "replay"):
                 jobs.append((probe, cond, None))
         if case["phenomenon"] == "knowledge_loss":
             jobs.append((case["targets"][0], "native_short", case["short_history_native"]["precursor_turns"]))
         for probe, cond, turns in jobs:
             out = target_dir(case["id"], probe["id"], cond)
-            if (out / "result.json").exists():
+            if (out / "result.json").exists() or (out / "skipped.json").exists():
                 print("skip existing", out, flush=True)
                 continue
             if blocked:
@@ -130,6 +140,48 @@ def run_targets(document):
             print(case["id"], probe["id"], cond, res.get("predicted_answer"), res["tokens"]["total_tokens"], flush=True)
 
 
+def run_native_kl_diagnosis():
+    case = H.case_by_id("raptor_knowledge_loss")
+    spec = case["native_only_diagnosis"]
+    transcript = H.load(H.RUNS_DIR / "frozen" / case["id"] / "transcript.json")
+    probe = case["targets"][0]
+    definition = case["precursor_turns"][0]["question"]
+    checks = {}
+    for cond, turns in (("native_short", spec["conditions"]["native_short"]["precursor_turns"]),
+                        ("native_long", spec["conditions"]["native_long"]["precursor_turns"])):
+        history = H.history_for_turns(transcript, turns)
+        text = H.native_input(history, probe["question"])
+        checks[cond] = {
+            "history_turns": turns,
+            "agent_input": text,
+            "contains_1_05": "1.05" in text,
+            "contains_definition": definition in text,
+            "contains_r7k": "R7K" in text,
+        }
+    if checks["native_short"]["contains_1_05"] or checks["native_long"]["contains_1_05"]:
+        raise SystemExit("Native KL diagnosis input contains 1.05")
+    if not checks["native_short"]["contains_definition"]:
+        raise SystemExit("Native Short input is missing the R7K definition")
+    if checks["native_long"]["contains_definition"]:
+        raise SystemExit("Native Long input still contains the R7K definition")
+    H.dump(H.REVIEW_DIR / "raptor_native_kl_input_check.json", checks)
+    for cond in ("native_short", "native_long"):
+        out = diagnosis_dir(cond)
+        if (out / "result.json").exists():
+            print("skip existing", out, flush=True)
+            continue
+        out.mkdir(parents=True, exist_ok=True)
+        turns = spec["conditions"][cond]["precursor_turns"]
+        history = H.history_for_turns(transcript, turns)
+        text = H.native_input(history, probe["question"])
+        H.dump(out / "input.json", {"case": case["id"], "probe": probe["id"], "condition": cond, "seed": 7,
+                                    "history_passed": history, "agent_input": text, "replay_ids": [],
+                                    "diagnosis": "raptor_native_only_knowledge_loss"})
+        res = H.run_docpilot(text, out, "raptor", seed=7, replay_records=[])
+        H.dump(out / "result.json", {"case": case["id"], "probe": probe["id"], "condition": cond, **res})
+        print(case["id"], "diagnosis", cond, res.get("predicted_answer"), res["tokens"]["total_tokens"], flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--document", required=True, choices=["raptor", "pew", "xom"])
@@ -137,11 +189,16 @@ def main():
     g.add_argument("--precursor", action="store_true")
     g.add_argument("--freeze", action="store_true")
     g.add_argument("--targets", action="store_true")
+    g.add_argument("--native-kl-diagnosis", action="store_true")
     a = ap.parse_args()
     if a.precursor:
         collect_precursor(a.document)
     elif a.freeze:
         freeze_document(a.document)
+    elif a.native_kl_diagnosis:
+        if a.document != "raptor":
+            raise SystemExit("Native KL diagnosis is RAPTOR only")
+        run_native_kl_diagnosis()
     else:
         run_targets(a.document)
 

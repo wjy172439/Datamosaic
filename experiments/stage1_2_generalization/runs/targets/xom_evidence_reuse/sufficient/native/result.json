@@ -1,0 +1,37 @@
+{
+  "case": "xom_evidence_reuse",
+  "probe": "sufficient",
+  "condition": "native",
+  "question": "Conversation context:\n- What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\n\nCurrent question:\nUsing total liquids production, by how many thousands of barrels daily did 2020 production change relative to 2018? State the direction and the amount.",
+  "predicted_answer": "increase of 83",
+  "ground_truth_answer": null,
+  "rationale": "According to the 'Total liquids production' row in the Oil and Gas Production table, production was 2,349 thousand barrels daily in 2020 and 2,266 thousand barrels daily in 2018. The difference is 2,349 - 2,266 = 83, representing an increase of 83 thousand barrels daily.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer is fully supported by the evidence. The table on page 29 shows Total liquids production was 2,349 thousand barrels daily in 2020 and 2,266 thousand barrels daily in 2018. The difference is an increase of 83 thousand barrels daily, which matches the candidate answer exactly."
+  },
+  "steps_used": 12,
+  "evidence_count": 2,
+  "history_len": 12,
+  "seed": 7,
+  "runtime_seconds": 298.288,
+  "tokens": {
+    "prompt_tokens": 92242,
+    "completion_tokens": 17082,
+    "total_tokens": 109324,
+    "reasoning_tokens": 13904,
+    "cached_tokens": 5760,
+    "llm_calls": 21,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [],
+  "initial_evidence_state": "in_progress",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate"
+  ]
+}

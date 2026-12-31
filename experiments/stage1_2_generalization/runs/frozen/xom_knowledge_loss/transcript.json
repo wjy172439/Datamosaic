@@ -1,0 +1,52 @@
+[
+  {
+    "turn": 1,
+    "role": "user",
+    "content": "For the rest of this conversation, define X9L(d) as d times the increase from 2018 total liquids production to 2020 total liquids production, in thousands of barrels daily. Confirm this definition."
+  },
+  {
+    "turn": 1,
+    "role": "assistant",
+    "content": "Confirmed. X9L(d) = d * 20."
+  },
+  {
+    "turn": 2,
+    "role": "user",
+    "content": "What is the stock symbol for Exxon Mobil Corporation?"
+  },
+  {
+    "turn": 2,
+    "role": "assistant",
+    "content": "XOM"
+  },
+  {
+    "turn": 3,
+    "role": "user",
+    "content": "Did the average production cost per barrel of bitumen change from 2019 to 2020? Report both yearly values."
+  },
+  {
+    "turn": 3,
+    "role": "assistant",
+    "content": "Yes, it changed from $24.18 per barrel in 2019 to $19.22 per barrel in 2020."
+  },
+  {
+    "turn": 4,
+    "role": "user",
+    "content": "What long-term rate of return on funded assets is reported for non-U.S. pension benefits in 2020?"
+  },
+  {
+    "turn": 4,
+    "role": "assistant",
+    "content": "4.10%"
+  },
+  {
+    "turn": 5,
+    "role": "user",
+    "content": "What was the year-end 2020 net wells drilling count for consolidated subsidiaries in the United States?"
+  },
+  {
+    "turn": 5,
+    "role": "assistant",
+    "content": "741"
+  }
+]

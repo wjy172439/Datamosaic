@@ -1,0 +1,18 @@
+[
+  {
+    "archive_index": 0,
+    "source_turn": 1,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+    "fingerprint": "fe925531cef96867fd99d6beca58c21711e5b4de",
+    "action": "keep"
+  },
+  {
+    "archive_index": 1,
+    "source_turn": 1,
+    "original_evidence_id": "NYSE_XOM_2020.pdf::page::29::page_figure::2",
+    "replay_evidence_id": "NYSE_XOM_2020.pdf::page::29::page_figure::2",
+    "fingerprint": "738bc62648a31ca334ba8e1553edff549d9beef8",
+    "action": "keep"
+  }
+]

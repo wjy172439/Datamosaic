@@ -1,0 +1,18 @@
+{
+  "case": "xom_redundant_retrieval",
+  "probe": "main",
+  "condition": "native",
+  "seed": 7,
+  "history_passed": [
+    {
+      "role": "user",
+      "content": "What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?"
+    },
+    {
+      "role": "assistant",
+      "content": "2,349"
+    }
+  ],
+  "agent_input": "Conversation context:\n- What was ExxonMobil's total liquids production in 2020, in thousands of barrels daily?\n\nCurrent question:\nWhat 2020 total liquids production figure did the previous answer report?",
+  "replay_ids": []
+}

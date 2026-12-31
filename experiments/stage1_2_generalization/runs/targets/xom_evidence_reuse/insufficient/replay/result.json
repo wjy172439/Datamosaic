@@ -1,0 +1,43 @@
+{
+  "case": "xom_evidence_reuse",
+  "probe": "insufficient",
+  "condition": "replay",
+  "question": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+  "predicted_answer": "19.22",
+  "ground_truth_answer": null,
+  "rationale": "Based on the table 'Production Prices and Production Costs' on page 30, under the 'During 2020' section, the row for 'Average production costs, per barrel - bitumen' shows a total value of 19.22 dollars per unit.",
+  "confidence": 1.0,
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '19.22' is fully supported by the table 'B. Production Prices and Production Costs' on page 30, which shows the 2020 average production cost per barrel of bitumen as 19.22 dollars."
+  },
+  "steps_used": 8,
+  "evidence_count": 4,
+  "history_len": 8,
+  "seed": 7,
+  "runtime_seconds": 193.872,
+  "tokens": {
+    "prompt_tokens": 84624,
+    "completion_tokens": 10064,
+    "total_tokens": 94688,
+    "reasoning_tokens": 8261,
+    "cached_tokens": 1152,
+    "llm_calls": 14,
+    "failed_calls": 0
+  },
+  "initial_evidence_ids": [
+    "NYSE_XOM_2020.pdf::page::29::block::3::table::1",
+    "NYSE_XOM_2020.pdf::page::29::page_figure::2"
+  ],
+  "initial_evidence_state": "pending",
+  "first_action": "navigate",
+  "initial_available_actions": [
+    "navigate",
+    "focus",
+    "solver",
+    "answer"
+  ]
+}

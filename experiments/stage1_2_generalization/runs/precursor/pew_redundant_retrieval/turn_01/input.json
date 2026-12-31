@@ -1,0 +1,7 @@
+{
+  "case": "pew_redundant_retrieval",
+  "turn": 1,
+  "seed": 7,
+  "history_passed": [],
+  "agent_input": "In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as Hispanic or Latino?"
+}

@@ -7,7 +7,7 @@ from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_DIR, RUNS_DIR, REVIEW_DIR = ROOT / "config", ROOT / "runs", ROOT / "review"
-CASES = json.loads((CONFIG_DIR / "cases_revision1.json").read_text(encoding="utf-8"))
+CASES = json.loads((CONFIG_DIR / "cases_revision2.json").read_text(encoding="utf-8"))
 
 
 def _find(env, *candidates):

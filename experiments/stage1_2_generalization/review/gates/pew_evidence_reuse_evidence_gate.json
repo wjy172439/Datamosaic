@@ -1,0 +1,37 @@
+{
+  "case": "pew_evidence_reuse",
+  "status": "matched",
+  "manual_review": true,
+  "conversation": [
+    {"role": "user", "content": "In the chart of U.S. adults with Hispanic ancestry, what percentage of foreign-born adults self-identify as non-Hispanic?"},
+    {"role": "assistant", "content": "3%"}
+  ],
+  "evidence_records": [
+    {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::1",
+      "page": 5,
+      "modality": "image",
+      "note": "The cropped zoom shows generation labels and only the left edge of the bars. The numeric Non-Hispanic values are not readable in this crop."
+    },
+    {
+      "evidence_id": "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::2",
+      "page": 5,
+      "modality": "image",
+      "contains_3": true,
+      "contains_8": true,
+      "contains_23": true,
+      "contains_50": true,
+      "contains_65": false,
+      "note": "The full page 5 screenshot shows Non-Hispanic bars 3, 8, 23, and 50. It does not show the origin-country label 65%."
+    }
+  ],
+  "sufficient_probe": {
+    "status": "matched",
+    "reason": "The frozen conversation states only 3%. The archived full page 5 screenshot contains all four Non-Hispanic percentages 3, 8, 23, and 50, which are required for the rounded average. Replay therefore has the values needed for the sufficient probe. Full History and Native still start with an empty evidence store."
+  },
+  "insufficient_probe": {
+    "status": "matched",
+    "reason": "The frozen conversation and the full page 5 evidence do not contain 65% or the origin-country label fact. The insufficient probe still requires new retrieval."
+  },
+  "history_or_evidence_modified": false
+}

@@ -1,0 +1,97 @@
+{
+  "supporting_evidence_ids": [
+    "NYSE_XOM_2020.pdf::page::14::page_figure::1",
+    "NYSE_XOM_2020.pdf::page::15::block::0::figure::2",
+    "NYSE_XOM_2020.pdf::page::15::page_figure::3"
+  ],
+  "records": {
+    "NYSE_XOM_2020.pdf::page::14::page_figure::1": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::14::page_figure::1",
+      "node_id": "NYSE_XOM_2020.pdf::page::14",
+      "page": 14,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page14.png",
+        "kind": "page_screenshot",
+        "page": 14,
+        "doc_id": "NYSE_XOM_2020.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 13,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page14.png",
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::15::block::0::figure::2": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::15::block::0::figure::2",
+      "node_id": "NYSE_XOM_2020.pdf::page::15::block::0",
+      "page": 15,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+        "caption": "",
+        "footnote": "",
+        "image_url": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+        "title": "Figure on page 15",
+        "summary": "",
+        "text": "",
+        "bbox": [
+          117,
+          139,
+          937,
+          434
+        ],
+        "node_type": "figure",
+        "page": 15,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "provenance": {
+        "node_type": "figure",
+        "title": "Figure on page 15",
+        "bbox": [
+          117,
+          139,
+          937,
+          434
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "image",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+          "original_image_path": "images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg"
+        },
+        "summary": "",
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::15::page_figure::3": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::3",
+      "node_id": "NYSE_XOM_2020.pdf::page::15",
+      "page": 15,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png",
+        "kind": "page_screenshot",
+        "page": 15,
+        "doc_id": "NYSE_XOM_2020.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 14,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png",
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

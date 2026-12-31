@@ -1,0 +1,8 @@
+{
+  "case": "pew_redundant_retrieval",
+  "status": "pass",
+  "precursor_answer": "97%",
+  "verified": "97",
+  "evidence_pages": [5],
+  "note": "The frozen assistant answer is 97%. The archived page 5 paragraph states that 97% of immigrant adults from Latin America or Spain say they are Hispanic. The archived chart image also shows the foreign-born Hispanic bar as 97%."
+}

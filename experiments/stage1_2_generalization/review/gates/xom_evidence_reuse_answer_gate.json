@@ -1,0 +1,8 @@
+{
+  "case": "xom_evidence_reuse",
+  "status": "pass",
+  "precursor_answer": "2,266",
+  "verified": "2266",
+  "evidence_pages": [29],
+  "note": "The frozen assistant answer is 2,266. The archived page 29 table contains 2,266."
+}

@@ -1,0 +1,1810 @@
+{
+  "question": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+  "document_ids": [
+    "NYSE_XOM_2020.pdf"
+  ],
+  "current_plan": [],
+  "history": [
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The evidence state indicates that navigation is in progress but no candidate pages have been identified yet. The document has 148 pages. I need to start navigating the document to find pages that mention the 2020 average production cost per barrel of bitumen. I will inspect the first 10 pages.",
+        "args": {
+          "query": "2020 average production cost per barrel of bitumen",
+          "pages": "1-10"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 1-10 and found 0 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "2020 average production cost per barrel of bitumen",
+          "modal": "image",
+          "target_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "page_set": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "candidate_pages": [],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148
+            ]
+          ],
+          "reason": "The requested information regarding the '2020 average production cost per barrel of bitumen' is typically found in the 'Upstream' operational or financial review section. According to the Table of Contents on Page 2, the 'Upstream' section begins at page XII (likely page 12 or later). None of the currently provided pages (1-10) contain this specific operational cost data. Further pages are needed to locate the Upstream section.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [],
+            "reason": "The requested information regarding the '2020 average production cost per barrel of bitumen' is typically found in the 'Upstream' operational or financial review section. According to the Table of Contents on Page 2, the 'Upstream' section begins at page XII (likely page 12 or later). None of the currently provided pages (1-10) contain this specific operational cost data. Further pages are needed to locate the Upstream section.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The previous navigation covered pages 1-10 and indicated the Upstream section starts around page 12. I need to continue navigating the document to find the specific page discussing the 2020 average production cost per barrel of bitumen. I will navigate pages 11-20 to locate the relevant tables or text in the Upstream operational or financial review section.",
+        "args": {
+          "query": "2020 average production cost per barrel of bitumen",
+          "pages": "11-20"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 11-20 and found 2 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "2020 average production cost per barrel of bitumen",
+          "modal": "image",
+          "target_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "page_set": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "candidate_pages": [
+            {
+              "page": 15,
+              "confidence": 0.75
+            },
+            {
+              "page": 14,
+              "confidence": 0.5
+            }
+          ],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148
+            ]
+          ],
+          "reason": "Page 15 discusses ExxonMobil's heavy-oil portfolio in Canada through Imperial Oil Limited and mentions efforts to reduce costs, which is closely related to bitumen production costs. Page 14 introduces the Upstream segment and discusses various production regions. Neither page explicitly mentions 'bitumen' in the visible text, but they are the most relevant sections for upstream heavy oil production costs.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [
+              {
+                "page": 15,
+                "confidence": 0.75
+              },
+              {
+                "page": 14,
+                "confidence": 0.5
+              }
+            ],
+            "reason": "Page 15 discusses ExxonMobil's heavy-oil portfolio in Canada through Imperial Oil Limited and mentions efforts to reduce costs, which is closely related to bitumen production costs. Page 14 introduces the Upstream segment and discusses various production regions. Neither page explicitly mentions 'bitumen' in the visible text, but they are the most relevant sections for upstream heavy oil production costs.",
+            "need_more_pages": true
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "extract",
+        "agent_role": "extract",
+        "intent": "The navigation step identified pages 14 and 15 as candidate pages that might contain information about bitumen production costs. Since the extraction list is empty, I need to extract the relevant text and tables from these pages to find the 2020 average production cost per barrel of bitumen.",
+        "args": {
+          "pages": "14-15",
+          "instruction": "Find the 2020 average production cost per barrel of bitumen. Extract all relevant text, tables, and figures that mention bitumen production costs for the year 2020.",
+          "tool_name": "extract"
+        }
+      },
+      "observation": {
+        "action_type": "extract",
+        "success": true,
+        "message": "Extracted targeted evidence from 2 page(s).",
+        "payload": {
+          "mode": "page_pipeline",
+          "pages": [
+            14,
+            15
+          ],
+          "evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::15::text::1",
+            "NYSE_XOM_2020.pdf::page::15::block::15::text::2",
+            "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+            "NYSE_XOM_2020.pdf::page::15::page_figure::4"
+          ],
+          "figure_refs": [
+            {
+              "figure_ref": "figure_1",
+              "page": 15,
+              "node_id": "NYSE_XOM_2020.pdf::page::15::block::0",
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+              "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+              "bbox": [
+                117,
+                139,
+                937,
+                434
+              ],
+              "caption": "Figure on page 15",
+              "caption_preview": "Figure on page 15",
+              "footnote": "",
+              "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg\", \"caption\": \"\", \"footnote\": \"\", \"image_url\": \"/data/wangj",
+              "modality": "image"
+            },
+            {
+              "figure_ref": "page_figure_15",
+              "page": 15,
+              "node_id": "NYSE_XOM_2020.pdf::page::15",
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+              "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png",
+              "bbox": null,
+              "caption": "Full page screenshot fallback",
+              "caption_preview": "Full page screenshot fallback",
+              "footnote": "",
+              "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png\", \"kind\": \"page_screenshot\", \"page\": 15, \"doc_id\": \"NYSE_XOM_2020.pdf\", \"note\": \"Full page screenshot included for f",
+              "modality": "image",
+              "source": "page_screenshot"
+            }
+          ],
+          "selected_candidate_ids": [
+            "page15::text::15",
+            "page15::text::15",
+            "page15::figure::0",
+            "page15::screenshot"
+          ],
+          "candidate_selection_decisions": [
+            {
+              "page": 14,
+              "selected_candidate_ids": [],
+              "reason": "The selected text mentions the heavy-oil (bitumen) portfolio in Canada and its cost reduction efforts, while the large figure and full-page screenshot likely contain the specific 2020 production cost data, charts, or tables required to answer the query."
+            },
+            {
+              "page": 15,
+              "selected_candidate_ids": [
+                "page15::text::15",
+                "page15::text::15",
+                "page15::figure::0",
+                "page15::screenshot"
+              ],
+              "reason": "The selected text mentions the heavy-oil (bitumen) portfolio in Canada and its cost reduction efforts, while the large figure and full-page screenshot likely contain the specific 2020 production cost data, charts, or tables required to answer the query."
+            }
+          ],
+          "operations": [
+            {
+              "tool": "extract_text",
+              "page": 15,
+              "candidate_id": "page15::text::15",
+              "node_id": "NYSE_XOM_2020.pdf::page::15",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::text::1"
+            },
+            {
+              "tool": "extract_text",
+              "page": 15,
+              "candidate_id": "page15::text::15",
+              "node_id": "NYSE_XOM_2020.pdf::page::15::block::15",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::block::15::text::2"
+            },
+            {
+              "tool": "extract_figure",
+              "page": 15,
+              "candidate_id": "page15::figure::0",
+              "node_id": "NYSE_XOM_2020.pdf::page::15::block::0",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::block::0::figure::3"
+            },
+            {
+              "tool": "page_screenshot",
+              "page": 15,
+              "candidate_id": "page15::screenshot",
+              "node_id": "NYSE_XOM_2020.pdf::page::15",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "focus",
+        "agent_role": "focus",
+        "intent": "The previous extraction identified a figure on page 15 that likely contains the specific 2020 production cost data for bitumen. I will use the focus tool to visually inspect this figure and extract the exact 2020 average production cost per barrel of bitumen.",
+        "args": {
+          "instruction": "Find the 2020 average production cost per barrel of bitumen from the figure.",
+          "evidence_ids": [
+            "page15::figure::0"
+          ],
+          "max_visual_ops": 5,
+          "tool_name": "focus"
+        }
+      },
+      "observation": {
+        "action_type": "focus",
+        "success": true,
+        "message": "Focused visual extraction completed with 1 operation(s).",
+        "payload": {
+          "mode": "focus_pipeline",
+          "planner": {
+            "needs_focus": true,
+            "reason": "Need to read the specific data value for the 2020 average production cost per barrel of bitumen from the chart or table.",
+            "operations": [
+              {
+                "tool": "zoom",
+                "page": 15,
+                "figure_ref": null,
+                "evidence_id": null,
+                "region": {
+                  "type": "center",
+                  "description": "chart or table area showing production cost per barrel of bitumen by year",
+                  "bbox": [
+                    0.05,
+                    0.1,
+                    0.95,
+                    0.9
+                  ]
+                },
+                "grid_hint": null,
+                "visual_caption": "This region contains the chart or table displaying the average production cost per barrel of bitumen across different years; locate the data point or cell corresponding to the year 2020 to find its specific cost value.",
+                "reason": "Need to read the specific data value for the 2020 average production cost per barrel of bitumen from the chart or table.",
+                "rationale": ""
+              }
+            ]
+          },
+          "evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::15::page_figure::4"
+          ],
+          "operations": [
+            {
+              "tool": "zoom",
+              "page": 15,
+              "figure_ref": null,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+              "region": {
+                "type": "center",
+                "description": "chart or table area showing production cost per barrel of bitumen by year",
+                "bbox": [
+                  0.05,
+                  0.1,
+                  0.95,
+                  0.9
+                ]
+              },
+              "grid_hint": null,
+              "visual_caption": "This region contains the chart or table displaying the average production cost per barrel of bitumen across different years; locate the data point or cell corresponding to the year 2020 to find its specific cost value.",
+              "reason": "Need to read the specific data value for the 2020 average production cost per barrel of bitumen from the chart or table.",
+              "rationale": "",
+              "node_id": "NYSE_XOM_2020.pdf::page::15",
+              "success": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "focus",
+        "agent_role": "focus",
+        "intent": "The previous focus step identified the correct chart/table for bitumen production costs but only provided a general caption describing the region. I need to run focus again with a specific instruction to read the exact numerical value for the year 2020 from this figure.",
+        "args": {
+          "instruction": "Read the exact average production cost per barrel of bitumen for the year 2020 from this chart or table.",
+          "evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::15::page_figure::4"
+          ],
+          "tool_name": "focus"
+        }
+      },
+      "observation": {
+        "action_type": "focus",
+        "success": true,
+        "message": "Focused visual extraction completed with 1 operation(s).",
+        "payload": {
+          "mode": "focus_pipeline",
+          "planner": {
+            "needs_focus": true,
+            "reason": "Need to locate and read the specific table or chart on the page that contains the 2020 average production cost per barrel of bitumen.",
+            "operations": [
+              {
+                "tool": "zoom",
+                "page": 15,
+                "figure_ref": null,
+                "evidence_id": null,
+                "region": {
+                  "type": "page",
+                  "description": "entire page to locate the table or chart showing bitumen production costs"
+                },
+                "grid_hint": null,
+                "visual_caption": "This page contains the 2020 Upstream Production by Value Chain pie chart and potentially adjacent or lower tables showing production costs per barrel for bitumen or heavy oil; inspect all text and tabular data to find the exact average production cost per barrel of bitumen for 2020.",
+                "reason": "Need to locate and read the specific table or chart on the page that contains the 2020 average production cost per barrel of bitumen.",
+                "rationale": ""
+              }
+            ]
+          },
+          "evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::15::page_figure::4"
+          ],
+          "operations": [
+            {
+              "tool": "zoom",
+              "page": 15,
+              "figure_ref": null,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+              "region": {
+                "type": "page",
+                "description": "entire page to locate the table or chart showing bitumen production costs"
+              },
+              "grid_hint": null,
+              "visual_caption": "This page contains the 2020 Upstream Production by Value Chain pie chart and potentially adjacent or lower tables showing production costs per barrel for bitumen or heavy oil; inspect all text and tabular data to find the exact average production cost per barrel of bitumen for 2020.",
+              "reason": "Need to locate and read the specific table or chart on the page that contains the 2020 average production cost per barrel of bitumen.",
+              "rationale": "",
+              "node_id": "NYSE_XOM_2020.pdf::page::15",
+              "success": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "navigate",
+        "agent_role": "navigate",
+        "intent": "The previous focus actions on page 15 described the chart but did not seem to extract the exact numerical value for the 2020 average production cost per barrel of bitumen. The specific operational data tables with per-barrel costs are typically found a few pages later in the Upstream review section. I will navigate pages 21-30 to locate the detailed upstream operational or cost tables that contain the exact 2020 bitumen/heavy oil production cost per barrel.",
+        "args": {
+          "query": "Find the table or text showing the 2020 average production cost per barrel of bitumen or heavy oil in the Upstream operational data.",
+          "pages": "21-30"
+        }
+      },
+      "observation": {
+        "action_type": "navigate",
+        "success": true,
+        "message": "Inspected pages 21-30 and found 1 candidate pages. 1 page set(s) remain unvisited.",
+        "payload": {
+          "mode": "page_level",
+          "query": "Find the table or text showing the 2020 average production cost per barrel of bitumen or heavy oil in the Upstream operational data.",
+          "modal": "image",
+          "target_pages": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "page_set": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "candidate_pages": [
+            {
+              "page": 30,
+              "confidence": 0.95
+            }
+          ],
+          "verified_pages": [],
+          "pending_page_sets": [
+            [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115,
+              116,
+              117,
+              118,
+              119,
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148
+            ]
+          ],
+          "reason": "Page 30 contains the 'Prices and Production Costs' table which explicitly lists 'Average production costs, per barrel - bitumen' for the year 2020. This directly answers the user's question.",
+          "need_more_pages": true,
+          "refresh": {
+            "requested": false,
+            "approved": false,
+            "refresh_reason": null,
+            "checklist": {
+              "verification_conflict": false,
+              "missing_critical_evidence": false,
+              "ocr_or_parsing_failure": false,
+              "wrong_target_binding": false,
+              "new_constraint_added": false,
+              "tooling_reconfiguration": false
+            },
+            "message": "force_refresh not requested."
+          },
+          "raw_model_payload": {
+            "candidate_pages": [
+              {
+                "page": 30,
+                "confidence": 0.95
+              }
+            ],
+            "reason": "Page 30 contains the 'Prices and Production Costs' table which explicitly lists 'Average production costs, per barrel - bitumen' for the year 2020. This directly answers the user's question.",
+            "need_more_pages": false
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "extract",
+        "agent_role": "extract",
+        "intent": "Step 6 identified page 30 as containing the 'Prices and Production Costs' table with the 'Average production costs, per barrel - bitumen' for 2020. I need to extract the content from page 30 to get the exact value from the table.",
+        "args": {
+          "pages": "30",
+          "instruction": "Extract the 'Prices and Production Costs' table, specifically finding the 'Average production costs, per barrel - bitumen' for the year 2020.",
+          "tool_name": "extract"
+        }
+      },
+      "observation": {
+        "action_type": "extract",
+        "success": true,
+        "message": "Extracted targeted evidence from 1 page(s).",
+        "payload": {
+          "mode": "page_pipeline",
+          "pages": [
+            30
+          ],
+          "evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+            "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+          ],
+          "figure_refs": [
+            {
+              "figure_ref": "page_figure_30",
+              "page": 30,
+              "node_id": "NYSE_XOM_2020.pdf::page::30",
+              "evidence_id": "NYSE_XOM_2020.pdf::page::30::page_figure::6",
+              "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page30.png",
+              "bbox": null,
+              "caption": "Full page screenshot fallback",
+              "caption_preview": "Full page screenshot fallback",
+              "footnote": "",
+              "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page30.png\", \"kind\": \"page_screenshot\", \"page\": 30, \"doc_id\": \"NYSE_XOM_2020.pdf\", \"note\": \"Full page screenshot included for f",
+              "modality": "image",
+              "source": "page_screenshot"
+            }
+          ],
+          "selected_candidate_ids": [
+            "page30::table::2",
+            "page30::screenshot"
+          ],
+          "candidate_selection_decisions": [
+            {
+              "page": 30,
+              "selected_candidate_ids": [
+                "page30::table::2",
+                "page30::screenshot"
+              ],
+              "reason": "The table node explicitly contains the row for 'Average production costs, per barrel - bitumen' under the 'During 2020' section with the value 19.22, and the screenshot provides visual confirmation of the table's layout."
+            }
+          ],
+          "operations": [
+            {
+              "tool": "extract_table",
+              "page": 30,
+              "candidate_id": "page30::table::2",
+              "node_id": "NYSE_XOM_2020.pdf::page::30::block::2",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::30::block::2::table::5"
+            },
+            {
+              "tool": "page_screenshot",
+              "page": 30,
+              "candidate_id": "page30::screenshot",
+              "node_id": "NYSE_XOM_2020.pdf::page::30",
+              "success": true,
+              "evidence_id": "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "answer",
+        "agent_role": "answer",
+        "intent": "The extraction in Step 7 explicitly found the value 19.22 for the 2020 average production cost per barrel of bitumen on page 30. The evidence is sufficient to answer the question. I will now use the answer tool to generate the final response.",
+        "args": {
+          "instruction": "Extract the 2020 average production cost per barrel of bitumen from the evidence. The value is 19.22."
+        }
+      },
+      "observation": {
+        "action_type": "answer",
+        "success": true,
+        "message": "Candidate answer drafted and queued for self-verification. Answer preview: 19.22",
+        "payload": {
+          "candidate_answer": {
+            "answer": "19.22",
+            "rationale": "Based on the 'Production Prices and Production Costs' table on page 30, under the 'During 2020' section, the 'Average production costs, per barrel - bitumen' is listed as 19.22 dollars per unit.",
+            "supporting_evidence_ids": [
+              "NYSE_XOM_2020.pdf::page::15::text::1",
+              "NYSE_XOM_2020.pdf::page::15::block::15::text::2",
+              "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+              "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+              "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+              "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+            ],
+            "confidence": 0.95
+          },
+          "question": "Conversation context:\nUser: What was ExxonMobil's total liquids production in 2018, in thousands of barrels daily?\nAssistant: 2,266\n\nCurrent question:\nWhat was the 2020 average production cost per barrel of bitumen?",
+          "supporting_evidence_count": 6,
+          "supporting_evidence_ids": [
+            "NYSE_XOM_2020.pdf::page::15::text::1",
+            "NYSE_XOM_2020.pdf::page::15::block::15::text::2",
+            "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+            "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+            "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+            "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+          ],
+          "answer_summary": {
+            "answer_preview": "19.22",
+            "confidence": 0.95,
+            "has_execute_result": false,
+            "generation_source": "answer_generation"
+          },
+          "next_task": {
+            "action_type": "analyze",
+            "reason": "Check whether the drafted answer is fully supported by the collected evidence."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "analyze",
+        "agent_role": "analyze",
+        "intent": "The answer '19.22' has been drafted based on the extracted table from page 30 showing the 'Average production costs, per barrel - bitumen' for 2020. Before finalizing the answer, I need to run the 'analyze' action to verify the candidate answer and ensure it is correct and fully supported by the evidence.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "analyze",
+        "success": true,
+        "message": "The candidate answer '19.22' is fully supported by the 'Production Prices and Production Costs' table on page 30, which explicitly lists the 'Average production costs, per barrel - bitumen' for 2020 as 19.22.",
+        "payload": {
+          "task": "self_verification",
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The candidate answer '19.22' is fully supported by the 'Production Prices and Production Costs' table on page 30, which explicitly lists the 'Average production costs, per barrel - bitumen' for 2020 as 19.22."
+          }
+        }
+      }
+    },
+    {
+      "action": {
+        "action_type": "finish",
+        "agent_role": "finish",
+        "intent": "Automatically finishing after the run reached a terminal state.",
+        "args": {}
+      },
+      "observation": {
+        "action_type": "finish",
+        "success": true,
+        "message": "Finish executed after answer and verification were available.",
+        "payload": {
+          "reason": "Automatically finishing after the run reached a terminal state.",
+          "candidate_answer": {
+            "answer": "19.22",
+            "rationale": "Based on the 'Production Prices and Production Costs' table on page 30, under the 'During 2020' section, the 'Average production costs, per barrel - bitumen' is listed as 19.22 dollars per unit.",
+            "supporting_evidence_ids": [
+              "NYSE_XOM_2020.pdf::page::15::text::1",
+              "NYSE_XOM_2020.pdf::page::15::block::15::text::2",
+              "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+              "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+              "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+              "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+            ],
+            "confidence": 0.95
+          },
+          "verification": {
+            "accepted": true,
+            "issues": [],
+            "missing_evidence": [],
+            "suggestion": [],
+            "summary": "The candidate answer '19.22' is fully supported by the 'Production Prices and Production Costs' table on page 30, which explicitly lists the 'Average production costs, per barrel - bitumen' for 2020 as 19.22."
+          },
+          "done": true
+        }
+      }
+    }
+  ],
+  "evidence_store": {
+    "NYSE_XOM_2020.pdf::page::15::text::1": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::15::text::1",
+      "node_id": "NYSE_XOM_2020.pdf::page::15",
+      "page": 15,
+      "modality": "mixed",
+      "content": "LNG ExxonMobil is an industry leader in liquefied natural gas and participates in the production of 86 million tonnes per year, almost 25 percent of global LNG demand. This leading position comes from decades of innovative technical application and superior project management capabilities. World-class resources and strong project performance will enable continued addition of low cost-of-supply LNG UP CLOSE: EMISSIONS REDUCTIONS To further reduce methane emissions, we commenced field trials of eight emerging methane detection technologies, including satellite and aerial surveillance monitoring, at nearly 1,000 sites in Texas and New Mexico. 2020 UPSTREAM PRODUCTION BY VALUE CHAIN DEEPWATER 11% LNG 22% HEAVY OIL 11% UNCONVENTIONAL 25% CONVENTIONAL 31% production in the coming decade. Key projects include the Golden Pass export facility on the U.S. Gulf Coast and future developments in Papua New Guinea and Mozambique. We conduct conventional oil and natural gas operations in 17 countries. In our mature conventional operations, we are focused on maximizing cash flow generation by lowering costs and optimizing recovery efficiency. In Canada, through our majority-owned affiliate Imperial Oil Limited (IOL), we have a significant low-decline heavy-oil portfolio and continue to reduce cost and improve reliability to maximize long-term value. XIII",
+      "provenance": {
+        "node_type": "document",
+        "title": "Page 15",
+        "bbox": null,
+        "metadata": {
+          "source": "mineru",
+          "page_markdown": "",
+          "mineru_page_index": 14,
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+          "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::15::block::15::text::2": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::15::block::15::text::2",
+      "node_id": "NYSE_XOM_2020.pdf::page::15::block::15",
+      "page": 15,
+      "modality": "text",
+      "content": "We conduct conventional oil and natural gas operations in 17 countries. In our mature conventional operations, we are focused on maximizing cash flow generation by lowering costs and optimizing recovery efficiency. In Canada, through our majority-owned affiliate Imperial Oil Limited (IOL), we have a significant low-decline heavy-oil portfolio and continue to reduce cost and improve reliability to maximize long-term value.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "We conduct conventional oil and natural gas operations in 17 countries. In our mature conventional operations, we are fo",
+        "bbox": [
+          538,
+          753,
+          941,
+          887
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::15::block::0::figure::3": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+      "node_id": "NYSE_XOM_2020.pdf::page::15::block::0",
+      "page": 15,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+        "caption": "",
+        "footnote": "",
+        "image_url": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+        "title": "Figure on page 15",
+        "summary": "",
+        "text": "",
+        "bbox": [
+          117,
+          139,
+          937,
+          434
+        ],
+        "node_type": "figure",
+        "page": 15,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "provenance": {
+        "node_type": "figure",
+        "title": "Figure on page 15",
+        "bbox": [
+          117,
+          139,
+          937,
+          434
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "image",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+          "original_image_path": "images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg"
+        },
+        "summary": "",
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto/images/e274df9484b5cf327bdda153d2ef5edae3f87b94b988256d340804df6abc200f.jpg",
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::15::page_figure::4": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+      "node_id": "NYSE_XOM_2020.pdf::page::15",
+      "page": 15,
+      "modality": "image",
+      "content": {
+        "bbox": [
+          0,
+          0,
+          1188,
+          1548
+        ],
+        "scale": 2.5,
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png",
+        "zoom_path": "/data/wangjiayang/docpilot/stage1_2_generalization/runs/targets/xom_evidence_reuse/insufficient/full_history/workspace/extracts/NYSE_XOM_2020.pdf/NYSE_XOM_2020.pdf-page-15/zoom_2.png",
+        "zoomed_size": [
+          2970,
+          3870
+        ],
+        "title": "Page 15",
+        "summary": "LNG ExxonMobil is an industry leader in liquefied natural gas and participates in the production of 86 million tonnes per year, almost 25 percent of global LNG demand. This leading position comes from decades of innovative technical application and superior project management capabilities. World-class resources and str",
+        "text": "LNG ExxonMobil is an industry leader in liquefied natural gas and participates in the production of 86 million tonnes per year, almost 25 percent of global LNG demand. This leading position comes from decades of innovative technical application and superior project management capabilities. World-class resources and strong project performance will enable continued addition of low cost-of-supply LNG UP CLOSE: EMISSIONS REDUCTIONS To further reduce methane emissions, we commenced field trials of eight emerging methane detection technologies, including satellite and aerial surveillance monitoring, at nearly 1,000 sites in Texas and New Mexico. 2020 UPSTREAM PRODUCTION BY VALUE CHAIN DEEPWATER 11% LNG 22% HEAVY OIL 11% UNCONVENTIONAL 25% CONVENTIONAL 31% production in the coming decade. Key projects include the Golden Pass export facility on the U.S. Gulf Coast and future developments in Papua New Guinea and Mozambique. We conduct conventional oil and natural gas operations in 17 countries. In our mature conventional operations, we are focused on maximizing cash flow generation by lowering costs and optimizing recovery efficiency. In Canada, through our majority-owned affiliate Imperial Oil Limited (IOL), we have a significant low-decline heavy-oil portfolio and continue to reduce cost and improve reliability to maximize long-term value. XIII"
+      },
+      "provenance": {
+        "node_type": "document",
+        "title": "Page 15",
+        "bbox": null,
+        "metadata": {
+          "source": "mineru",
+          "page_markdown": "",
+          "mineru_page_index": 14,
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+          "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page15.png"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::30::block::2::table::5": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+      "node_id": "NYSE_XOM_2020.pdf::page::30::block::2",
+      "page": 30,
+      "modality": "table",
+      "content": {
+        "html": "<table><tr><td></td><td>United</td><td colspan=\"3\">Canada/ Other</td><td colspan=\"3\">Australia/</td></tr><tr><td></td><td>States</td><td>Americas</td><td>Europe</td><td>Africa</td><td>Asia</td><td>Oceania</td><td>Total</td></tr><tr><td>During 2020</td><td></td><td></td><td></td><td>(dollars per unit)</td><td></td><td></td><td></td></tr><tr><td>Consolidated Subsidiaries</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices</td><td>34.97</td><td>37.26</td><td>41.39</td><td>42.27</td><td>39.39</td><td>36.67</td><td>38.31</td></tr><tr><td>Crude oil, per barrel NGL, per barrel</td><td>13.83</td><td>10.34</td><td>20.11</td><td>21.32</td><td>21.37</td><td>27.92</td><td>16.05</td></tr><tr><td></td><td>0.98</td><td>1.56</td><td>3.13</td><td>1.24</td><td>1.49</td><td>4.34</td><td>2.01</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td></td><td>17.71</td><td></td><td></td><td></td><td></td><td>17.71</td></tr><tr><td>Bitumen, per barrel Synthetic oil, per barrel</td><td></td><td>37.32</td><td></td><td></td><td></td><td></td><td>37.32</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>9.82</td><td>18.40</td><td>21.22</td><td>16.67</td><td>6.50</td><td>5.35</td><td>11.57</td></tr><tr><td>Average production costs, per barrel - bitumen</td><td></td><td>19.22</td><td></td><td></td><td></td><td></td><td>19.22</td></tr><tr><td>Average production costs, per barrel - synthetic oil</td><td></td><td>33.61</td><td></td><td></td><td></td><td></td><td>33.61</td></tr><tr><td>Equity Companies</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Crude oil, per barrel</td><td>39.10</td><td></td><td>38.95</td><td></td><td>35.18</td><td></td><td>35.97</td></tr><tr><td>NGL, per barrel</td><td>11.05</td><td></td><td></td><td></td><td>30.02</td><td></td><td>29.58</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>1.19</td><td></td><td>3.85</td><td></td><td>3.14</td><td></td><td>3.20</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>27.39</td><td></td><td>30.74</td><td></td><td>1.63</td><td></td><td>5.49</td></tr><tr><td>Total</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Crude oil, per barrel</td><td>35.35</td><td>37.26</td><td>41.11</td><td>42.27</td><td>38.07</td><td>36.67</td><td>37.95</td></tr><tr><td>NGL, per barrel</td><td>13.80</td><td>10.34</td><td>20.11</td><td>21.32</td><td>27.65</td><td>27.92</td><td>19.16</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>0.98</td><td>1.56</td><td>3.44</td><td>1.24</td><td>2.72</td><td>4.34</td><td>2.43</td></tr><tr><td>Bitumen, per barrel</td><td></td><td>17.71</td><td></td><td></td><td></td><td></td><td>17.71</td></tr><tr><td>Synthetic oil, per barrel</td><td></td><td>37.32</td><td></td><td></td><td></td><td></td><td>37.32</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>10.66</td><td>18.40</td><td>24.76</td><td>16.73</td><td>3.91</td><td>5.35</td><td>10.24</td></tr><tr><td>Average production costs, per barrel - bitumen</td><td></td><td>19.22</td><td></td><td></td><td></td><td></td><td>19.22</td></tr><tr><td>Average production costs, per barrel - synthetic oil</td><td></td><td>33.61</td><td></td><td></td><td></td><td></td><td>33.61</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>During 2019 Consolidated Subsidiaries</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Crude oil, per barrel</td><td>54.41</td><td>59.39</td><td>63.59</td><td>65.64</td><td>64.14</td><td>61.08</td><td>61.04</td></tr><tr><td>NGL, per barrel</td><td>18.94</td><td>16.59</td><td>30.56</td><td>41.41</td><td>24.64</td><td>30.55</td><td>22.85</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>1.54</td><td>1.44</td><td>4.50</td><td>1.49</td><td>2.07</td><td>6.26</td><td>3.05</td></tr><tr><td>Bitumen, per barrel</td><td></td><td>36.25</td><td></td><td></td><td></td><td></td><td>36.25</td></tr><tr><td>Synthetic oil, per barrel</td><td></td><td>56.18</td><td></td><td></td><td></td><td></td><td>56.18</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>12.25</td><td>23.41</td><td>13.69</td><td>17.51</td><td>7.34</td><td>6.60</td><td>13.43</td></tr><tr><td>Average production costs, per barrel - bitumen</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production costs, per barrel - synthetic oil</td><td></td><td>24.18</td><td></td><td></td><td></td><td></td><td>24.18 40.38</td></tr><tr><td></td><td></td><td>40.38</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Equity Companies</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices Crude oil, per barrel</td><td>60.95</td><td></td><td>58.72</td><td></td><td>58.74</td><td></td><td>59.15</td></tr><tr><td>NGL, per barrel</td><td>15.63</td><td></td><td></td><td></td><td>36.28</td><td></td><td>35.76</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>1.75</td><td></td><td>5.01</td><td></td><td>5.24</td><td></td><td>5.17</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>28.17</td><td></td><td>14.04</td><td></td><td>2.03</td><td></td><td>5.16</td></tr><tr><td>Total</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Crude oil, per barrel</td><td>55.08</td><td>59.39</td><td>63.41</td><td>65.64</td><td>62.27</td><td>61.08</td><td>60.73</td></tr><tr><td>NGL, per barrel</td><td>18.90</td><td>16.59</td><td>30.56</td><td>41.41</td><td>33.23</td><td>30.55</td><td>25.89</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>1.54</td><td>1.44</td><td>4.73</td><td>1.49</td></tr><tr><td rowspan=\"2\"></td><td colspan=\"5\">Canada/</td><td rowspan=\"2\">Australia/ Oceania</td><td rowspan=\"2\">Total</td></tr><tr><td>United States</td><td>Other Americas</td><td>Europe</td><td>Africa</td><td>Asia</td></tr><tr><td colspan=\"8\">During 2018</td></tr><tr><td>Consolidated Subsidiaries</td><td colspan=\"7\">(dollars per unit)</td></tr><tr><td>Average production prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Crude oil, per barrel</td><td>59.84</td><td>64.53</td><td>69.80</td><td>70.84</td><td>69.86</td><td>66.89</td><td>66.91</td></tr><tr><td>NGL, per barrel</td><td>30.78</td><td>37.27</td><td>38.53</td><td>47.10</td><td>26.30</td><td>36.34</td><td>32.88</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>2.14</td><td>1.68</td><td>6.97</td><td>1.96</td><td>2.33</td><td>6.39</td><td>3.87</td></tr><tr><td>Bitumen, per barrel</td><td></td><td>28.66</td><td></td><td></td><td></td><td></td><td>28.66</td></tr><tr><td>Synthetic oil, per barrel</td><td></td><td>54.85</td><td></td><td></td><td></td><td></td><td>54.85</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>11.64</td><td>24.32</td><td>13.07</td><td>17.28</td><td>7.31</td><td>6.94</td><td>13.34</td></tr><tr><td>Average production costs, per barrel - bitumen</td><td></td><td>22.93</td><td></td><td></td><td></td><td></td><td>22.93</td></tr><tr><td>Average production costs, per barrel - synthetic oil</td><td></td><td>45.33</td><td></td><td></td><td></td><td></td><td>45.33</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Equity Companies</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Crude oil, per barrel</td><td>66.30</td><td></td><td>63.92</td><td></td><td>67.31</td><td></td><td>67.07</td></tr><tr><td>NGL, per barrel</td><td>27.16</td><td></td><td></td><td></td><td>45.10</td><td></td><td>44.64</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>2.19</td><td></td><td>5.03</td><td></td><td>6.31</td><td></td><td>6.01</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>24.71</td><td></td><td>16.30</td><td></td><td>1.49</td><td></td><td>4.96</td></tr><tr><td>Total</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Average production prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Crude oil, per barrel</td><td>60.61</td><td>64.53</td><td>69.57</td><td>70.84</td><td>68.92</td><td>66.89</td><td>66.93</td></tr><tr><td>NGL, per barrel</td><td>30.72</td><td>37.27</td><td>38.53</td><td>47.10</td><td>39.69</td><td>36.34</td><td>35.85</td></tr><tr><td>Natural gas, per thousand cubic feet</td><td>2.14</td><td>1.68</td><td>6.11</td><td>1.96</td><td>5.38</td><td>6.39</td><td>4.67</td></tr><tr><td>Bitumen, per barrel</td><td></td><td>28.66</td><td></td><td></td><td></td><td></td><td>28.66</td></tr><tr><td>Synthetic oil, per barrel</td><td></td><td>54.85</td><td></td><td></td><td></td><td></td><td>54.85</td></tr><tr><td>Average production costs, per oil-equivalent barrel - total</td><td>12.43</td><td>24.32</td><td>14.06</td><td>17.31</td><td>3.98</td><td>6.94</td><td>11.29</td></tr><tr><td>Average production costs, per barrel - bitumen</td><td></td><td>22.93</td><td></td><td></td><td></td><td></td><td>22.93</td></tr><tr><td>Average production costs, per barrel - synthetic oil</td><td></td><td>45.33</td><td></td><td></td><td></td><td></td><td>45.33</td></tr></table>",
+        "caption": "",
+        "footnote": ""
+      },
+      "provenance": {
+        "node_type": "table",
+        "title": "B. Production Prices and Production Costs",
+        "bbox": [
+          55,
+          107,
+          941,
+          946
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "table",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::30::page_figure::6": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::30::page_figure::6",
+      "node_id": "NYSE_XOM_2020.pdf::page::30",
+      "page": 30,
+      "modality": "image",
+      "content": {
+        "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page30.png",
+        "kind": "page_screenshot",
+        "page": 30,
+        "doc_id": "NYSE_XOM_2020.pdf",
+        "note": "Full page screenshot included for figure-level reading."
+      },
+      "provenance": {
+        "source": "page_screenshot",
+        "page_markdown": "",
+        "mineru_page_index": 29,
+        "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto",
+        "page_image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page30.png",
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    }
+  },
+  "evidence_state": "finish",
+  "candidate_answer": {
+    "answer": "19.22",
+    "rationale": "Based on the 'Production Prices and Production Costs' table on page 30, under the 'During 2020' section, the 'Average production costs, per barrel - bitumen' is listed as 19.22 dollars per unit.",
+    "supporting_evidence_ids": [
+      "NYSE_XOM_2020.pdf::page::15::text::1",
+      "NYSE_XOM_2020.pdf::page::15::block::15::text::2",
+      "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+      "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+      "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+      "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+    ],
+    "confidence": 0.95
+  },
+  "verification": {
+    "accepted": true,
+    "issues": [],
+    "missing_evidence": [],
+    "suggestion": [],
+    "summary": "The candidate answer '19.22' is fully supported by the 'Production Prices and Production Costs' table on page 30, which explicitly lists the 'Average production costs, per barrel - bitumen' for 2020 as 19.22."
+  },
+  "budget": {
+    "max_steps": 32,
+    "step_used": 10,
+    "max_search_calls": null,
+    "search_used": 3,
+    "max_extract_calls": null,
+    "extract_used": 4,
+    "max_compute_calls": null,
+    "compute_used": 0,
+    "image_type": "jpeg",
+    "disabled_tools": []
+  },
+  "done": true,
+  "metadata": {
+    "environment_overview": {
+      "documents": [
+        {
+          "doc_id": "NYSE_XOM_2020.pdf",
+          "node_count": 1645,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148
+          ],
+          "node_types": [
+            "document",
+            "figure",
+            "paragraph",
+            "section",
+            "table"
+          ]
+        }
+      ]
+    },
+    "navigation": {
+      "query": "Find the table or text showing the 2020 average production cost per barrel of bitumen or heavy oil in the Upstream operational data.",
+      "candidate_pages": [
+        {
+          "page": 30,
+          "confidence": 0.95,
+          "doc_id": "NYSE_XOM_2020.pdf"
+        },
+        {
+          "page": 15,
+          "confidence": 0.75,
+          "doc_id": "NYSE_XOM_2020.pdf"
+        },
+        {
+          "page": 14,
+          "confidence": 0.5,
+          "doc_id": "NYSE_XOM_2020.pdf"
+        }
+      ],
+      "verified_pages": [
+        {
+          "doc_id": "NYSE_XOM_2020.pdf",
+          "page": 15,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::15::text::1",
+          "reason": "Supporting evidence accepted by self-verification."
+        },
+        {
+          "doc_id": "NYSE_XOM_2020.pdf",
+          "page": 30,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+          "reason": "Supporting evidence accepted by self-verification."
+        }
+      ],
+      "pending_page_sets": [
+        [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148
+        ]
+      ],
+      "visited_page_sets": [
+        "1-10",
+        "11-20",
+        "21-30"
+      ],
+      "page_visit_counts": {
+        "NYSE_XOM_2020.pdf::1": 1,
+        "NYSE_XOM_2020.pdf::2": 1,
+        "NYSE_XOM_2020.pdf::3": 1,
+        "NYSE_XOM_2020.pdf::4": 1,
+        "NYSE_XOM_2020.pdf::5": 1,
+        "NYSE_XOM_2020.pdf::6": 1,
+        "NYSE_XOM_2020.pdf::7": 1,
+        "NYSE_XOM_2020.pdf::8": 1,
+        "NYSE_XOM_2020.pdf::9": 1,
+        "NYSE_XOM_2020.pdf::10": 1,
+        "NYSE_XOM_2020.pdf::11": 1,
+        "NYSE_XOM_2020.pdf::12": 1,
+        "NYSE_XOM_2020.pdf::13": 1,
+        "NYSE_XOM_2020.pdf::14": 1,
+        "NYSE_XOM_2020.pdf::15": 1,
+        "NYSE_XOM_2020.pdf::16": 1,
+        "NYSE_XOM_2020.pdf::17": 1,
+        "NYSE_XOM_2020.pdf::18": 1,
+        "NYSE_XOM_2020.pdf::19": 1,
+        "NYSE_XOM_2020.pdf::20": 1,
+        "NYSE_XOM_2020.pdf::21": 1,
+        "NYSE_XOM_2020.pdf::22": 1,
+        "NYSE_XOM_2020.pdf::23": 1,
+        "NYSE_XOM_2020.pdf::24": 1,
+        "NYSE_XOM_2020.pdf::25": 1,
+        "NYSE_XOM_2020.pdf::26": 1,
+        "NYSE_XOM_2020.pdf::27": 1,
+        "NYSE_XOM_2020.pdf::28": 1,
+        "NYSE_XOM_2020.pdf::29": 1,
+        "NYSE_XOM_2020.pdf::30": 1
+      },
+      "last_refresh_checklist": {
+        "requested": false,
+        "approved": false,
+        "refresh_reason": null,
+        "checklist": {
+          "verification_conflict": false,
+          "missing_critical_evidence": false,
+          "ocr_or_parsing_failure": false,
+          "wrong_target_binding": false,
+          "new_constraint_added": false,
+          "tooling_reconfiguration": false
+        },
+        "message": "force_refresh not requested."
+      },
+      "last_reason": "Page 30 contains the 'Prices and Production Costs' table which explicitly lists 'Average production costs, per barrel - bitumen' for the year 2020. This directly answers the user's question.",
+      "last_page_set": "21-30",
+      "need_more_pages": true
+    },
+    "candidate_pages": [
+      {
+        "page": 30,
+        "confidence": 0.95,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      {
+        "page": 15,
+        "confidence": 0.75,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      {
+        "page": 14,
+        "confidence": 0.5,
+        "doc_id": "NYSE_XOM_2020.pdf"
+      }
+    ],
+    "extracted_page_keys": [
+      "NYSE_XOM_2020.pdf::14",
+      "NYSE_XOM_2020.pdf::15",
+      "NYSE_XOM_2020.pdf::30"
+    ],
+    "understood_evidence_ids": [],
+    "last_extract_observation": {
+      "mode": "page_pipeline",
+      "pages": [
+        30
+      ],
+      "evidence_ids": [
+        "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+        "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+      ],
+      "figure_refs": [
+        {
+          "figure_ref": "page_figure_30",
+          "page": 30,
+          "node_id": "NYSE_XOM_2020.pdf::page::30",
+          "evidence_id": "NYSE_XOM_2020.pdf::page::30::page_figure::6",
+          "image_path": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page30.png",
+          "bbox": null,
+          "caption": "Full page screenshot fallback",
+          "caption_preview": "Full page screenshot fallback",
+          "footnote": "",
+          "content_preview": "{\"image_path\": \"/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/screenshots/page30.png\", \"kind\": \"page_screenshot\", \"page\": 30, \"doc_id\": \"NYSE_XOM_2020.pdf\", \"note\": \"Full page screenshot included for f",
+          "modality": "image",
+          "source": "page_screenshot"
+        }
+      ],
+      "selected_candidate_ids": [
+        "page30::table::2",
+        "page30::screenshot"
+      ],
+      "candidate_selection_decisions": [
+        {
+          "page": 30,
+          "selected_candidate_ids": [
+            "page30::table::2",
+            "page30::screenshot"
+          ],
+          "reason": "The table node explicitly contains the row for 'Average production costs, per barrel - bitumen' under the 'During 2020' section with the value 19.22, and the screenshot provides visual confirmation of the table's layout."
+        }
+      ],
+      "operations": [
+        {
+          "tool": "extract_table",
+          "page": 30,
+          "candidate_id": "page30::table::2",
+          "node_id": "NYSE_XOM_2020.pdf::page::30::block::2",
+          "success": true,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::30::block::2::table::5"
+        },
+        {
+          "tool": "page_screenshot",
+          "page": 30,
+          "candidate_id": "page30::screenshot",
+          "node_id": "NYSE_XOM_2020.pdf::page::30",
+          "success": true,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+        }
+      ]
+    },
+    "last_focus_observation": {
+      "mode": "focus_pipeline",
+      "planner": {
+        "needs_focus": true,
+        "reason": "Need to locate and read the specific table or chart on the page that contains the 2020 average production cost per barrel of bitumen.",
+        "operations": [
+          {
+            "tool": "zoom",
+            "page": 15,
+            "figure_ref": null,
+            "evidence_id": null,
+            "region": {
+              "type": "page",
+              "description": "entire page to locate the table or chart showing bitumen production costs"
+            },
+            "grid_hint": null,
+            "visual_caption": "This page contains the 2020 Upstream Production by Value Chain pie chart and potentially adjacent or lower tables showing production costs per barrel for bitumen or heavy oil; inspect all text and tabular data to find the exact average production cost per barrel of bitumen for 2020.",
+            "reason": "Need to locate and read the specific table or chart on the page that contains the 2020 average production cost per barrel of bitumen.",
+            "rationale": ""
+          }
+        ]
+      },
+      "evidence_ids": [
+        "NYSE_XOM_2020.pdf::page::15::page_figure::4"
+      ],
+      "operations": [
+        {
+          "tool": "zoom",
+          "page": 15,
+          "figure_ref": null,
+          "evidence_id": "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+          "region": {
+            "type": "page",
+            "description": "entire page to locate the table or chart showing bitumen production costs"
+          },
+          "grid_hint": null,
+          "visual_caption": "This page contains the 2020 Upstream Production by Value Chain pie chart and potentially adjacent or lower tables showing production costs per barrel for bitumen or heavy oil; inspect all text and tabular data to find the exact average production cost per barrel of bitumen for 2020.",
+          "reason": "Need to locate and read the specific table or chart on the page that contains the 2020 average production cost per barrel of bitumen.",
+          "rationale": "",
+          "node_id": "NYSE_XOM_2020.pdf::page::15",
+          "success": true
+        }
+      ]
+    },
+    "latest_candidate_answer": {
+      "answer": "19.22",
+      "rationale": "Based on the 'Production Prices and Production Costs' table on page 30, under the 'During 2020' section, the 'Average production costs, per barrel - bitumen' is listed as 19.22 dollars per unit.",
+      "supporting_evidence_ids": [
+        "NYSE_XOM_2020.pdf::page::15::text::1",
+        "NYSE_XOM_2020.pdf::page::15::block::15::text::2",
+        "NYSE_XOM_2020.pdf::page::15::block::0::figure::3",
+        "NYSE_XOM_2020.pdf::page::15::page_figure::4",
+        "NYSE_XOM_2020.pdf::page::30::block::2::table::5",
+        "NYSE_XOM_2020.pdf::page::30::page_figure::6"
+      ],
+      "confidence": 0.95
+    }
+  }
+}

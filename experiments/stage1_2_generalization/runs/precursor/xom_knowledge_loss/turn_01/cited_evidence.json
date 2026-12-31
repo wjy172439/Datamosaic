@@ -1,0 +1,81 @@
+{
+  "supporting_evidence_ids": [
+    "NYSE_XOM_2020.pdf::page::64::block::13::text::1",
+    "NYSE_XOM_2020.pdf::page::64::block::24::text::2",
+    "NYSE_XOM_2020.pdf::page::64::block::23::text::3"
+  ],
+  "records": {
+    "NYSE_XOM_2020.pdf::page::64::block::13::text::1": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::64::block::13::text::1",
+      "node_id": "NYSE_XOM_2020.pdf::page::64::block::13",
+      "page": 64,
+      "modality": "text",
+      "content": "• Liquids production of 2.3 million barrels per day decreased 37,000 barrels per day reflecting the impacts of government mandates, divestments, and lower demand, partly offset by growth and lower downtime.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "• Liquids production of 2.3 million barrels per day decreased 37,000 barrels per day reflecting the impacts of governmen",
+        "bbox": [
+          83,
+          645,
+          942,
+          675
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::64::block::24::text::2": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::64::block::24::text::2",
+      "node_id": "NYSE_XOM_2020.pdf::page::64::block::24",
+      "page": 64,
+      "modality": "text",
+      "content": "• Natural gas production of 9.4 billion cubic feet per day decreased 11 million cubic feet per day from 2018, with the impac from divestments and higher downtime offset by growth and higher entitlements.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "• Natural gas production of 9.4 billion cubic feet per day decreased 11 million cubic feet per day from 2018, with the i",
+        "bbox": [
+          81,
+          893,
+          942,
+          924
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    },
+    "NYSE_XOM_2020.pdf::page::64::block::23::text::3": {
+      "evidence_id": "NYSE_XOM_2020.pdf::page::64::block::23::text::3",
+      "node_id": "NYSE_XOM_2020.pdf::page::64::block::23",
+      "page": 64,
+      "modality": "text",
+      "content": "• Liquids production of 2.4 million barrels per day increased 120,000 barrels per day reflecting growth and higher entitlements.",
+      "provenance": {
+        "node_type": "paragraph",
+        "title": "• Liquids production of 2.4 million barrels per day increased 120,000 barrels per day reflecting growth and higher entit",
+        "bbox": [
+          83,
+          877,
+          941,
+          893
+        ],
+        "metadata": {
+          "source": "mineru",
+          "block_type": "paragraph",
+          "auto_dir": "/data/wangjiayang/docpilot/stage1_2_generalization/environment/mineru/DocBench/60/60/auto"
+        },
+        "doc_id": "NYSE_XOM_2020.pdf"
+      },
+      "confidence": 1.0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "evidence_ids": [
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::8::text::1",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::block::6::figure::2",
+    "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf::page::5::page_figure::3"
+  ],
+  "evidence_state": "pending",
+  "candidate_pages": null,
+  "navigation": null
+}
